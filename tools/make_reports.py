@@ -131,12 +131,24 @@ def gold(text, css, menu):
     return text[:a] + part("gold_code.js").replace("/*PICKER*/", menu) + text[b:]
 
 
+# the report of a project the site keeps hidden (HIDDEN in build.py) is not published
+REPORT_OF = {"gold-etf-report.html": "gold-etf", "gc-market-maker.html": "cme-mm", "nq-market-maker.html": "cme-mm",
+             "gc-fast-scalp.html": "fast-scalp", "nq-fast-scalp.html": "fast-scalp"}
+
+
 def main():
     src = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "_originals" / "reports"
+    sys.path.insert(0, str(ROOT))
+    import build
     css, menu = picker()
     done = []
     for kind, names in ((cme, CME), (gold, GOLD)):
         for name, target in names.items():
+            if REPORT_OF.get(target) in build.HIDDEN:
+                if (OUT / target).exists():
+                    (OUT / target).unlink()
+                    print(f"removed {target}: its project is hidden")
+                continue
             f = src / name
             if not f.exists():
                 print(f"skipped {name}: not in {src}")

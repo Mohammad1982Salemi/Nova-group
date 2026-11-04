@@ -64,6 +64,12 @@ PROJECTS = [
     ("defi-lp", "دیفای ال‌پی", "DeFi LP"),
     ("crypto-mm", "مارکت‌میکر کریپتو", "Crypto Market Maker"),
 ]
+# Projects taken off the site for now, in every language: no card, no page, no link to them, not in the sitemap,
+# and their simulator report is not published (tools/make_reports.py reads this too).
+# To bring one back: take its slug out of this set, then run  python build.py  and  python tools/make_reports.py
+# A text that only holds while a project is shown is marked class="if-<slug>"; its replacement while hidden, class="unless-<slug>".
+HIDDEN = {"gold-etf"}
+SHOWN = [p for p in PROJECTS if p[0] not in HIDDEN]
 ARROW = '<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 
@@ -77,8 +83,8 @@ PARTIALS = {p.stem.upper(): p.read_text(encoding="utf-8").rstrip("\n")
 
 def projnav(slug):
     """Two cards under a project page: the project before it and the one after (wrapping round)."""
-    i = [p[0] for p in PROJECTS].index(slug)
-    prev, nxt = PROJECTS[i - 1], PROJECTS[(i + 1) % len(PROJECTS)]
+    i = [p[0] for p in SHOWN].index(slug)
+    prev, nxt = SHOWN[i - 1], SHOWN[(i + 1) % len(SHOWN)]
 
     def card(p, cls, fa, en, before):
         label = f'<span class="t-fa">{fa}</span><span class="t-en">{en}</span>'
@@ -291,16 +297,30 @@ def main():
     sys.stdout.reconfigure(errors="backslashreplace")      # a Windows console may not hold every letter of every language
     sitemap = []
     says = {lang: Catalogue(lang) for lang in LANGS if lang not in ("fa", "en")}
+    for slug in sorted(HIDDEN):          # a hidden project's pages are taken down, in every language
+        for folder in [ROOT] + [ROOT / l for l in LANGS if l != MAIN] + [ROOT / "en"]:
+            gone = folder / "projects" / f"{slug}.html"
+            if gone.exists():
+                gone.unlink()
+                print("removed", gone.relative_to(ROOT).as_posix())
     for page in sorted(PAGES.rglob("*.html")):
         rel = page.relative_to(PAGES)
+        if rel.parts[0] == "projects" and page.stem in HIDDEN:
+            continue
         meta, source = read(page)
         both = meta.get("both") == "yes"
         depth = len(rel.parts) - 1
         if "@@PROJNAV@@" in source:
             source = source.replace("@@PROJNAV@@", projnav(page.stem))
+        for slug in HIDDEN:              # its card goes from every list
+            source = re.sub(rf"[ \t]*@@PROJ_{slug.upper().replace('-', '_')}@@\n?", "", source)
         for name, body in PARTIALS.items():
             if name != "HEAD":
                 source = source.replace(f"@@{name}@@", body)
+        for slug, _, _ in PROJECTS:      # texts that hold only while a project is shown, or only while it is hidden
+            source = without(source, f"unless-{slug}" if slug not in HIDDEN else f"if-{slug}")
+        # the marks themselves are not published
+        source = re.sub(r'(class="[^"]*?) ?(?<![\w-])(?:if|unless)-[a-z0-9-]+(?=[" ])', r"\1", source)
         source = re.sub(r"@@A:(\w+)@@", lambda m: ' aria-current="page"' if m.group(1) == meta["section"] else "", source)
         here = rel.as_posix()
         here = here[:-len("index.html")] if here.endswith("index.html") else here

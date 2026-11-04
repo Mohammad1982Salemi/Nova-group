@@ -139,6 +139,15 @@ dictionary of their own). `python tools/make_reports.py` reads each report as th
 the full name) in all five, with no figure and no chart changed. Run it again whenever the simulator writes a
 report anew. The "Open in the browser" link on a page opens the report in that page's language (`?lang=`).
 
+### پنهان کردن یک پروژه · Hiding a project
+
+`HIDDEN` در `build.py` پروژه‌هایی را نگه می‌دارد که فعلاً از سایت برداشته شده‌اند (الان: `gold-etf`). در هر پنج زبان کارت، صفحه، پیوندها، نقشه‌ی سایت و گزارش شبیه‌سازش منتشر نمی‌شود. برای برگرداندن: نامش را از `HIDDEN` بردارید و `python build.py` و `python tools/make_reports.py` را اجرا کنید. متنی که فقط وقتی پروژه دیده می‌شود درست است `class="if-<نام>"` دارد و جانشینش `class="unless-<نام>"`.
+
+`HIDDEN` in `build.py` lists projects taken off the site for now (at present `gold-etf`): in all five languages their
+card, page, links, sitemap entries and simulator report are not published. To bring one back, take it out of
+`HIDDEN` and run `python build.py` and `python tools/make_reports.py`. A text true only while the project is shown is
+marked `class="if-<slug>"`, its stand-in `class="unless-<slug>"`.
+
 ### کش مرورگر · Cache busting
 
 هر بار `assets/css/style.css` یا `assets/js/main.js` عوض شد، `VERSION` را در `build.py` یک واحد بالا ببرید و دوباره بسازید.
