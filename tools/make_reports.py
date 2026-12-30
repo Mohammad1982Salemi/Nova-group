@@ -17,6 +17,8 @@ What it puts in comes from tools/report_i18n/:
     cme_engine.js             the CME report's own translator, widened from Persian to any language
     cme.fr.json ...           French, German and Turkish for the CME report: known texts, patterns, phrases, glossary
     gold_code.js              the gold report's script, with its texts in the five languages
+    tsetmc.json, tse_runtime.js, chart.umd.js   the two Tehran reports (see tse_report.py): their texts, what the
+                              languages share, and the MIT-licensed chart library they draw with
 """
 import base64
 import json
@@ -30,6 +32,7 @@ PARTS = ROOT / "tools" / "report_i18n"
 OUT = ROOT / "assets" / "reports"
 CME = {"GC Market Maker.html": "gc-market-maker.html", "NQ Market Maker.html": "nq-market-maker.html",
        "GC Fast Scalp.html": "gc-fast-scalp.html", "NQ Fast Scalp.html": "nq-fast-scalp.html"}
+TSE = {"TSETMC Portfolio.html": "tsetmc-portfolio.html", "TSETMC Options.html": "tsetmc-options.html"}
 GOLD = {"gap_presentation.html": "gold-etf-report.html"}
 NEW = ("fr", "de", "tr")       # the languages added to the CME report (it brings English and Persian itself)
 
@@ -136,13 +139,18 @@ REPORT_OF = {"gold-etf-report.html": "gold-etf", "gc-market-maker.html": "cme-mm
              "gc-fast-scalp.html": "fast-scalp", "nq-fast-scalp.html": "fast-scalp"}
 
 
+def tse(text, css, menu):
+    import tse_report
+    return tse_report.report(text, css, menu, js, ROOT)
+
+
 def main():
     src = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "_originals" / "reports"
     sys.path.insert(0, str(ROOT))
     import build
     css, menu = picker()
     done = []
-    for kind, names in ((cme, CME), (gold, GOLD)):
+    for kind, names in ((cme, CME), (gold, GOLD), (tse, TSE)):
         for name, target in names.items():
             if REPORT_OF.get(target) in build.HIDDEN:
                 if (OUT / target).exists():

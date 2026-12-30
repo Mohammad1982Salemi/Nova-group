@@ -41,10 +41,10 @@
 <!-- The fonts are served from this site; the one this language needs first is fetched early. -->
 <link rel="preload" href="../../assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=62">
+<link rel="stylesheet" href="../../assets/css/style.css?v=66">
 
 <!-- Runs before first paint: Samsung Internet flag, the reader's language, the page-transition direction. -->
-<script src="../../assets/js/early.js?v=62"></script>
+<script src="../../assets/js/early.js?v=66"></script>
 </head>
 <body>
 
@@ -138,7 +138,7 @@
     <nav class="toc reveal" aria-label="Sur cette page">
       <span class="toc-title"><span class="t-fr">Sur cette page</span></span>
       <a href="#intro"><span class="t-fr">Introduction</span></a>
-      <a href="#reports"><span class="t-fr">Rapports</span></a>
+      <a href="#reports"><span class="t-fr">Projets</span></a>
       <a href="#platform"><span class="t-fr">Plateforme</span></a>
       <a href="#approach"><span class="t-fr">Approche</span></a>
       <a href="#difference"><span class="t-fr">Points clés</span></a>
@@ -166,11 +166,9 @@
       </section>
 
       <section class="cs-section" id="reports">
-        <h2><span><span class="t-fr">Rapports du simulateur</span></span></h2>
-        <p>
-          <span class="t-fr">Ce projet comprend un rapport complet du simulateur d’exécution pour chaque marché. Chaque rapport compare cinq niveaux de latence de transmission des ordres, de zéro à 100 millisecondes. Les deux rapports sont téléchargeables et peuvent être examinés indépendamment de notre analyse.</span>
-        </p>
-        <ul class="reports">
+        <h2><span><span class="t-fr">Projets à la Bourse de Chicago</span></span></h2>
+        <p class="t-fr"><strong>Contrats à terme sur l’or (GC).</strong> L’algorithme de trading à court terme sur les contrats à terme sur l’or, testé avec cinq niveaux de latence de transmission des ordres, de zéro à 100 millisecondes.</p>
+        <ul class="reports is-one">
           <li class="glow reveal">
             <div class="report-head">
               <b>GC</b>
@@ -193,6 +191,9 @@
             </div>
             <p class="report-size"><span class="t-fr">Un fichier HTML autonome, 2,5 Mo, en cinq langues</span></p>
           </li>
+        </ul>
+        <p class="t-fr"><strong>Contrats à terme sur le Nasdaq-100 (NQ).</strong> L’algorithme de trading à court terme sur les contrats à terme sur l’indice Nasdaq-100, sur une période de test plus longue, à partir de 2017. Ici aussi, l’algorithme est testé avec cinq niveaux de latence de transmission des ordres, de zéro à 100 millisecondes.</p>
+        <ul class="reports is-one">
           <li class="glow reveal">
             <div class="report-head">
               <b>NQ</b>
@@ -216,9 +217,6 @@
             <p class="report-size"><span class="t-fr">Un fichier HTML autonome, 2,6 Mo, en cinq langues</span></p>
           </li>
         </ul>
-        <p class="report-note">
-          <span class="t-fr">Il s’agit de résultats de simulation sur des données de marché enregistrées (un backtest), et non de trading réel ; ils ne constituent aucune garantie pour l’avenir.</span>
-        </p>
       </section>
 
       <section class="cs-section" id="platform">
@@ -419,6 +417,6 @@
 
 <button class="to-top" id="toTop" type="button" aria-label="Haut de page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11.5 12 5.5l6 6"/></svg></button>
 
-<script src="../../assets/js/main.js?v=62"></script>
+<script src="../../assets/js/main.js?v=66"></script>
 </body>
 </html>

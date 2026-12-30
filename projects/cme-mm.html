@@ -41,10 +41,10 @@
 <!-- The fonts are served from this site; the one this language needs first is fetched early. -->
 <link rel="preload" href="../assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css?v=62">
+<link rel="stylesheet" href="../assets/css/style.css?v=66">
 
 <!-- Runs before first paint: Samsung Internet flag, the reader's language, the page-transition direction. -->
-<script src="../assets/js/early.js?v=62"></script>
+<script src="../assets/js/early.js?v=66"></script>
 </head>
 <body>
 
@@ -138,7 +138,7 @@
     <nav class="toc reveal" aria-label="On this page">
       <span class="toc-title"><span class="t-en">On this page</span></span>
       <a href="#intro"><span class="t-en">Introduction</span></a>
-      <a href="#reports"><span class="t-en">Reports</span></a>
+      <a href="#reports"><span class="t-en">Projects</span></a>
       <a href="#platform"><span class="t-en">Platform</span></a>
       <a href="#approach"><span class="t-en">Approach</span></a>
       <a href="#difference"><span class="t-en">What stands out</span></a>
@@ -166,11 +166,9 @@
       </section>
 
       <section class="cs-section" id="reports">
-        <h2><span><span class="t-en">Simulator reports</span></span></h2>
-        <p>
-          <span class="t-en">This project has two full reports from the execution simulator, one per market. Each report shows the algorithm in 25 scenarios at once: five levels of order latency to the exchange, from zero to one millisecond, at five fee levels. You can download both and read and weigh them independently of us.</span>
-        </p>
-        <ul class="reports">
+        <h2><span><span class="t-en">Projects on the Chicago exchange</span></span></h2>
+        <p class="t-en"><strong>Gold futures (GC).</strong> The market-making algorithm on gold futures, quoting both the buy and the sell side at once, tested in 25 scenarios: five levels of order latency to the exchange, from zero to one millisecond, at five fee levels.</p>
+        <ul class="reports is-one">
           <li class="glow reveal">
             <div class="report-head">
               <b>GC</b>
@@ -193,6 +191,9 @@
             </div>
             <p class="report-size"><span class="t-en">One self-contained HTML file, 7.6 MB, in five languages</span></p>
           </li>
+        </ul>
+        <p class="t-en"><strong>Nasdaq-100 futures (NQ).</strong> The market-making algorithm on Nasdaq-100 index futures, over a longer test period, from 2017. Here too the algorithm is tested in 25 scenarios: five levels of order latency to the exchange, from zero to one millisecond, at five fee levels.</p>
+        <ul class="reports is-one">
           <li class="glow reveal">
             <div class="report-head">
               <b>NQ</b>
@@ -216,9 +217,6 @@
             <p class="report-size"><span class="t-en">One self-contained HTML file, 8.2 MB, in five languages</span></p>
           </li>
         </ul>
-        <p class="report-note">
-          <span class="t-en">These are simulation results on recorded market data (a backtest), not real trading, and no guarantee of the future. Each report shows the loss-making scenarios too.</span>
-        </p>
       </section>
 
       <section class="cs-section" id="platform">
@@ -419,6 +417,6 @@
 
 <button class="to-top" id="toTop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11.5 12 5.5l6 6"/></svg></button>
 
-<script src="../assets/js/main.js?v=62"></script>
+<script src="../assets/js/main.js?v=66"></script>
 </body>
 </html>

@@ -1,0 +1,1844 @@
+{
+ "بازارگردانیِ اختیارِ معامله، هفت زنجیره · نوا گروپ": {
+  "en": "Options market making, seven chains · Nova Group",
+  "fr": "Tenue de marché sur options, sept chaînes · Nova Group",
+  "de": "Market-Making in Optionen, sieben Ketten · Nova Group",
+  "tr": "Opsiyon piyasa yapıcılığı, yedi zincir · Nova Group"
+ },
+ "نوا": {
+  "en": "Nova",
+  "fr": "Nova",
+  "de": "Nova",
+  "tr": "Nova"
+ },
+ "گروپ": {
+  "en": "Group",
+  "fr": "Group",
+  "de": "Group",
+  "tr": "Group"
+ },
+ "گزارش عملکرد · آزمون روی داده‌ی واقعی گذشته ·": {
+  "en": "Performance report · tested on real past data ·",
+  "fr": "Rapport de performance · test sur données historiques réelles ·",
+  "de": "Performancebericht · Test auf echten historischen Daten ·",
+  "tr": "Performans raporu · gerçek geçmiş verilerle test ·"
+ },
+ "بازارگردانیِ اختیارِ معامله، هفت زنجیره": {
+  "en": "Options market making, seven chains",
+  "fr": "Tenue de marché sur options, sept chaînes",
+  "de": "Market-Making in Optionen, sieben Ketten",
+  "tr": "Opsiyon piyasa yapıcılığı, yedi zincir"
+ },
+ "بازارگردان هم‌زمان در دو سمتِ خرید و فروشِ قراردادهای اختیارِ معامله مظنه می‌گذارد. درآمدش از فاصلهٔ این دو قیمت است، نه از حدس زدنِ جهتِ بازار. این گزارش نتیجهٔ آزمونِ روشِ ما روی هفت زنجیرهٔ اختیارِ معاملهٔ بورسِ تهران است، از فروردینِ ۱۴۰۳ تا ۶ دیِ ۱۴۰۵ (۲۰۲۶/۱۲/۲۷). همهٔ عددها با کارمزد و روی دادهٔ واقعیِ گذشته‌اند.": {
+  "en": "A market maker quotes both the buy and the sell side of option contracts at the same time. Its income comes from the gap between the two prices, not from guessing the market's direction. This report shows the test of our method on seven option chains of the Tehran Stock Exchange, from March 2024 to 27 December 2026. All figures include fees and are based on real past data.",
+  "fr": "Un teneur de marché affiche simultanément un prix d’achat et un prix de vente sur les contrats d’options. Son revenu provient de l’écart entre ces deux prix, et non d’un pari sur la direction du marché. Ce rapport présente le test de notre méthode sur sept chaînes d’options de la Bourse de Téhéran, de mars 2024 au 27 décembre 2026. Tous les chiffres tiennent compte des frais et reposent sur des données historiques réelles.",
+  "de": "Ein Market Maker stellt für Optionskontrakte gleichzeitig Kauf- und Verkaufskurse. Sein Ertrag entsteht aus dem Abstand zwischen beiden Kursen, nicht aus dem Erraten der Marktrichtung. Dieser Bericht zeigt den Test unserer Methode an sieben Optionsketten der Teheraner Börse, von März 2024 bis zum 27. Dezember 2026. Alle Zahlen berücksichtigen Gebühren und beruhen auf echten historischen Daten.",
+  "tr": "Piyasa yapıcı, opsiyon sözleşmelerinde aynı anda hem alış hem satış fiyatı verir. Geliri, piyasanın yönünü tahmin etmekten değil, bu iki fiyat arasındaki farktan gelir. Bu rapor, yöntemimizin Tahran Borsası’ndaki yedi opsiyon zincirinde Mart 2024’ten 27 Aralık 2026’ya kadar yapılan testini gösterir. Tüm rakamlar komisyonları içerir ve gerçek geçmiş verilere dayanır."
+ },
+ "«برابر» یعنی درآمدِ دوره تقسیم بر بیشترین سرمایه‌ای که هم‌زمان درگیر بوده است.": {
+  "en": "“×” means the income of the period divided by the most capital in use at any one time.",
+  "fr": "« × » désigne le revenu de la période divisé par le capital maximal engagé à un même moment.",
+  "de": "„×“ steht für den Ertrag des Zeitraums geteilt durch das höchste gleichzeitig eingesetzte Kapital.",
+  "tr": "“×”, dönem gelirinin aynı anda kullanılan en yüksek sermayeye bölümünü ifade eder."
+ },
+ "بخش‌ها": {
+  "en": "Sections",
+  "fr": "Sections",
+  "de": "Abschnitte",
+  "tr": "Bölümler"
+ },
+ "مقدمه": {
+  "en": "Introduction",
+  "fr": "Introduction",
+  "de": "Einführung",
+  "tr": "Giriş"
+ },
+ "اهداف": {
+  "en": "Goals",
+  "fr": "Objectifs",
+  "de": "Ziele",
+  "tr": "Hedefler"
+ },
+ "داده‌ها": {
+  "en": "Data",
+  "fr": "Données",
+  "de": "Daten",
+  "tr": "Veriler"
+ },
+ "هفت زنجیره": {
+  "en": "Seven chains",
+  "fr": "Sept chaînes",
+  "de": "Sieben Ketten",
+  "tr": "Yedi zincir"
+ },
+ "پشت این عددها": {
+  "en": "Behind these figures",
+  "fr": "Derrière ces chiffres",
+  "de": "Hinter diesen Zahlen",
+  "tr": "Bu rakamların ardında"
+ },
+ "قیمت آخرین خبری است که به بازار می‌رسد.": {
+  "en": "Price is the last news to reach the market.",
+  "fr": "Le prix est la dernière nouvelle à parvenir au marché.",
+  "de": "Der Preis ist die letzte Nachricht, die den Markt erreicht.",
+  "tr": "Fiyat, piyasaya ulaşan son haberdir."
+ },
+ "پیش از آن کسی سفارشی گذاشته، سفارشی برداشته و پولی جابه‌جا کرده است. ما کل این داستان را می‌خوانیم، نه فقط سطر آخرش را.": {
+  "en": "Before it, someone placed an order, someone withdrew one, and money moved. We read the whole of that story, not just its last line.",
+  "fr": "Avant lui, quelqu’un a passé un ordre, quelqu’un en a retiré un et de l’argent a circulé. Nous lisons toute cette histoire, pas seulement sa dernière ligne.",
+  "de": "Davor hat jemand eine Order platziert, jemand eine zurückgezogen, und Geld hat den Platz gewechselt. Wir lesen diese ganze Geschichte, nicht nur ihre letzte Zeile.",
+  "tr": "Ondan önce biri emir verdi, biri emrini geri çekti ve para el değiştirdi. Biz bu hikâyenin yalnızca son satırını değil, tamamını okuyoruz."
+ },
+ "۱۱ سال": {
+  "en": "11 years",
+  "fr": "11 ans",
+  "de": "11 Jahre",
+  "tr": "11 yıl"
+ },
+ "تاریخچه‌ی بورس تهران": {
+  "en": "of Tehran Stock Exchange history",
+  "fr": "d’historique de la Bourse de Téhéran",
+  "de": "Historie der Teheraner Börse",
+  "tr": "Tahran Borsası geçmişi"
+ },
+ "۱۱٬۲۸۶": {
+  "en": "11,286",
+  "fr": "11 286",
+  "de": "11.286",
+  "tr": "11.286"
+ },
+ "قرارداد اختیار معامله روی ۱۳ نماد پایه، کنارِ ۱٬۲۰۷ نماد سهام و صندوق": {
+  "en": "option contracts on 13 underlying symbols, alongside 1,207 stock and fund symbols",
+  "fr": "contrats d’options sur 13 sous-jacents, aux côtés de 1 207 symboles d’actions et de fonds",
+  "de": "Optionskontrakte auf 13 Basiswerte, neben 1.207 Aktien- und Fondssymbolen",
+  "tr": "13 dayanak sembol üzerinde opsiyon sözleşmesi; ayrıca 1.207 hisse ve fon sembolü"
+ },
+ "۱ ثانیه": {
+  "en": "1 second",
+  "fr": "1 seconde",
+  "de": "1 Sekunde",
+  "tr": "1 saniye"
+ },
+ "دقت هر معامله و هر مظنه": {
+  "en": "resolution of every trade and quote",
+  "fr": "précision de chaque transaction et cotation",
+  "de": "Auflösung jedes Trades und jeder Quotierung",
+  "tr": "her işlem ve kotasyonun çözünürlüğü"
+ },
+ "هر روز": {
+  "en": "Every day",
+  "fr": "Chaque jour",
+  "de": "Jeden Tag",
+  "tr": "Her gün"
+ },
+ "به‌روز و سنجیده": {
+  "en": "updated and checked",
+  "fr": "mis à jour et vérifié",
+  "de": "aktualisiert und geprüft",
+  "tr": "güncellenir ve denetlenir"
+ },
+ "این گزارش حاصل چهار گام است": {
+  "en": "This report is the result of four steps",
+  "fr": "Ce rapport est le fruit de quatre étapes",
+  "de": "Dieser Bericht ist das Ergebnis von vier Schritten",
+  "tr": "Bu rapor dört adımın sonucudur"
+ },
+ "گام ۱": {
+  "en": "Step 1",
+  "fr": "Étape 1",
+  "de": "Schritt 1",
+  "tr": "1. adım"
+ },
+ "گردآوری مرتب داده": {
+  "en": "Orderly data collection",
+  "fr": "Collecte rigoureuse des données",
+  "de": "Geordnete Datenerfassung",
+  "tr": "Düzenli veri toplama"
+ },
+ "هر معامله و هر تغییرِ مظنهٔ خرید و فروش، ثانیه به ثانیه، برای سهمِ پایه و تک‌تکِ قراردادها. هر جلسه با خلاصه‌ی رسمی بورس سنجیده شده و هر نقص داده نام برده می‌شود، نه پنهان.": {
+  "en": "Every trade and every change in the bid and ask quotes, second by second, for the underlying stock and each contract. Every session is checked against the exchange's official summary, and any gap in the data is stated, not hidden.",
+  "fr": "Chaque transaction et chaque variation des cours acheteur et vendeur, seconde par seconde, pour l’action sous-jacente et chacun des contrats. Chaque séance est vérifiée par rapport au récapitulatif officiel de la bourse, et toute lacune dans les données est signalée, non dissimulée.",
+  "de": "Jeder Trade und jede Änderung der Geld- und Briefkurse, Sekunde für Sekunde, für die Basisaktie und jeden einzelnen Kontrakt. Jede Sitzung wird mit der offiziellen Zusammenfassung der Börse abgeglichen; jede Datenlücke wird benannt, nicht verschwiegen.",
+  "tr": "Dayanak hisse ve her bir sözleşme için her işlem ve alış-satış kotasyonlarındaki her değişiklik, saniye saniye. Her seans borsanın resmî özetiyle karşılaştırılır; verideki her eksik gizlenmez, belirtilir."
+ },
+ "سهام": {
+  "en": "Stocks",
+  "fr": "Actions",
+  "de": "Aktien",
+  "tr": "Hisse senetleri"
+ },
+ "صندوق‌ها": {
+  "en": "Funds",
+  "fr": "Fonds",
+  "de": "Fonds",
+  "tr": "Fonlar"
+ },
+ "اختیار معامله": {
+  "en": "Options",
+  "fr": "Options",
+  "de": "Optionen",
+  "tr": "Opsiyonlar"
+ },
+ "گام ۲": {
+  "en": "Step 2",
+  "fr": "Étape 2",
+  "de": "Schritt 2",
+  "tr": "2. adım"
+ },
+ "پلتفرم تحلیل": {
+  "en": "Analysis platform",
+  "fr": "Plateforme d’analyse",
+  "de": "Analyseplattform",
+  "tr": "Analiz platformu"
+ },
+ "از داده‌ی خام، ریزترین ساختار سفارش‌ها و معاملات را بیرون می‌کشد؛ همراه با شبیه‌سازی که اجرای سفارش را روی دفترِ سفارشِ ثبت‌شده بازسازی می‌کند.": {
+  "en": "It extracts the finest structure of orders and trades from the raw data, with a simulator that reconstructs order execution on the recorded order book.",
+  "fr": "Elle extrait des données brutes la structure la plus fine des ordres et des transactions, avec un simulateur qui reconstitue l’exécution des ordres sur le carnet d’ordres enregistré.",
+  "de": "Sie holt aus den Rohdaten die feinste Struktur von Orders und Trades heraus, zusammen mit einem Simulator, der die Orderausführung am aufgezeichneten Orderbuch nachbildet.",
+  "tr": "Ham veriden emir ve işlemlerin en ince yapısını çıkarır; kayıtlı emir defteri üzerinde emir gerçekleşmesini yeniden kuran bir simülatörle birlikte çalışır."
+ },
+ "بیش از ۳۳۰ هزار خط کد": {
+  "en": "Over 330,000 lines of code",
+  "fr": "Plus de 330 000 lignes de code",
+  "de": "Über 330.000 Zeilen Code",
+  "tr": "330 binden fazla kod satırı"
+ },
+ "پایتون، سی‌شارپ و راست": {
+  "en": "Python, C# and Rust",
+  "fr": "Python, C# et Rust",
+  "de": "Python, C# und Rust",
+  "tr": "Python, C# ve Rust"
+ },
+ "گام ۳": {
+  "en": "Step 3",
+  "fr": "Étape 3",
+  "de": "Schritt 3",
+  "tr": "3. adım"
+ },
+ "نوارهای داده‌ی آماده": {
+  "en": "Ready-made data bars",
+  "fr": "Séries de données prêtes à l’emploi",
+  "de": "Fertige Datenreihen",
+  "tr": "Hazır veri serileri"
+ },
+ "داده‌ی خامِ هر نماد و هر قرارداد به سری‌های زمانیِ آماده تبدیل می‌شود؛ هر عدد از همان لحظه‌ای در دسترس است که در بازار واقعی دانستنی بوده.": {
+  "en": "The raw data of every symbol and contract becomes ready-to-use time series; each figure is available only from the moment it could have been known in the real market.",
+  "fr": "Les données brutes de chaque symbole et de chaque contrat deviennent des séries temporelles prêtes à l’emploi ; chaque chiffre n’est disponible qu’à partir du moment où il pouvait être connu sur le marché réel.",
+  "de": "Die Rohdaten jedes Symbols und jedes Kontrakts werden zu fertigen Zeitreihen; jede Zahl ist erst ab dem Moment verfügbar, in dem sie am realen Markt bekannt sein konnte.",
+  "tr": "Her sembol ve sözleşmenin ham verisi hazır zaman serilerine dönüştürülür; her rakam ancak gerçek piyasada bilinebileceği andan itibaren kullanılabilir."
+ },
+ "گام ۴": {
+  "en": "Step 4",
+  "fr": "Étape 4",
+  "de": "Schritt 4",
+  "tr": "4. adım"
+ },
+ "این آزمون": {
+  "en": "This test",
+  "fr": "Ce test",
+  "de": "Dieser Test",
+  "tr": "Bu test"
+ },
+ "سفارش‌های بازارگردان، ثانیه به ثانیه، روی بازارِ ثبت‌شده بازسازی شد؛ هر تصمیم فقط با دادهٔ تا همان لحظه.": {
+  "en": "The market maker's orders were replayed second by second on the recorded market; every decision uses only the data up to that moment.",
+  "fr": "Les ordres du teneur de marché ont été rejoués seconde par seconde sur le marché enregistré ; chaque décision n’utilise que les données disponibles jusqu’à cet instant.",
+  "de": "Die Orders des Market Makers wurden Sekunde für Sekunde am aufgezeichneten Markt nachgespielt; jede Entscheidung nutzt nur die Daten bis zu diesem Moment.",
+  "tr": "Piyasa yapıcının emirleri kayıtlı piyasa üzerinde saniye saniye yeniden oynatıldı; her karar yalnızca o ana kadarki veriyi kullanır."
+ },
+ "برتری‌های ما": {
+  "en": "Our strengths",
+  "fr": "Nos atouts",
+  "de": "Unsere Stärken",
+  "tr": "Üstünlüklerimiz"
+ },
+ "عمق داده": {
+  "en": "Depth of data",
+  "fr": "Profondeur des données",
+  "de": "Datentiefe",
+  "tr": "Veri derinliği"
+ },
+ "داده‌ی بازار تا ریزترین سطح سفارش و معامله، ثانیه به ثانیه؛ از جمله داده‌هایی که سایت بورس نگه نمی‌دارد.": {
+  "en": "Market data down to the finest order and trade, second by second, including data the exchange's website does not keep.",
+  "fr": "Des données de marché jusqu’au niveau le plus fin des ordres et des transactions, seconde par seconde, y compris des données que le site de la bourse ne conserve pas.",
+  "de": "Marktdaten bis zur feinsten Ebene von Orders und Trades, Sekunde für Sekunde, einschließlich Daten, die die Website der Börse nicht aufbewahrt.",
+  "tr": "Emir ve işlemin en ince düzeyine kadar, saniye saniye piyasa verisi; borsa sitesinin saklamadığı veriler dahil."
+ },
+ "پلتفرم تحلیل اختصاصی": {
+  "en": "Our own analysis platform",
+  "fr": "Plateforme d’analyse propriétaire",
+  "de": "Eigene Analyseplattform",
+  "tr": "Kendi analiz platformumuz"
+ },
+ "ابزار تحلیل را خودمان برای همین بازار ساخته‌ایم؛ هر ایده‌ی تازه روی کل بازار سنجیده می‌شود، بدونِ آینده‌بینی.": {
+  "en": "We built the analysis tools ourselves, for this very market; every new idea is measured on the whole market, without look-ahead.",
+  "fr": "Nous avons créé nous-mêmes les outils d’analyse, spécialement pour ce marché ; chaque nouvelle idée est évaluée sur l’ensemble du marché, sans biais d’anticipation.",
+  "de": "Die Analysewerkzeuge haben wir selbst für genau diesen Markt gebaut; jede neue Idee wird am gesamten Markt gemessen, ohne Vorausschau.",
+  "tr": "Analiz araçlarını tam da bu piyasa için kendimiz geliştirdik; her yeni fikir, geleceğe bakmadan tüm piyasada ölçülür."
+ },
+ "اجرای واقع‌بینانه": {
+  "en": "Realistic execution",
+  "fr": "Exécution réaliste",
+  "de": "Realistische Ausführung",
+  "tr": "Gerçekçi emir gerçekleşmesi"
+ },
+ "سفارشِ ما فقط وقتی معامله‌شده حساب می‌شود که در بازارِ همان ثانیه معامله‌ای به قیمتِ ما رسیده باشد، و فقط بخشی از آن معامله سهمِ ما می‌شود.": {
+  "en": "Our order counts as filled only when a trade reached our price in the market in that same second, and only part of that trade becomes ours.",
+  "fr": "Notre ordre n’est considéré comme exécuté que si une transaction a atteint notre prix sur le marché dans la même seconde, et seule une partie de cette transaction nous revient.",
+  "de": "Unsere Order gilt nur dann als ausgeführt, wenn am Markt in derselben Sekunde ein Trade unseren Preis erreicht hat, und nur ein Teil dieses Trades fällt uns zu.",
+  "tr": "Emrimiz ancak aynı saniyede piyasada bir işlem fiyatımıza ulaştığında gerçekleşmiş sayılır ve o işlemin yalnızca bir kısmı bizim olur."
+ },
+ "بازارگردانیِ هوشمند": {
+  "en": "Smart market making",
+  "fr": "Une tenue de marché intelligente",
+  "de": "Intelligentes Market-Making",
+  "tr": "Akıllı piyasa yapıcılığı"
+ },
+ "درآمد از فاصلهٔ خرید و فروش، با سرمایهٔ کنترل‌شده.": {
+  "en": "Income from the spread, with controlled capital.",
+  "fr": "Un revenu tiré de la fourchette, avec un capital maîtrisé.",
+  "de": "Ertrag aus dem Spread, mit kontrolliertem Kapital.",
+  "tr": "Kontrollü sermayeyle alış-satış farkından gelir."
+ },
+ "درآمد از فاصلهٔ قیمت": {
+  "en": "Income from the price gap",
+  "fr": "Revenu tiré de l’écart de prix",
+  "de": "Ertrag aus dem Preisabstand",
+  "tr": "Fiyat farkından gelir"
+ },
+ "نه از حدس زدنِ جهتِ بازار": {
+  "en": "not from guessing the market's direction",
+  "fr": "et non d’un pari sur la direction du marché",
+  "de": "nicht aus dem Erraten der Marktrichtung",
+  "tr": "piyasanın yönünü tahmin etmekten değil"
+ },
+ "تصمیم بر پایه‌ی داده": {
+  "en": "Decisions based on data",
+  "fr": "Des décisions fondées sur les données",
+  "de": "Entscheidungen auf Datenbasis",
+  "tr": "Veriye dayalı karar"
+ },
+ "هر مظنه از داده‌ی واقعیِ همان لحظهٔ بازار می‌آید": {
+  "en": "every quote comes from the market's real data at that very moment",
+  "fr": "chaque cotation repose sur les données réelles du marché à cet instant",
+  "de": "jede Quotierung stammt aus den echten Marktdaten genau dieses Moments",
+  "tr": "her kotasyon piyasanın o anki gerçek verisinden gelir"
+ },
+ "بدون سلیقه": {
+  "en": "No personal taste",
+  "fr": "Sans subjectivité",
+  "de": "Kein persönliches Ermessen",
+  "tr": "Kişisel tercih yok"
+ },
+ "یک قاعده برای همه‌ی قراردادها و همه‌ی سال‌ها": {
+  "en": "one rule for all contracts and all years",
+  "fr": "une seule règle pour tous les contrats et toutes les années",
+  "de": "eine Regel für alle Kontrakte und alle Jahre",
+  "tr": "tüm sözleşmeler ve tüm yıllar için tek kural"
+ },
+ "سرمایهٔ کنترل‌شده": {
+  "en": "Controlled capital",
+  "fr": "Capital maîtrisé",
+  "de": "Kontrolliertes Kapital",
+  "tr": "Kontrollü sermaye"
+ },
+ "هر زنجیره سقفِ پولِ درگیرِ خودش را دارد": {
+  "en": "each chain has its own cap on the money in use",
+  "fr": "chaque chaîne a son propre plafond de capital engagé",
+  "de": "jede Kette hat ihre eigene Obergrenze für das eingesetzte Geld",
+  "tr": "her zincirin kullanılan para için kendi tavanı vardır"
+ },
+ "ریسکِ محدود": {
+  "en": "Limited risk",
+  "fr": "Risque limité",
+  "de": "Begrenztes Risiko",
+  "tr": "Sınırlı risk"
+ },
+ "هر قرارداد سقفِ موقعیت دارد": {
+  "en": "each contract has a position cap",
+  "fr": "chaque contrat a un plafond de position",
+  "de": "jeder Kontrakt hat eine Positionsobergrenze",
+  "tr": "her sözleşmenin bir pozisyon tavanı vardır"
+ },
+ "آزموده": {
+  "en": "Tested",
+  "fr": "Testé",
+  "de": "Getestet",
+  "tr": "Test edildi"
+ },
+ "آزمون از فروردینِ ۱۴۰۳ تا ۶ دیِ ۱۴۰۵ روی داده‌ی واقعی؛ هر تصمیم فقط با داده‌ی تا همان لحظه": {
+  "en": "tested on real data from March 2024 to 27 December 2026; every decision uses only the data up to that moment",
+  "fr": "test sur données réelles de mars 2024 au 27 décembre 2026 ; chaque décision n’utilise que les données disponibles jusqu’à cet instant",
+  "de": "auf echten Daten von März 2024 bis 27. Dezember 2026 getestet; jede Entscheidung nutzt nur die Daten bis zu diesem Moment",
+  "tr": "Mart 2024’ten 27 Aralık 2026’ya kadar gerçek verilerle test edildi; her karar yalnızca o ana kadarki veriyi kullanır"
+ },
+ "برتری ما در ریزترین داده‌ی بازار است": {
+  "en": "Our strength is in the market's finest data",
+  "fr": "Notre atout réside dans les données les plus fines du marché",
+  "de": "Unsere Stärke liegt in den feinsten Daten des Marktes",
+  "tr": "Üstünlüğümüz piyasanın en ince verisinde"
+ },
+ "دفترِ سفارشِ هر قرارداد، ثانیه به ثانیه": {
+  "en": "Each contract's order book, second by second",
+  "fr": "Le carnet d’ordres de chaque contrat, seconde par seconde",
+  "de": "Das Orderbuch jedes Kontrakts, Sekunde für Sekunde",
+  "tr": "Her sözleşmenin emir defteri, saniye saniye"
+ },
+ "بهترین مظنهٔ خرید و فروش و مقدارش، برای تک‌تکِ قراردادهای هر زنجیره.": {
+  "en": "The best bid and ask and their size, for every contract in each chain.",
+  "fr": "Les meilleurs cours acheteur et vendeur et leurs quantités, pour chacun des contrats de chaque chaîne.",
+  "de": "Der beste Geld- und Briefkurs samt Volumen, für jeden Kontrakt jeder Kette.",
+  "tr": "Her zincirdeki her sözleşme için en iyi alış ve satış fiyatı ile miktarı."
+ },
+ "معامله‌های سهمِ پایه و کلِ زنجیره": {
+  "en": "Trades in the underlying stock and the whole chain",
+  "fr": "Les transactions sur l’action sous-jacente et sur toute la chaîne",
+  "de": "Trades in der Basisaktie und der gesamten Kette",
+  "tr": "Dayanak hissedeki ve tüm zincirdeki işlemler"
+ },
+ "تا مظنه‌های ما با حرکتِ بازار جابه‌جا شوند.": {
+  "en": "So that our quotes move with the market.",
+  "fr": "Pour que nos cotations suivent les mouvements du marché.",
+  "de": "Damit sich unsere Quotierungen mit dem Markt bewegen.",
+  "tr": "Kotasyonlarımızın piyasayla birlikte hareket etmesi için."
+ },
+ "شبیه‌سازِ اجرا": {
+  "en": "Execution simulator",
+  "fr": "Simulateur d’exécution",
+  "de": "Ausführungssimulator",
+  "tr": "Emir gerçekleştirme simülatörü"
+ },
+ "برای هر معامله کنترل می‌کند که در بازارِ همان ثانیه واقعاً شدنی بوده باشد.": {
+  "en": "For each trade, it checks that the trade was really possible in the market in that same second.",
+  "fr": "Pour chaque transaction, il vérifie qu’elle était réellement possible sur le marché dans la même seconde.",
+  "de": "Er prüft bei jedem Trade, ob er am Markt in derselben Sekunde wirklich möglich war.",
+  "tr": "Her işlem için, o işlemin aynı saniyede piyasada gerçekten mümkün olduğunu denetler."
+ },
+ "یک روش، هفت زنجیره": {
+  "en": "One method, seven chains",
+  "fr": "Une méthode, sept chaînes",
+  "de": "Eine Methode, sieben Ketten",
+  "tr": "Tek yöntem, yedi zincir"
+ },
+ "هفت زنجیرهٔ اختیارِ معامله با یک روش: اهرم، شستا، وبملت، خودرو، فملی، خساپا و وتجارت. «زنجیره» یعنی همهٔ قراردادهای اختیارِ معاملهٔ یک نمادِ پایه. در هر زنجیره، هر روز روی پرمعامله‌ترین قراردادها مظنهٔ خرید و فروش گذاشته می‌شود.": {
+  "en": "Seven option chains with one method: Ahrom, Shasta, Vebmellat, Khodro, Fameli, Khesapa and Vatejarat. A “chain” is all the option contracts on one underlying symbol. In each chain, bids and asks are quoted every day on the most traded contracts.",
+  "fr": "Sept chaînes d’options avec une seule méthode : Ahrom, Shasta, Vebmellat, Khodro, Fameli, Khesapa et Vatejarat. Une « chaîne » regroupe tous les contrats d’options sur un même sous-jacent. Dans chaque chaîne, des cours acheteur et vendeur sont affichés chaque jour sur les contrats les plus traités.",
+  "de": "Sieben Optionsketten mit einer Methode: Ahrom, Shasta, Vebmellat, Khodro, Fameli, Khesapa und Vatejarat. Eine „Kette“ umfasst alle Optionskontrakte auf einen Basiswert. In jeder Kette werden täglich in den meistgehandelten Kontrakten Geld- und Briefkurse gestellt.",
+  "tr": "Tek yöntemle yedi opsiyon zinciri: Ahrom, Shasta, Vebmellat, Khodro, Fameli, Khesapa ve Vatejarat. “Zincir”, bir dayanak sembol üzerindeki tüm opsiyon sözleşmeleridir. Her zincirde, her gün en çok işlem gören sözleşmelerde alış ve satış kotasyonu verilir."
+ },
+ "دو سمت:": {
+  "en": "Two sides:",
+  "fr": "Deux côtés :",
+  "de": "Zwei Seiten:",
+  "tr": "İki taraf:"
+ },
+ "در هر قرارداد هم مظنهٔ خرید هست و هم مظنهٔ فروش؛ درآمد از فاصلهٔ این دو است.": {
+  "en": "in every contract there is both a bid and an ask; the income comes from the gap between them.",
+  "fr": "chaque contrat comporte à la fois un cours acheteur et un cours vendeur ; le revenu provient de l’écart entre les deux.",
+  "de": "in jedem Kontrakt gibt es sowohl einen Geld- als auch einen Briefkurs; der Ertrag kommt aus dem Abstand dazwischen.",
+  "tr": "her sözleşmede hem alış hem satış kotasyonu vardır; gelir ikisi arasındaki farktan gelir."
+ },
+ "کنترلِ ریسک:": {
+  "en": "Risk control:",
+  "fr": "Contrôle du risque :",
+  "de": "Risikokontrolle:",
+  "tr": "Risk kontrolü:"
+ },
+ "هر قرارداد سقفِ موقعیت دارد و هر زنجیره سقفِ پولِ درگیر.": {
+  "en": "each contract has a position cap, and each chain a cap on the money in use.",
+  "fr": "chaque contrat a un plafond de position, et chaque chaîne un plafond de capital engagé.",
+  "de": "jeder Kontrakt hat eine Positionsobergrenze und jede Kette eine Obergrenze für das eingesetzte Geld.",
+  "tr": "her sözleşmenin pozisyon tavanı, her zincirin de kullanılan para tavanı vardır."
+ },
+ "سرمایهٔ درگیر:": {
+  "en": "Capital in use:",
+  "fr": "Capital engagé :",
+  "de": "Eingesetztes Kapital:",
+  "tr": "Kullanılan sermaye:"
+ },
+ "پولِ موقعیت‌های خریدِ باز به‌اضافهٔ پولِ سفارش‌های خریدِ ایستاده، در شلوغ‌ترین لحظه. وجهِ تضمینِ موقعیت‌های فروش جداست و در این عدد نیست.": {
+  "en": "the money in open long positions plus the money in resting buy orders, at the busiest moment. Margin for short positions is separate and not part of this figure.",
+  "fr": "l’argent des positions acheteuses ouvertes, plus celui des ordres d’achat en carnet, au moment le plus chargé. La marge des positions vendeuses est distincte et n’entre pas dans ce chiffre.",
+  "de": "das Geld in offenen Long-Positionen plus das Geld in wartenden Kauforders, im geschäftigsten Moment. Die Margin für Short-Positionen ist getrennt und in dieser Zahl nicht enthalten.",
+  "tr": "en yoğun anda, açık uzun pozisyonlardaki para ile bekleyen alış emirlerindeki paranın toplamı. Kısa pozisyonların teminatı ayrıdır ve bu rakama dahil değildir."
+ },
+ "درآمدِ هر روز:": {
+  "en": "Daily income:",
+  "fr": "Revenu quotidien :",
+  "de": "Tagesertrag:",
+  "tr": "Günlük gelir:"
+ },
+ "موقعیت‌ها تا پایانِ همان روز بسته می‌شوند؛ درآمدِ روز بعد از کارمزد حساب شده و افت‌ها از درآمدِ پایانِ روز سنجیده شده‌اند، نه لحظه به لحظه.": {
+  "en": "positions are closed by the end of the same day; the day's income is after fees, and drawdowns are measured on end-of-day income, not moment by moment.",
+  "fr": "les positions sont clôturées avant la fin de la journée ; le revenu du jour est calculé après frais, et les drawdowns sont mesurés sur le revenu de fin de journée, non d’instant en instant.",
+  "de": "Positionen werden bis zum Ende desselben Tages geschlossen; der Tagesertrag versteht sich nach Gebühren, und Drawdowns werden am Ertrag zum Tagesende gemessen, nicht von Moment zu Moment.",
+  "tr": "pozisyonlar aynı günün sonuna kadar kapatılır; günün geliri komisyon sonrasıdır ve düşüşler anlık değil, gün sonu geliri üzerinden ölçülür."
+ },
+ "همهٔ عددها با کارمزد حساب شده‌اند.": {
+  "en": "All figures include fees.",
+  "fr": "Tous les chiffres tiennent compte des frais.",
+  "de": "Alle Zahlen berücksichtigen Gebühren.",
+  "tr": "Tüm rakamlar komisyonları içerir."
+ },
+ "برای مقایسه، بازدهِ شاخصِ کلِ بورس در همان مدت کنارِ هر سال آمده است. روی هر کارت بزنید تا جزئیاتش را ببینید.": {
+  "en": "For comparison, the return of the exchange's overall index (TEDPIX) over the same period is shown next to each year. Click a card to see its details.",
+  "fr": "À titre de comparaison, le rendement de l’indice général de la bourse (TEDPIX) sur la même période figure à côté de chaque année. Cliquez sur une carte pour en voir le détail.",
+  "de": "Zum Vergleich steht neben jedem Jahr die Rendite des Gesamtindex der Börse (TEDPIX) im selben Zeitraum. Klicken Sie auf eine Karte, um die Details zu sehen.",
+  "tr": "Karşılaştırma için her yılın yanında borsa genel endeksinin (TEDPIX) aynı dönemdeki getirisi verilmiştir. Ayrıntılar için bir karta tıklayın."
+ },
+ "میلیارد تومان": {
+  "en": "billion toman",
+  "fr": "milliards de tomans",
+  "de": "Milliarden Toman",
+  "tr": "milyar toman"
+ },
+ "میلیون تومان": {
+  "en": "million toman",
+  "fr": "millions de tomans",
+  "de": "Millionen Toman",
+  "tr": "milyon toman"
+ },
+ "برابر": {
+  "en": "×",
+  "fr": "×",
+  "de": "×",
+  "tr": "×"
+ },
+ "ندارد": {
+  "en": "none",
+  "fr": "aucun",
+  "de": "keiner",
+  "tr": "yok"
+ },
+ "کمتر از": {
+  "en": "<",
+  "fr": "<",
+  "de": "<",
+  "tr": "<"
+ },
+ "تا": {
+  "en": "–",
+  "fr": "–",
+  "de": "–",
+  "tr": "–"
+ },
+ "درآمدِ ۹ ماهِ ۱۴۰۵ به سرمایهٔ درگیر": {
+  "en": "income in the first 9 months of 2026/27, relative to capital in use",
+  "fr": "revenu des 9 premiers mois de 2026/27 rapporté au capital engagé",
+  "de": "Ertrag der ersten 9 Monate 2026/27 im Verhältnis zum eingesetzten Kapital",
+  "tr": "2026/27’nin ilk 9 ayındaki gelirin kullanılan sermayeye oranı"
+ },
+ "درآمد": {
+  "en": "Income",
+  "fr": "Revenu",
+  "de": "Ertrag",
+  "tr": "Gelir"
+ },
+ "· سرمایهٔ درگیر": {
+  "en": "· capital in use",
+  "fr": "· capital engagé",
+  "de": "· eingesetztes Kapital",
+  "tr": "· kullanılan sermaye"
+ },
+ "ماه‌های سودده در ۱۴۰۵:": {
+  "en": "Profitable months in 2026/27:",
+  "fr": "Mois gagnants en 2026/27 :",
+  "de": "Gewinnmonate 2026/27:",
+  "tr": "2026/27’de kârlı aylar:"
+ },
+ "از": {
+  "en": "of",
+  "fr": "sur",
+  "de": "von",
+  "tr": "/"
+ },
+ "برابرِ سرمایهٔ درگیر، ۱۴۰۵": {
+  "en": "times the capital in use, 2026/27",
+  "fr": "fois le capital engagé, 2026/27",
+  "de": "-fache des eingesetzten Kapitals, 2026/27",
+  "tr": "katı, kullanılan sermayenin; 2026/27"
+ },
+ "درآمدِ ۱۴۰۵ (تا ۶ دی)": {
+  "en": "Income 2026/27 (to 27 Dec)",
+  "fr": "Revenu 2026/27 (au 27 déc.)",
+  "de": "Ertrag 2026/27 (bis 27. Dez.)",
+  "tr": "2026/27 geliri (27 Aralık’a kadar)"
+ },
+ "بیشترین سرمایهٔ درگیر": {
+  "en": "Highest capital in use",
+  "fr": "Capital engagé maximal",
+  "de": "Höchstes eingesetztes Kapital",
+  "tr": "En yüksek kullanılan sermaye"
+ },
+ "ماه‌های سودده": {
+  "en": "Profitable months",
+  "fr": "Mois gagnants",
+  "de": "Gewinnmonate",
+  "tr": "Kârlı aylar"
+ },
+ "روزهای زیان‌ده": {
+  "en": "Losing days",
+  "fr": "Jours perdants",
+  "de": "Verlusttage",
+  "tr": "Zararlı günler"
+ },
+ "سرمایهٔ درگیر": {
+  "en": "Capital in use",
+  "fr": "Capital engagé",
+  "de": "Eingesetztes Kapital",
+  "tr": "Kullanılan sermaye"
+ },
+ "شاخصِ کل": {
+  "en": "TEDPIX",
+  "fr": "TEDPIX",
+  "de": "TEDPIX",
+  "tr": "TEDPIX"
+ },
+ "، هر یک میلیارد تومان سرمایهٔ درگیر": {
+  "en": ", per billion toman of capital in use",
+  "fr": ", par milliard de tomans de capital engagé",
+  "de": ", je Milliarde Toman eingesetztes Kapital",
+  "tr": ", kullanılan her bir milyar toman sermaye için"
+ },
+ "میلیارد تومان درآمد": {
+  "en": "billion toman of income",
+  "fr": "milliards de tomans de revenu",
+  "de": "Milliarden Toman Ertrag",
+  "tr": "milyar toman gelir"
+ },
+ "سودِ همین پول در شاخصِ کل، همین مدت:": {
+  "en": "Profit of the same money in the TEDPIX index, same period:",
+  "fr": "Gain de la même somme dans l’indice TEDPIX, même période :",
+  "de": "Gewinn desselben Geldes im TEDPIX-Index, gleicher Zeitraum:",
+  "tr": "Aynı paranın aynı dönemde TEDPIX endeksindeki kazancı:"
+ },
+ "میلیارد": {
+  "en": "billion",
+  "fr": "Md",
+  "de": "Mrd.",
+  "tr": "milyar"
+ },
+ "هر زنجیره جدا، ۱۴۰۵": {
+  "en": "Each chain on its own, 2026/27",
+  "fr": "Chaque chaîne séparément, 2026/27",
+  "de": "Jede Kette einzeln, 2026/27",
+  "tr": "Her zincir ayrı ayrı, 2026/27"
+ },
+ "از اولِ ۱۴۰۵ تا ۶ دی. هر زنجیره سرمایه و سقفِ خودش را دارد.": {
+  "en": "From 21 March to 27 December 2026. Each chain has its own capital and cap.",
+  "fr": "Du 21 mars au 27 décembre 2026. Chaque chaîne a son propre capital et son propre plafond.",
+  "de": "Vom 21. März bis 27. Dezember 2026. Jede Kette hat ihr eigenes Kapital und ihre eigene Obergrenze.",
+  "tr": "21 Mart – 27 Aralık 2026. Her zincirin kendi sermayesi ve tavanı vardır."
+ },
+ "زنجیره": {
+  "en": "Chain",
+  "fr": "Chaîne",
+  "de": "Kette",
+  "tr": "Zincir"
+ },
+ "درآمد به سرمایه": {
+  "en": "Income to capital",
+  "fr": "Revenu / capital",
+  "de": "Ertrag zu Kapital",
+  "tr": "Gelir / sermaye"
+ },
+ "آزمون روی دادهٔ واقعیِ گذشته": {
+  "en": "Tested on real past data",
+  "fr": "Test sur données historiques réelles",
+  "de": "Auf echten historischen Daten getestet",
+  "tr": "Gerçek geçmiş verilerle test edildi"
+ },
+ "درآمدِ ۱۴۰۵ (۹ ماه) به سرمایهٔ درگیر": {
+  "en": "Income 2026/27 (9 months) relative to capital in use",
+  "fr": "Revenu 2026/27 (9 mois) rapporté au capital engagé",
+  "de": "Ertrag 2026/27 (9 Monate) im Verhältnis zum eingesetzten Kapital",
+  "tr": "2026/27 geliri (9 ay) / kullanılan sermaye"
+ },
+ "درآمدِ ۱۴۰۵، میلیارد تومان": {
+  "en": "Income 2026/27, billion toman",
+  "fr": "Revenu 2026/27, milliards de tomans",
+  "de": "Ertrag 2026/27, Milliarden Toman",
+  "tr": "2026/27 geliri, milyar toman"
+ },
+ "بیشترین سرمایهٔ درگیر، میلیارد تومان": {
+  "en": "Highest capital in use, billion toman",
+  "fr": "Capital engagé maximal, milliards de tomans",
+  "de": "Höchstes eingesetztes Kapital, Milliarden Toman",
+  "tr": "En yüksek kullanılan sermaye, milyar toman"
+ },
+ "روزهای زیان‌ده در ۱۴۰۵": {
+  "en": "Losing days in 2026/27",
+  "fr": "Jours perdants en 2026/27",
+  "de": "Verlusttage 2026/27",
+  "tr": "2026/27’de zararlı günler"
+ },
+ "درآمدِ انباشته و سرمایهٔ درگیر": {
+  "en": "Cumulative income and capital in use",
+  "fr": "Revenu cumulé et capital engagé",
+  "de": "Kumulierter Ertrag und eingesetztes Kapital",
+  "tr": "Birikimli gelir ve kullanılan sermaye"
+ },
+ "میلیارد تومان. خطِ پررنگ: جمعِ درآمد از اولِ بازه. خطِ کم‌رنگ: سرمایه‌ای که هر روز درگیر بوده.": {
+  "en": "Billion toman. Bold line: total income since the start of the period. Thin line: the capital in use each day.",
+  "fr": "Milliards de tomans. Trait épais : revenu total depuis le début de la période. Trait fin : capital engagé chaque jour.",
+  "de": "Milliarden Toman. Kräftige Linie: Gesamtertrag seit Beginn des Zeitraums. Dünne Linie: das täglich eingesetzte Kapital.",
+  "tr": "Milyar toman. Kalın çizgi: dönem başından beri toplam gelir. İnce çizgi: her gün kullanılan sermaye."
+ },
+ "درآمدِ هر ماه": {
+  "en": "Income by month",
+  "fr": "Revenu par mois",
+  "de": "Ertrag je Monat",
+  "tr": "Aylık gelir"
+ },
+ "میلیون تومان؛ سبز سود، قرمز زیان": {
+  "en": "Million toman; green is profit, red is loss",
+  "fr": "Millions de tomans ; vert : gain, rouge : perte",
+  "de": "Millionen Toman; Grün ist Gewinn, Rot ist Verlust",
+  "tr": "Milyon toman; yeşil kâr, kırmızı zarar"
+ },
+ "ریزش‌ها": {
+  "en": "Drawdowns",
+  "fr": "Drawdowns",
+  "de": "Drawdowns",
+  "tr": "Düşüşler"
+ },
+ "فاصلهٔ درآمدِ انباشته از بالاترین نقطه‌اش، به درصدِ سرمایهٔ درگیر": {
+  "en": "Distance of cumulative income from its highest point, as a percentage of the capital in use",
+  "fr": "Écart entre le revenu cumulé et son plus haut, en pourcentage du capital engagé",
+  "de": "Abstand des kumulierten Ertrags von seinem Höchststand, in Prozent des eingesetzten Kapitals",
+  "tr": "Birikimli gelirin en yüksek noktasına uzaklığı, kullanılan sermayenin yüzdesi olarak"
+ },
+ "سهمِ هر زنجیره از درآمدِ هر ماه": {
+  "en": "Each chain's share of the monthly income",
+  "fr": "Part de chaque chaîne dans le revenu mensuel",
+  "de": "Anteil jeder Kette am Monatsertrag",
+  "tr": "Her zincirin aylık gelirdeki payı"
+ },
+ "میلیون تومان. با زدن روی نامِ هر زنجیره، آن زنجیره برداشته یا دوباره نشان داده می‌شود.": {
+  "en": "Million toman. Click a chain's name to hide it or show it again.",
+  "fr": "Millions de tomans. Cliquez sur le nom d’une chaîne pour la masquer ou l’afficher de nouveau.",
+  "de": "Millionen Toman. Klicken Sie auf den Namen einer Kette, um sie aus- oder wieder einzublenden.",
+  "tr": "Milyon toman. Bir zinciri gizlemek veya yeniden göstermek için adına tıklayın."
+ },
+ "ریسک در یک نگاه": {
+  "en": "Risk at a glance",
+  "fr": "Le risque en un coup d’œil",
+  "de": "Risiko auf einen Blick",
+  "tr": "Bir bakışta risk"
+ },
+ "سالِ ۱۴۰۵، تا ۶ دی": {
+  "en": "2026/27, to 27 December",
+  "fr": "2026/27, jusqu’au 27 décembre",
+  "de": "2026/27, bis 27. Dezember",
+  "tr": "2026/27, 27 Aralık’a kadar"
+ },
+ "بیشترین افت، از سرمایه": {
+  "en": "Maximum drawdown, of capital",
+  "fr": "Drawdown maximal, du capital",
+  "de": "Maximaler Drawdown, vom Kapital",
+  "tr": "En büyük düşüş, sermayeye göre"
+ },
+ "بهترین ماه": {
+  "en": "Best month",
+  "fr": "Meilleur mois",
+  "de": "Bester Monat",
+  "tr": "En iyi ay"
+ },
+ "ضعیف‌ترین ماه": {
+  "en": "Weakest month",
+  "fr": "Mois le plus faible",
+  "de": "Schwächster Monat",
+  "tr": "En zayıf ay"
+ },
+ "بدترین روز": {
+  "en": "Worst day",
+  "fr": "Pire jour",
+  "de": "Schlechtester Tag",
+  "tr": "En kötü gün"
+ },
+ "بی‌زیان": {
+  "en": "no loss",
+  "fr": "sans perte",
+  "de": "kein Verlust",
+  "tr": "zararsız"
+ },
+ "میانگینِ درآمدِ هر روزِ معاملاتی": {
+  "en": "Average income per trading day",
+  "fr": "Revenu moyen par jour de bourse",
+  "de": "Durchschnittsertrag je Handelstag",
+  "tr": "İşlem günü başına ortalama gelir"
+ },
+ "معامله در هر روز": {
+  "en": "Trades per day",
+  "fr": "Transactions par jour",
+  "de": "Trades pro Tag",
+  "tr": "Günlük işlem sayısı"
+ },
+ "ارزشِ معامله در هر روز": {
+  "en": "Value traded per day",
+  "fr": "Montant traité par jour",
+  "de": "Handelswert pro Tag",
+  "tr": "Günlük işlem değeri"
+ },
+ "سال به سال": {
+  "en": "Year by year",
+  "fr": "Année par année",
+  "de": "Jahr für Jahr",
+  "tr": "Yıl yıl"
+ },
+ "عددِ بزرگ: درآمدِ سال تقسیم بر بیشترین سرمایهٔ درگیرِ همان سال. برچسبِ رنگی: بازدهِ شاخصِ کلِ بورس در همان مدت، برای مقایسه.": {
+  "en": "Large figure: the year's income divided by that year's highest capital in use. Coloured tag: the return of the TEDPIX index over the same period, for comparison. Years follow the Iranian calendar and begin around 21 March.",
+  "fr": "Grand chiffre : revenu de l’année divisé par le capital engagé maximal de cette même année. Étiquette colorée : rendement de l’indice TEDPIX sur la même période, à titre de comparaison. Les années suivent le calendrier iranien et commencent vers le 21 mars.",
+  "de": "Große Zahl: Jahresertrag geteilt durch das höchste eingesetzte Kapital desselben Jahres. Farbiges Etikett: Rendite des TEDPIX-Index im selben Zeitraum, zum Vergleich. Die Jahre folgen dem iranischen Kalender und beginnen um den 21. März.",
+  "tr": "Büyük rakam: yıllık gelirin aynı yılın en yüksek kullanılan sermayesine bölümü. Renkli etiket: karşılaştırma için TEDPIX endeksinin aynı dönemdeki getirisi. Yıllar İran takvimine göredir ve 21 Mart dolaylarında başlar."
+ },
+ "۱۴۰۳ تا ۱۴۰۵": {
+  "en": "2024/25 – 2026/27",
+  "fr": "2024/25 – 2026/27",
+  "de": "2024/25 – 2026/27",
+  "tr": "2024/25 – 2026/27"
+ },
+ "درآمدِ انباشته": {
+  "en": "Cumulative income",
+  "fr": "Revenu cumulé",
+  "de": "Kumulierter Ertrag",
+  "tr": "Birikimli gelir"
+ },
+ "سرمایهٔ درگیرِ روز": {
+  "en": "Capital in use that day",
+  "fr": "Capital engagé du jour",
+  "de": "Eingesetztes Kapital des Tages",
+  "tr": "O gün kullanılan sermaye"
+ },
+ "درآمدِ ماه": {
+  "en": "Income of the month",
+  "fr": "Revenu du mois",
+  "de": "Monatsertrag",
+  "tr": "Aylık gelir"
+ },
+ "درآمد:": {
+  "en": "Income:",
+  "fr": "Revenu :",
+  "de": "Ertrag:",
+  "tr": "Gelir:"
+ },
+ "از سرمایهٔ درگیر": {
+  "en": "of the capital in use",
+  "fr": "du capital engagé",
+  "de": "des eingesetzten Kapitals",
+  "tr": "(kullanılan sermayeye göre)"
+ },
+ "هفت زنجیره با هم": {
+  "en": "Seven chains together",
+  "fr": "Les sept chaînes réunies",
+  "de": "Sieben Ketten zusammen",
+  "tr": "Yedi zincir birlikte"
+ },
+ "کلِ دفترِ بازارگردانی": {
+  "en": "The whole market-making book",
+  "fr": "L’ensemble du portefeuille de tenue de marché",
+  "de": "Das gesamte Market-Making-Buch",
+  "tr": "Tüm piyasa yapıcılığı portföyü"
+ },
+ "اهرم": {
+  "en": "Ahrom",
+  "fr": "Ahrom",
+  "de": "Ahrom",
+  "tr": "Ahrom"
+ },
+ "شستا": {
+  "en": "Shasta",
+  "fr": "Shasta",
+  "de": "Shasta",
+  "tr": "Shasta"
+ },
+ "وبملت": {
+  "en": "Vebmellat",
+  "fr": "Vebmellat",
+  "de": "Vebmellat",
+  "tr": "Vebmellat"
+ },
+ "خودرو": {
+  "en": "Khodro",
+  "fr": "Khodro",
+  "de": "Khodro",
+  "tr": "Khodro"
+ },
+ "فملی": {
+  "en": "Fameli",
+  "fr": "Fameli",
+  "de": "Fameli",
+  "tr": "Fameli"
+ },
+ "خساپا": {
+  "en": "Khesapa",
+  "fr": "Khesapa",
+  "de": "Khesapa",
+  "tr": "Khesapa"
+ },
+ "وتجارت": {
+  "en": "Vatejarat",
+  "fr": "Vatejarat",
+  "de": "Vatejarat",
+  "tr": "Vatejarat"
+ },
+ "تا ۶ دی": {
+  "en": "to 27 Dec",
+  "fr": "au 27 déc.",
+  "de": "bis 27. Dez.",
+  "tr": "27 Aralık’a kadar"
+ },
+ "زنجیرهٔ اهرم": {
+  "en": "Ahrom chain",
+  "fr": "Chaîne Ahrom",
+  "de": "Ahrom-Kette",
+  "tr": "Ahrom zinciri"
+ },
+ "بزرگ‌ترین زنجیره": {
+  "en": "The largest chain",
+  "fr": "La plus grande chaîne",
+  "de": "Die größte Kette",
+  "tr": "En büyük zincir"
+ },
+ "شش زنجیرهٔ دیگر": {
+  "en": "The other six chains",
+  "fr": "Les six autres chaînes",
+  "de": "Die sechs anderen Ketten",
+  "tr": "Diğer altı zincir"
+ },
+ "شستا، وبملت، خودرو، فملی، خساپا، وتجارت": {
+  "en": "Shasta, Vebmellat, Khodro, Fameli, Khesapa, Vatejarat",
+  "fr": "Shasta, Vebmellat, Khodro, Fameli, Khesapa, Vatejarat",
+  "de": "Shasta, Vebmellat, Khodro, Fameli, Khesapa, Vatejarat",
+  "tr": "Shasta, Vebmellat, Khodro, Fameli, Khesapa, Vatejarat"
+ },
+ "مدلِ سبدگردانی، سه صندوق": {
+  "en": "Portfolio management model, three funds",
+  "fr": "Modèle de gestion de portefeuille, trois fonds",
+  "de": "Portfoliomanagement-Modell, drei Fonds",
+  "tr": "Portföy yönetimi modeli, üç fon"
+ },
+ "سه صندوق با یک روش: ۱، ۳ و ۵ همت. داده تا ۲۱ آذرِ ۱۴۰۵ (۲۰۲۶/۱۲/۱۲) است. خریدها از معامله‌های واقعیِ همان روز، زیرِ سقفِ قیمتِ روز و حداکثر ۲۰٪ِ معاملهٔ هر پنج دقیقه است. همهٔ عددها با کارمزد و روی دادهٔ گذشته‌اند.": {
+  "en": "Three funds, one method: 1, 3 and 5 trillion toman. Data runs to 12 December 2026. Purchases come from the real trades of the same day, below the day's price ceiling and at most 20% of the volume traded in each five minutes. All figures include fees and are based on past data.",
+  "fr": "Trois fonds, une seule méthode : 1 000, 3 000 et 5 000 milliards de tomans. Les données vont jusqu’au 12 décembre 2026. Les achats proviennent des transactions réelles du jour même, sous le plafond de prix du jour et à hauteur de 20 % au plus du volume échangé toutes les cinq minutes. Tous les chiffres tiennent compte des frais et reposent sur des données historiques.",
+  "de": "Drei Fonds, eine Methode: 1, 3 und 5 Billionen Toman. Die Daten reichen bis zum 12. Dezember 2026. Käufe stammen aus den echten Trades desselben Tages, unterhalb der Tageskursobergrenze und mit höchstens 20 % des in je fünf Minuten gehandelten Volumens. Alle Zahlen berücksichtigen Gebühren und beruhen auf historischen Daten.",
+  "tr": "Tek yöntemle üç fon: 1, 3 ve 5 trilyon toman. Veriler 12 Aralık 2026’ya kadardır. Alımlar aynı günün gerçek işlemlerinden, günün fiyat tavanının altında ve her beş dakikadaki işlem hacminin en fazla %20’si kadardır. Tüm rakamlar komisyonları içerir ve geçmiş verilere dayanır."
+ },
+ "بازده سالانه یعنی رشد متوسط هر سال، بعد از کسر کارمزد.": {
+  "en": "Annual return means the average growth per year, after fees.",
+  "fr": "Le rendement annuel désigne la croissance moyenne par an, après déduction des frais.",
+  "de": "Jahresrendite bedeutet das durchschnittliche Wachstum pro Jahr, nach Abzug der Gebühren.",
+  "tr": "Yıllık getiri, komisyonlar düşüldükten sonra yıllık ortalama büyümedir."
+ },
+ "سه صندوق": {
+  "en": "Three funds",
+  "fr": "Trois fonds",
+  "de": "Drei Fonds",
+  "tr": "Üç fon"
+ },
+ "۱٬۲۰۷": {
+  "en": "1,207",
+  "fr": "1 207",
+  "de": "1.207",
+  "tr": "1.207"
+ },
+ "نماد سهام و صندوق، و ۱۱٬۰۰۵ قرارداد اختیار معامله": {
+  "en": "stock and fund symbols, and 11,005 option contracts",
+  "fr": "symboles d’actions et de fonds, et 11 005 contrats d’options",
+  "de": "Aktien- und Fondssymbole sowie 11.005 Optionskontrakte",
+  "tr": "hisse ve fon sembolü ile 11.005 opsiyon sözleşmesi"
+ },
+ "دقت هر معامله و هر صف": {
+  "en": "resolution of every trade and queue",
+  "fr": "précision de chaque transaction et file d’attente",
+  "de": "Auflösung jedes Trades und jeder Warteschlange",
+  "tr": "her işlem ve kuyruğun çözünürlüğü"
+ },
+ "هر معامله و هر تغییر صف خرید و فروش، ثانیه به ثانیه. هر جلسه با خلاصه‌ی رسمی بورس سنجیده شده و هر نقص داده نام برده می‌شود، نه پنهان.": {
+  "en": "Every trade and every change in the buy and sell queues, second by second. Every session is checked against the exchange's official summary, and any gap in the data is stated, not hidden.",
+  "fr": "Chaque transaction et chaque variation des files d’achat et de vente, seconde par seconde. Chaque séance est vérifiée par rapport au récapitulatif officiel de la bourse, et toute lacune dans les données est signalée, non dissimulée.",
+  "de": "Jeder Trade und jede Änderung der Kauf- und Verkaufsschlangen, Sekunde für Sekunde. Jede Sitzung wird mit der offiziellen Zusammenfassung der Börse abgeglichen; jede Datenlücke wird benannt, nicht verschwiegen.",
+  "tr": "Her işlem ve alış-satış kuyruklarındaki her değişiklik, saniye saniye. Her seans borsanın resmî özetiyle karşılaştırılır; verideki her eksik gizlenmez, belirtilir."
+ },
+ "از داده‌ی خام، ریزترین ساختار سفارش‌ها و معاملات را بیرون می‌کشد؛ همراه با شبیه‌سازی که اجرای سفارش را روی صف‌های ثبت‌شده بازسازی می‌کند.": {
+  "en": "It extracts the finest structure of orders and trades from the raw data, with a simulator that reconstructs order execution on the recorded queues.",
+  "fr": "Elle extrait des données brutes la structure la plus fine des ordres et des transactions, avec un simulateur qui reconstitue l’exécution des ordres sur les files d’attente enregistrées.",
+  "de": "Sie holt aus den Rohdaten die feinste Struktur von Orders und Trades heraus, zusammen mit einem Simulator, der die Orderausführung an den aufgezeichneten Warteschlangen nachbildet.",
+  "tr": "Ham veriden emir ve işlemlerin en ince yapısını çıkarır; kayıtlı kuyruklar üzerinde emir gerçekleşmesini yeniden kuran bir simülatörle birlikte çalışır."
+ },
+ "داده‌ی خامِ هر نماد به سری‌های زمانیِ آماده تبدیل می‌شود؛ هر عدد از همان لحظه‌ای در دسترس است که در بازار واقعی دانستنی بوده.": {
+  "en": "The raw data of every symbol becomes ready-to-use time series; each figure is available only from the moment it could have been known in the real market.",
+  "fr": "Les données brutes de chaque symbole deviennent des séries temporelles prêtes à l’emploi ; chaque chiffre n’est disponible qu’à partir du moment où il pouvait être connu sur le marché réel.",
+  "de": "Die Rohdaten jedes Symbols werden zu fertigen Zeitreihen; jede Zahl ist erst ab dem Moment verfügbar, in dem sie am realen Markt bekannt sein konnte.",
+  "tr": "Her sembolün ham verisi hazır zaman serilerine dönüştürülür; her rakam ancak gerçek piyasada bilinebileceği andan itibaren kullanılabilir."
+ },
+ "این مطالعه": {
+  "en": "This study",
+  "fr": "Cette étude",
+  "de": "Diese Studie",
+  "tr": "Bu çalışma"
+ },
+ "کل بازار در یک چارچوب و بدونِ آینده‌بینی آزموده شد. طرح‌های این گزارش از همین چارچوب‌اند.": {
+  "en": "The whole market was tested in one framework, without look-ahead. The designs in this report come from that same framework.",
+  "fr": "L’ensemble du marché a été testé dans un même cadre, sans biais d’anticipation. Les modèles de ce rapport sont issus de ce cadre.",
+  "de": "Der gesamte Markt wurde in einem Rahmen getestet, ohne Vorausschau. Die Entwürfe in diesem Bericht stammen aus demselben Rahmen.",
+  "tr": "Tüm piyasa, geleceğe bakmadan tek bir çerçevede test edildi. Bu rapordaki tasarımlar aynı çerçeveden gelir."
+ },
+ "اجرای واقعی": {
+  "en": "Execution on real trades",
+  "fr": "Exécution sur transactions réelles",
+  "de": "Ausführung an echten Trades",
+  "tr": "Gerçek işlemlere dayalı gerçekleşme"
+ },
+ "هر خرید و فروش از معامله‌های واقعیِ همان روز، در بازه‌های پنج‌دقیقه‌ای و حداکثر ۲۰٪ِ معاملهٔ هر بازه، و با صفِ خرید و فروش حساب شده است.": {
+  "en": "Every buy and sell is worked out from the real trades of the same day, in five-minute intervals, at most 20% of each interval's volume, with the buy and sell queues taken into account.",
+  "fr": "Chaque achat et chaque vente est calculé à partir des transactions réelles du jour même, par intervalles de cinq minutes, à hauteur de 20 % au plus du volume de chaque intervalle, en tenant compte des files d’achat et de vente.",
+  "de": "Jeder Kauf und Verkauf wird aus den echten Trades desselben Tages berechnet, in Fünf-Minuten-Abschnitten, mit höchstens 20 % des Volumens je Abschnitt und unter Berücksichtigung der Kauf- und Verkaufsschlangen.",
+  "tr": "Her alım ve satım, aynı günün gerçek işlemlerinden, beş dakikalık aralıklarla, her aralığın hacminin en fazla %20’si olacak şekilde ve alış-satış kuyrukları dikkate alınarak hesaplanır."
+ },
+ "مدیریت دارایی هوشمند": {
+  "en": "Smart asset management",
+  "fr": "Une gestion d’actifs intelligente",
+  "de": "Intelligente Vermögensverwaltung",
+  "tr": "Akıllı varlık yönetimi"
+ },
+ "تصمیم‌ها از داده‌ی بازار گرفته می‌شود، نه از نظر شخصی.": {
+  "en": "Decisions come from market data, not from personal opinion.",
+  "fr": "Les décisions reposent sur les données du marché, non sur une opinion personnelle.",
+  "de": "Entscheidungen kommen aus Marktdaten, nicht aus persönlicher Meinung.",
+  "tr": "Kararlar kişisel görüşten değil, piyasa verisinden gelir."
+ },
+ "بازده بیشتر از بنچ‌مارک": {
+  "en": "A higher return than the benchmark",
+  "fr": "Un rendement supérieur à l’indice de référence",
+  "de": "Mehr Rendite als die Benchmark",
+  "tr": "Karşılaştırma ölçütünden yüksek getiri"
+ },
+ "با ریسکی که هر صندوق می‌پذیرد": {
+  "en": "with the risk each fund accepts",
+  "fr": "avec le risque que chaque fonds accepte",
+  "de": "mit dem Risiko, das jeder Fonds eingeht",
+  "tr": "her fonun kabul ettiği riskle"
+ },
+ "هر خرید و فروش از داده‌ی واقعی بازار می‌آید": {
+  "en": "every buy and sell comes from real market data",
+  "fr": "chaque achat et chaque vente repose sur les données réelles du marché",
+  "de": "jeder Kauf und Verkauf stammt aus echten Marktdaten",
+  "tr": "her alım ve satım gerçek piyasa verisinden gelir"
+ },
+ "یک قاعده برای همه‌ی سهم‌ها و همه‌ی سال‌ها": {
+  "en": "one rule for all stocks and all years",
+  "fr": "une seule règle pour toutes les actions et toutes les années",
+  "de": "eine Regel für alle Aktien und alle Jahre",
+  "tr": "tüm hisseler ve tüm yıllar için tek kural"
+ },
+ "همراه با بازار": {
+  "en": "In step with the market",
+  "fr": "En phase avec le marché",
+  "de": "Im Einklang mit dem Markt",
+  "tr": "Piyasayla uyumlu"
+ },
+ "در هر تصمیم حال کل بازار دیده می‌شود": {
+  "en": "every decision takes the state of the whole market into account",
+  "fr": "chaque décision tient compte de l’état de l’ensemble du marché",
+  "de": "jede Entscheidung berücksichtigt den Zustand des Gesamtmarkts",
+  "tr": "her kararda tüm piyasanın durumu dikkate alınır"
+ },
+ "خرید و فروش کم": {
+  "en": "Little buying and selling",
+  "fr": "Peu d’achats et de ventes",
+  "de": "Wenig Kaufen und Verkaufen",
+  "tr": "Az alım satım"
+ },
+ "هزینه‌ی معاملات پایین نگه داشته می‌شود": {
+  "en": "trading costs are kept low",
+  "fr": "les coûts de transaction restent faibles",
+  "de": "die Handelskosten bleiben niedrig",
+  "tr": "işlem maliyetleri düşük tutulur"
+ },
+ "آزمون از دیِ ۱۴۰۱ تا ۲۱ آذرِ ۱۴۰۵ روی داده‌ی واقعی؛ هر تصمیم فقط با داده‌ی تا همان روز": {
+  "en": "tested on real data from December 2022 to 12 December 2026; every decision uses only the data up to that day",
+  "fr": "test sur données réelles de décembre 2022 au 12 décembre 2026 ; chaque décision n’utilise que les données disponibles jusqu’à ce jour",
+  "de": "auf echten Daten von Dezember 2022 bis 12. Dezember 2026 getestet; jede Entscheidung nutzt nur die Daten bis zu diesem Tag",
+  "tr": "Aralık 2022’den 12 Aralık 2026’ya kadar gerçek verilerle test edildi; her karar yalnızca o güne kadarki veriyi kullanır"
+ },
+ "مدلِ خرید و فروشِ هر نماد": {
+  "en": "A buy and sell model for each symbol",
+  "fr": "Un modèle d’achat et de vente pour chaque symbole",
+  "de": "Ein Kauf- und Verkaufsmodell für jedes Symbol",
+  "tr": "Her sembol için alım satım modeli"
+ },
+ "برای هر نماد یک مدلِ جدا، از جریانِ سفارشِ خودش، می‌گوید کِی بخریم و کِی بفروشیم.": {
+  "en": "For each symbol, a separate model built on its own order flow says when to buy and when to sell.",
+  "fr": "Pour chaque symbole, un modèle distinct, fondé sur son propre flux d’ordres, indique quand acheter et quand vendre.",
+  "de": "Für jedes Symbol sagt ein eigenes Modell auf Basis seines eigenen Orderflows, wann gekauft und wann verkauft wird.",
+  "tr": "Her sembol için, kendi emir akışına dayanan ayrı bir model ne zaman alınacağını ve ne zaman satılacağını söyler."
+ },
+ "رتبهٔ بنیادی و خطِ ورود و خروجِ پولِ هر نماد": {
+  "en": "Each symbol's fundamental rank and money-flow line",
+  "fr": "Rang fondamental et courbe des flux de capitaux de chaque symbole",
+  "de": "Fundamentaler Rang und Geldflusslinie jedes Symbols",
+  "tr": "Her sembolün temel sıralaması ve para giriş-çıkış çizgisi"
+ },
+ "برای مرتب کردنِ نام‌ها وقتی جا کم است.": {
+  "en": "To put the names in order when space is limited.",
+  "fr": "Pour classer les titres lorsque les places sont limitées.",
+  "de": "Um die Titel zu ordnen, wenn der Platz knapp ist.",
+  "tr": "Yer sınırlı olduğunda isimleri sıralamak için."
+ },
+ "معامله‌ها و صف‌های هر روز": {
+  "en": "Each day's trades and queues",
+  "fr": "Les transactions et files d’attente de chaque jour",
+  "de": "Trades und Warteschlangen jedes Tages",
+  "tr": "Her günün işlemleri ve kuyrukları"
+ },
+ "شبیه‌ساز برای هر خرید و فروش کنترل می‌کند که آن معامله در بازارِ همان روز واقعاً قابلِ اجرا بوده باشد.": {
+  "en": "For each buy and sell, the simulator checks that the trade could really have been executed in that day's market.",
+  "fr": "Pour chaque achat et chaque vente, le simulateur vérifie que la transaction était réellement exécutable sur le marché de ce jour.",
+  "de": "Der Simulator prüft bei jedem Kauf und Verkauf, ob der Trade am Markt dieses Tages wirklich ausführbar war.",
+  "tr": "Simülatör her alım ve satımda, işlemin o günün piyasasında gerçekten gerçekleştirilebilir olduğunu denetler."
+ },
+ "یک روش، سه اندازهٔ پول": {
+  "en": "One method, three sizes",
+  "fr": "Une méthode, trois tailles",
+  "de": "Eine Methode, drei Größen",
+  "tr": "Tek yöntem, üç büyüklük"
+ },
+ "سه صندوق با یک روش و سه اندازهٔ پول: ۱ همت، ۳ همت و ۵ همت. هر سه با همین یک روش اداره می‌شوند و تنها فرقشان اندازهٔ پول است؛ صندوقِ بزرگ‌تر ناچار است روی نمادهای بیشتری پخش شود و آهسته‌تر بخرد و بفروشد.": {
+  "en": "Three funds with one method and three sizes: 1, 3 and 5 trillion toman. All three are run by this same method and differ only in size; the larger fund has to spread over more symbols and buy and sell more slowly.",
+  "fr": "Trois fonds, une méthode et trois tailles : 1 000, 3 000 et 5 000 milliards de tomans. Tous trois sont gérés selon cette même méthode et ne diffèrent que par leur taille ; le fonds le plus important doit se répartir sur davantage de symboles, et acheter et vendre plus lentement.",
+  "de": "Drei Fonds mit einer Methode und drei Größen: 1, 3 und 5 Billionen Toman. Alle drei werden mit derselben Methode geführt und unterscheiden sich nur in der Größe; der größere Fonds muss sich auf mehr Symbole verteilen und langsamer kaufen und verkaufen.",
+  "tr": "Tek yöntem ve üç büyüklükle üç fon: 1, 3 ve 5 trilyon toman. Üçü de aynı yöntemle yönetilir, tek farkları büyüklükleridir; büyük fon daha fazla sembole yayılmak ve daha yavaş alıp satmak zorundadır."
+ },
+ "تصمیمِ خرید و فروش:": {
+  "en": "The decision to buy and sell:",
+  "fr": "Décision d’achat et de vente :",
+  "de": "Kauf- und Verkaufsentscheidung:",
+  "tr": "Alım satım kararı:"
+ },
+ "مدل‌های اختصاصیِ ما برای هر نماد بر پایهٔ جریانِ سفارش‌ها و معاملاتِ همان نماد تصمیم می‌گیرند.": {
+  "en": "our own models decide for each symbol from the order and trade flow of that same symbol.",
+  "fr": "nos modèles propriétaires décident pour chaque symbole à partir du flux d’ordres et de transactions de ce même symbole.",
+  "de": "unsere eigenen Modelle entscheiden für jedes Symbol anhand des Order- und Tradeflows genau dieses Symbols.",
+  "tr": "kendi modellerimiz her sembol için o sembolün emir ve işlem akışına dayanarak karar verir."
+ },
+ "رتبه‌بندی:": {
+  "en": "Ranking:",
+  "fr": "Classement :",
+  "de": "Rangfolge:",
+  "tr": "Sıralama:"
+ },
+ "وقتی چند نماد هم‌زمان فرصتِ خرید دارند، رتبه‌ها از ترکیبِ دو مدل ساخته می‌شوند: شاخصِ جریانِ پولِ آگاه (شاخصِ اختصاصیِ تیمِ نوا، که ردِ ورود و خروجِ پولِ آگاه را در هر نماد دنبال می‌کند) و مدلِ رتبه‌بندیِ چندعاملی (مدلِ اختصاصیِ تیمِ نوا، که وضعِ بنیادیِ هر شرکت را کنارِ عامل‌های کلانِ اقتصاد، مثلِ نرخِ ارز، می‌سنجد).": {
+  "en": "when several symbols offer a buying opportunity at the same time, the ranks come from a combination of two models: the smart-money-flow index (Nova's own index, which follows informed money in and out of each symbol) and the multi-factor ranking model (Nova's own model, which weighs each company's fundamentals alongside macroeconomic factors such as the exchange rate).",
+  "fr": "lorsque plusieurs symboles offrent simultanément une opportunité d’achat, le classement combine deux modèles : l’indice des flux de capitaux avisés (indice propre à Nova, qui suit les entrées et sorties des capitaux avisés sur chaque symbole) et le modèle de classement multifactoriel (modèle propre à Nova, qui évalue les fondamentaux de chaque société avec des facteurs macroéconomiques tels que le taux de change).",
+  "de": "wenn mehrere Symbole gleichzeitig eine Kaufgelegenheit bieten, ergibt sich die Rangfolge aus der Kombination zweier Modelle: dem Smart-Money-Flow-Index (Novas eigener Index, der Zu- und Abflüsse informierten Geldes in jedem Symbol verfolgt) und dem Multifaktor-Rangmodell (Novas eigenes Modell, das die Fundamentaldaten jedes Unternehmens zusammen mit makroökonomischen Faktoren wie dem Wechselkurs bewertet).",
+  "tr": "birden fazla sembol aynı anda alım fırsatı sunduğunda sıralama iki modelin birleşiminden oluşur: akıllı para akışı endeksi (Nova’nın kendi endeksi; bilinçli paranın her sembole giriş ve çıkışını izler) ve çok faktörlü sıralama modeli (Nova’nın kendi modeli; her şirketin temel verilerini döviz kuru gibi makroekonomik faktörlerle birlikte değerlendirir)."
+ },
+ "نوبت بینِ بخش‌ها:": {
+  "en": "Turns between sections:",
+  "fr": "Alternance entre les sections :",
+  "de": "Wechsel zwischen den Bereichen:",
+  "tr": "Bölümler arası sıra:"
+ },
+ "سهام، صندوق‌های سهامی، اهرمی، طلا و نقره به نوبت پول می‌گیرند تا هیچ بخشی جای بقیه را نگیرد.": {
+  "en": "stocks, equity funds, leveraged funds, gold and silver receive money in turn, so that no section takes the place of the others.",
+  "fr": "les actions, les fonds d’actions, les fonds à effet de levier, l’or et l’argent reçoivent des capitaux à tour de rôle, afin qu’aucune section ne prenne la place des autres.",
+  "de": "Aktien, Aktienfonds, gehebelte Fonds, Gold und Silber erhalten reihum Geld, damit kein Bereich den Platz der anderen einnimmt.",
+  "tr": "hisseler, hisse fonları, kaldıraçlı fonlar, altın ve gümüş sırayla para alır; böylece hiçbir bölüm diğerlerinin yerini almaz."
+ },
+ "رتبه‌بندیِ نماد:": {
+  "en": "Ranking the symbols:",
+  "fr": "Classement des symboles :",
+  "de": "Rangfolge der Symbole:",
+  "tr": "Sembollerin sıralaması:"
+ },
+ "نمادهایی که پولِ آگاه از آن‌ها خارج می‌شود، چه سهم و چه صندوق، پولِ تازه نمی‌گیرند. بقیه مرتب می‌شوند: سهم‌ها با مدلِ چندعاملی و صندوق‌ها با شاخصِ جریانِ پولِ آگاه.": {
+  "en": "symbols that informed money is leaving, whether stocks or funds, receive no new money. The rest are ranked: stocks by the multi-factor model, funds by the smart-money-flow index.",
+  "fr": "les symboles que les capitaux avisés quittent, actions comme fonds, ne reçoivent pas de nouveaux capitaux. Les autres sont classés : les actions selon le modèle multifactoriel, les fonds selon l’indice des flux de capitaux avisés.",
+  "de": "Symbole, aus denen informiertes Geld abfließt, ob Aktie oder Fonds, erhalten kein neues Geld. Die übrigen werden geordnet: Aktien nach dem Multifaktormodell, Fonds nach dem Smart-Money-Flow-Index.",
+  "tr": "bilinçli paranın çıktığı semboller, hisse de olsa fon da olsa, yeni para almaz. Kalanlar sıralanır: hisseler çok faktörlü modelle, fonlar akıllı para akışı endeksiyle."
+ },
+ "نزدیک به سیگنال:": {
+  "en": "Close to the signal:",
+  "fr": "Proche du signal :",
+  "de": "Nah am Signal:",
+  "tr": "Sinyale yakın:"
+ },
+ "هر نماد فقط در مدتِ کوتاهی بعد از سیگنالِ خریدش خریده می‌شود. اگر در این مدت جایش پر نشد، نمادهای هم‌صنعتش کمک می‌کنند؛ هر نماد روی هم بیشتر از یک جا (یک‌دهمِ صندوق) نمی‌گیرد.": {
+  "en": "each symbol is bought only for a short time after its buy signal. If its place is not filled in that time, symbols of the same industry help; altogether no symbol takes more than one place (one tenth of the fund).",
+  "fr": "chaque symbole n’est acheté que pendant une courte période après son signal d’achat. Si sa place n’est pas remplie dans ce délai, des symboles du même secteur la complètent ; au total, aucun symbole n’occupe plus d’une place (un dixième du fonds).",
+  "de": "jedes Symbol wird nur kurze Zeit nach seinem Kaufsignal gekauft. Ist sein Platz in dieser Zeit nicht gefüllt, helfen Symbole derselben Branche aus; insgesamt nimmt kein Symbol mehr als einen Platz ein (ein Zehntel des Fonds).",
+  "tr": "her sembol yalnızca alım sinyalinden sonraki kısa sürede alınır. Bu sürede yeri dolmazsa aynı sektörden semboller yardımcı olur; hiçbir sembol toplamda bir yerden (fonun onda biri) fazlasını almaz."
+ },
+ "اندازهٔ هر نماد:": {
+  "en": "Size of each symbol:",
+  "fr": "Taille de chaque symbole :",
+  "de": "Größe je Symbol:",
+  "tr": "Her sembolün büyüklüğü:"
+ },
+ "جای همهٔ نمادها هم‌اندازه است و در زمانِ خرید از یک‌دهمِ صندوق بیشتر نیست؛ نمادی که کم معامله می‌شود به اندازهٔ نقدشوندگیِ خودش کمتر می‌گیرد.": {
+  "en": "all places are the same size and, at the time of purchase, no more than one tenth of the fund; a thinly traded symbol gets less, in line with its own liquidity.",
+  "fr": "toutes les places ont la même taille et, au moment de l’achat, ne dépassent pas un dixième du fonds ; un symbole peu échangé en reçoit moins, en fonction de sa propre liquidité.",
+  "de": "alle Plätze sind gleich groß und beim Kauf nicht größer als ein Zehntel des Fonds; ein wenig gehandeltes Symbol erhält entsprechend seiner Liquidität weniger.",
+  "tr": "tüm yerler eşit büyüklüktedir ve alım anında fonun onda birini geçmez; az işlem gören sembol kendi likiditesi ölçüsünde daha az alır."
+ },
+ "کنترلِ شبیه‌ساز:": {
+  "en": "Simulator check:",
+  "fr": "Contrôle du simulateur :",
+  "de": "Simulatorprüfung:",
+  "tr": "Simülatör denetimi:"
+ },
+ "هر خرید و هر فروش باید در بازارِ همان روز واقعاً قابلِ اجرا بوده باشد. اگر نمادی در زمانِ سیگنالِ خروج در صفِ فروش باشد، فروش منتظر می‌ماند تا صف باز شود، و زیانِ این انتظار در نتیجه‌ها حساب شده است.": {
+  "en": "every buy and every sell must really have been executable in that day's market. If a symbol is in a sell queue when its exit signal comes, the sale waits until the queue opens, and the loss from this wait is counted in the results.",
+  "fr": "chaque achat et chaque vente doit avoir été réellement exécutable sur le marché de ce jour. Si un symbole se trouve en file de vente au moment du signal de sortie, la vente attend l’ouverture de la file, et la perte liée à cette attente est comptée dans les résultats.",
+  "de": "jeder Kauf und jeder Verkauf muss am Markt dieses Tages wirklich ausführbar gewesen sein. Steht ein Symbol beim Ausstiegssignal in einer Verkaufsschlange, wartet der Verkauf, bis sie sich öffnet; der Verlust durch dieses Warten ist in den Ergebnissen enthalten.",
+  "tr": "her alım ve her satım o günün piyasasında gerçekten gerçekleştirilebilir olmalıdır. Çıkış sinyali geldiğinde sembol satış kuyruğundaysa satış kuyruk açılana kadar bekler ve bu beklemenin zararı sonuçlara dahildir."
+ },
+ "اندازهٔ پول در سال‌های قبل:": {
+  "en": "Fund size in earlier years:",
+  "fr": "Taille du fonds les années précédentes :",
+  "de": "Fondsgröße in früheren Jahren:",
+  "tr": "Önceki yıllarda fon büyüklüğü:"
+ },
+ "بازار در سال‌های قبل خیلی کوچک‌تر بود. برای همین اندازهٔ صندوق در اولِ هر سال به نسبتِ ارزشِ معاملاتِ همان سال گرفته شده است. مثلاً صندوقِ ۵ همتیِ ۱۴۰۵، اولِ ۱۴۰۲ و ۱۴۰۳ با حدودِ ۰٫۵ همت و اولِ ۱۴۰۴ با حدودِ ۱٫۷ همت شروع کرده است.": {
+  "en": "the market was much smaller in earlier years, so the fund's size at the start of each year is set in proportion to that year's traded value. For example, the 5 trillion toman fund of 2026/27 started 2023/24 and 2024/25 with about 0.5 trillion and 2025/26 with about 1.7 trillion.",
+  "fr": "le marché était bien plus petit les années précédentes ; la taille du fonds au début de chaque année est donc proportionnelle au montant échangé cette année-là. Par exemple, le fonds de 5 000 milliards de tomans de 2026/27 a commencé 2023/24 et 2024/25 avec environ 500 milliards, et 2025/26 avec environ 1 700 milliards.",
+  "de": "der Markt war in früheren Jahren viel kleiner; deshalb richtet sich die Fondsgröße zu Jahresbeginn nach dem Handelswert des jeweiligen Jahres. Der 5-Billionen-Toman-Fonds von 2026/27 begann zum Beispiel 2023/24 und 2024/25 mit rund 0,5 Billionen und 2025/26 mit rund 1,7 Billionen.",
+  "tr": "piyasa önceki yıllarda çok daha küçüktü; bu yüzden fonun her yıl başındaki büyüklüğü o yılın işlem değeriyle orantılı alınmıştır. Örneğin 2026/27’nin 5 trilyon tomanlık fonu, 2023/24 ve 2024/25’e yaklaşık 0,5 trilyon, 2025/26’ya yaklaşık 1,7 trilyon ile başladı."
+ },
+ "نمادِ در صفِ خرید:": {
+  "en": "A symbol in a buy queue:",
+  "fr": "Symbole en file d’achat :",
+  "de": "Symbol in der Kaufschlange:",
+  "tr": "Alış kuyruğundaki sembol:"
+ },
+ "نمادی که سیگنالِ خرید دارد و روز را در صفِ خرید بسته، از فهرستِ خریدِ فردا کنار نمی‌رود. فردا هر وقت زیرِ سقفِ قیمتِ روز معامله شد خریده می‌شود؛ پولی که خرج نشد تا جلسهٔ بعد در درآمدِ ثابت می‌ماند.": {
+  "en": "a symbol with a buy signal that ends the day in a buy queue stays on the next day's buying list. It is bought the next day whenever it trades below the day's price ceiling; money not spent stays in fixed income until the next session.",
+  "fr": "un symbole ayant un signal d’achat et terminant la journée en file d’achat reste sur la liste d’achats du lendemain. Il est acheté le lendemain dès qu’il s’échange sous le plafond de prix du jour ; l’argent non dépensé reste en titres à revenu fixe jusqu’à la séance suivante.",
+  "de": "ein Symbol mit Kaufsignal, das den Tag in einer Kaufschlange beendet, bleibt auf der Kaufliste des nächsten Tages. Es wird am nächsten Tag gekauft, sobald es unter der Tageskursobergrenze gehandelt wird; nicht ausgegebenes Geld bleibt bis zur nächsten Sitzung in festverzinslichen Anlagen.",
+  "tr": "alım sinyali olan ve günü alış kuyruğunda kapatan sembol ertesi günün alım listesinden çıkmaz. Ertesi gün, günün fiyat tavanının altında işlem gördüğü anda alınır; harcanmayan para sonraki seansa kadar sabit getiride kalır."
+ },
+ "قیمت و مقدارِ هر معامله:": {
+  "en": "Price and size of each trade:",
+  "fr": "Prix et quantité de chaque transaction :",
+  "de": "Preis und Menge jedes Trades:",
+  "tr": "Her işlemin fiyatı ve miktarı:"
+ },
+ "خرید از معامله‌های واقعیِ همان روز زیرِ سقفِ قیمت، و فروش از معامله‌های بالای کفِ قیمت، در بازه‌های پنج‌دقیقه‌ای؛ سهمِ ما حداکثر ۲۰٪ِ معاملهٔ هر بازه است.": {
+  "en": "buying uses the real trades of the same day below the price ceiling, selling uses trades above the price floor, in five-minute intervals; our share is at most 20% of the volume in each interval.",
+  "fr": "les achats s’appuient sur les transactions réelles du jour même sous le plafond de prix, les ventes sur les transactions au-dessus du plancher, par intervalles de cinq minutes ; notre part est d’au plus 20 % du volume de chaque intervalle.",
+  "de": "gekauft wird anhand der echten Trades desselben Tages unter der Kursobergrenze, verkauft anhand der Trades über der Kursuntergrenze, in Fünf-Minuten-Abschnitten; unser Anteil beträgt höchstens 20 % des Volumens je Abschnitt.",
+  "tr": "alım aynı günün fiyat tavanı altındaki gerçek işlemlerinden, satım fiyat tabanı üstündeki işlemlerden, beş dakikalık aralıklarla yapılır; payımız her aralığın hacminin en fazla %20’sidir."
+ },
+ "خطرِ صف:": {
+  "en": "Queue risk:",
+  "fr": "Risque de file d’attente :",
+  "de": "Schlangenrisiko:",
+  "tr": "Kuyruk riski:"
+ },
+ "سهم‌هایی که بیشترِ حرکتشان در صف‌های خرید و فروش بوده خریده نمی‌شوند، تا خطرِ گیر افتادن در صفِ فروش کم شود.": {
+  "en": "stocks that made most of their moves in buy and sell queues are not bought, to lower the risk of being stuck in a sell queue.",
+  "fr": "les actions dont l’essentiel des mouvements s’est produit en files d’achat et de vente ne sont pas achetées, afin de réduire le risque de rester bloqué en file de vente.",
+  "de": "Aktien, die sich überwiegend in Kauf- und Verkaufsschlangen bewegt haben, werden nicht gekauft, um das Risiko zu senken, in einer Verkaufsschlange festzustecken.",
+  "tr": "hareketlerinin çoğu alış ve satış kuyruklarında gerçekleşen hisseler, satış kuyruğunda sıkışma riskini azaltmak için alınmaz."
+ },
+ "بنچ‌مارکِ هر سه صندوق شاخصِ کل است. روی هر صندوق بزنید تا جزئیاتش را ببینید.": {
+  "en": "The benchmark of all three funds is the exchange's overall index (TEDPIX). Click a fund to see its details.",
+  "fr": "L’indice de référence des trois fonds est l’indice général de la bourse (TEDPIX). Cliquez sur un fonds pour en voir le détail.",
+  "de": "Benchmark aller drei Fonds ist der Gesamtindex der Börse (TEDPIX). Klicken Sie auf einen Fonds, um die Details zu sehen.",
+  "tr": "Üç fonun da karşılaştırma ölçütü borsanın genel endeksidir (TEDPIX). Ayrıntılar için bir fona tıklayın."
+ },
+ "شاخص کل": {
+  "en": "TEDPIX",
+  "fr": "TEDPIX",
+  "de": "TEDPIX",
+  "tr": "TEDPIX"
+ },
+ "درآمد ثابت": {
+  "en": "Fixed income",
+  "fr": "Revenu fixe",
+  "de": "Festverzinslich",
+  "tr": "Sabit getiri"
+ },
+ "بازده سالانه": {
+  "en": "annual return",
+  "fr": "rendement annuel",
+  "de": "Jahresrendite",
+  "tr": "yıllık getiri"
+ },
+ "بالاتر از بنچ‌مارک در": {
+  "en": "Above the benchmark in",
+  "fr": "Au-dessus de l’indice de référence :",
+  "de": "Über der Benchmark in",
+  "tr": "Ölçütün üzerinde:"
+ },
+ "سالِ ۱۴۰۲ تا ۱۴۰۵": {
+  "en": "years, 2023/24 – 2026/27",
+  "fr": "années, 2023/24 – 2026/27",
+  "de": "Jahren, 2023/24 – 2026/27",
+  "tr": "yıl, 2023/24 – 2026/27"
+ },
+ "طلا": {
+  "en": "Gold",
+  "fr": "Or",
+  "de": "Gold",
+  "tr": "Altın"
+ },
+ "سهام و صندوق سهامی": {
+  "en": "Stocks and equity funds",
+  "fr": "Actions et fonds d’actions",
+  "de": "Aktien und Aktienfonds",
+  "tr": "Hisseler ve hisse fonları"
+ },
+ "صندوق طلا، به تشخیص مدل (میانگین)": {
+  "en": "Gold funds, chosen by the model (average)",
+  "fr": "Fonds adossés à l’or, choisis par le modèle (moyenne)",
+  "de": "Goldfonds, vom Modell gewählt (Durchschnitt)",
+  "tr": "Altın fonları, modelin seçimiyle (ortalama)"
+ },
+ "بنچ‌مارک:": {
+  "en": "Benchmark:",
+  "fr": "Indice de référence :",
+  "de": "Benchmark:",
+  "tr": "Ölçüt:"
+ },
+ "سال‌های بالاتر از بنچ‌مارک (۱۴۰۲ تا ۱۴۰۵)": {
+  "en": "Years above the benchmark (2023/24 – 2026/27)",
+  "fr": "Années au-dessus de l’indice (2023/24 – 2026/27)",
+  "de": "Jahre über der Benchmark (2023/24 – 2026/27)",
+  "tr": "Ölçütün üzerindeki yıllar (2023/24 – 2026/27)"
+ },
+ "بیشترین افت": {
+  "en": "Maximum drawdown",
+  "fr": "Drawdown maximal",
+  "de": "Maximaler Drawdown",
+  "tr": "En büyük düşüş"
+ },
+ "یک‌ساله": {
+  "en": "1 year",
+  "fr": "1 an",
+  "de": "1 Jahr",
+  "tr": "1 yıl"
+ },
+ "دوساله": {
+  "en": "2 years",
+  "fr": "2 ans",
+  "de": "2 Jahre",
+  "tr": "2 yıl"
+ },
+ "از ۱۴۰۲": {
+  "en": "Since March 2023",
+  "fr": "Depuis mars 2023",
+  "de": "Seit März 2023",
+  "tr": "Mart 2023’ten beri"
+ },
+ "یک سال": {
+  "en": "One year ago",
+  "fr": "Il y a un an",
+  "de": "Vor einem Jahr",
+  "tr": "Bir yıl önce"
+ },
+ "دو سال": {
+  "en": "Two years ago",
+  "fr": "Il y a deux ans",
+  "de": "Vor zwei Jahren",
+  "tr": "İki yıl önce"
+ },
+ "پنج‌ساله": {
+  "en": "5 years",
+  "fr": "5 ans",
+  "de": "5 Jahre",
+  "tr": "5 yıl"
+ },
+ "پنج سال": {
+  "en": "Five years ago",
+  "fr": "Il y a cinq ans",
+  "de": "Vor fünf Jahren",
+  "tr": "Beş yıl önce"
+ },
+ "اولِ ۱۴۰۲": {
+  "en": "March 2023",
+  "fr": "Mars 2023",
+  "de": "März 2023",
+  "tr": "Mart 2023"
+ },
+ "پیش": {
+  "en": "",
+  "fr": "",
+  "de": "",
+  "tr": ""
+ },
+ "، یک میلیارد تومان": {
+  "en": ", one billion toman",
+  "fr": ", un milliard de tomans",
+  "de": ", eine Milliarde Toman",
+  "tr": ", bir milyar toman"
+ },
+ "میلیارد امروز": {
+  "en": "billion today",
+  "fr": "milliards aujourd’hui",
+  "de": "Milliarden heute",
+  "tr": "milyar bugün"
+ },
+ "تا امروز": {
+  "en": "to date",
+  "fr": "à ce jour",
+  "de": "bis heute",
+  "tr": "bugüne kadar"
+ },
+ "بنچ‌مارک": {
+  "en": "benchmark",
+  "fr": "indice",
+  "de": "Benchmark",
+  "tr": "ölçüt"
+ },
+ "فقط دی و اسفند؛ ملاکِ سنجش نیست": {
+  "en": "only parts of Dec–Mar; not counted",
+  "fr": "seulement une partie de déc.–mars ; non pris en compte",
+  "de": "nur Teile von Dez.–März; nicht gewertet",
+  "tr": "yalnızca Aralık–Mart’ın bir kısmı; değerlendirmeye alınmaz"
+ },
+ "ملاکِ سنجش: ۱۴۰۲ تا ۱۴۰۵": {
+  "en": "Years that count: 2023/24 – 2026/27",
+  "fr": "Années prises en compte : 2023/24 – 2026/27",
+  "de": "Gewertete Jahre: 2023/24 – 2026/27",
+  "tr": "Değerlendirilen yıllar: 2023/24 – 2026/27"
+ },
+ "متوسطِ بازدهِ سالانه": {
+  "en": "Average annual return",
+  "fr": "Rendement annuel moyen",
+  "de": "Durchschnittliche Jahresrendite",
+  "tr": "Ortalama yıllık getiri"
+ },
+ "- بنچ‌مارک": {
+  "en": "– benchmark",
+  "fr": "– indice",
+  "de": "– Benchmark",
+  "tr": "– ölçüt"
+ },
+ "متوسطِ جلو بودن از بنچ‌مارک در هر سال (واحد) - جلوتر در": {
+  "en": "Average lead over the benchmark per year (points) – ahead in",
+  "fr": "Avance moyenne sur l’indice par an (points) – en tête",
+  "de": "Durchschnittlicher Vorsprung vor der Benchmark pro Jahr (Punkte) – vorn in",
+  "tr": "Ölçüte göre yıllık ortalama fark (puan) – önde olunan yıl:"
+ },
+ "سال از": {
+  "en": "years out of",
+  "fr": "années sur",
+  "de": "Jahren von",
+  "tr": "/"
+ },
+ "نسبت شارپ": {
+  "en": "Sharpe ratio",
+  "fr": "Ratio de Sharpe",
+  "de": "Sharpe-Ratio",
+  "tr": "Sharpe oranı"
+ },
+ "رشد سرمایه در برابر بنچ‌مارک": {
+  "en": "Growth of capital against the benchmark",
+  "fr": "Croissance du capital face à l’indice de référence",
+  "de": "Kapitalwachstum im Vergleich zur Benchmark",
+  "tr": "Ölçüte karşı sermaye büyümesi"
+ },
+ "یک تومانِ اول بازه چند تومان شد. فاصله‌ی رنگی، جلوتر بودن از بنچ‌مارک است.": {
+  "en": "How many toman one toman at the start became. The coloured gap is the lead over the benchmark.",
+  "fr": "Ce qu’est devenu un toman investi au départ. L’écart coloré représente l’avance sur l’indice de référence.",
+  "de": "Wie viele Toman aus einem Toman zu Beginn wurden. Die farbige Fläche ist der Vorsprung vor der Benchmark.",
+  "tr": "Başlangıçtaki bir toman kaç toman oldu. Renkli alan, ölçüte göre öne geçilen farktır."
+ },
+ "بازده در بازه‌های مختلف، کنار بازارهای دیگر": {
+  "en": "Return over different periods, next to other markets",
+  "fr": "Rendement sur différentes périodes, à côté d’autres marchés",
+  "de": "Rendite über verschiedene Zeiträume, neben anderen Märkten",
+  "tr": "Farklı dönemlerde getiri, diğer piyasalarla birlikte"
+ },
+ "درصد، تا ۲۱ آذرِ ۱۴۰۵": {
+  "en": "Percent, to 12 December 2026",
+  "fr": "En pourcentage, au 12 décembre 2026",
+  "de": "Prozent, bis 12. Dezember 2026",
+  "tr": "Yüzde, 12 Aralık 2026’ya kadar"
+ },
+ "چقدر از بالاترین نقطه پایین آمد؛ هر نقطه بدترین روزِ همان ماه است. ریزش‌های بیش از ۵٪ از اولِ ۱۴۰۲:": {
+  "en": "How far it fell from its highest point; each point is the worst day of that month. Falls of more than 5% since March 2023:",
+  "fr": "Ampleur de la baisse depuis le plus haut ; chaque point correspond au pire jour du mois. Baisses de plus de 5 % depuis mars 2023 :",
+  "de": "Wie weit es vom Höchststand gefallen ist; jeder Punkt ist der schlechteste Tag des Monats. Rückgänge über 5 % seit März 2023:",
+  "tr": "En yüksek noktadan ne kadar düştü; her nokta o ayın en kötü günüdür. Mart 2023’ten beri %5’ten büyük düşüş sayısı:"
+ },
+ "بار": {
+  "en": "",
+  "fr": "",
+  "de": "",
+  "tr": ""
+ },
+ "سهمِ هر صنعت، طلا و درآمدِ ثابت در طولِ زمان": {
+  "en": "Share of each industry, gold and fixed income over time",
+  "fr": "Part de chaque secteur, de l’or et du revenu fixe au fil du temps",
+  "de": "Anteil jeder Branche, von Gold und Festverzinslichem im Zeitverlauf",
+  "tr": "Her sektörün, altının ve sabit getirinin zaman içindeki payı"
+ },
+ "نمودار:": {
+  "en": "Chart:",
+  "fr": "Graphique :",
+  "de": "Diagramm:",
+  "tr": "Grafik:"
+ },
+ "درصدِ هر بخش از کلِ سبد در طولِ زمان.": {
+  "en": "each section as a percentage of the whole portfolio over time.",
+  "fr": "chaque section en pourcentage du portefeuille total au fil du temps.",
+  "de": "jeder Bereich in Prozent des gesamten Portfolios im Zeitverlauf.",
+  "tr": "zaman içinde her bölümün tüm portföye yüzdesi."
+ },
+ "نشانگر:": {
+  "en": "Pointer:",
+  "fr": "Pointeur :",
+  "de": "Mauszeiger:",
+  "tr": "İmleç:"
+ },
+ "نشانگر را روی نمودار ببرید تا وزنِ هر بخش و تغییرش را ببینید.": {
+  "en": "move the pointer over the chart to see each section's weight and how it changed.",
+  "fr": "passez le pointeur sur le graphique pour voir le poids de chaque section et sa variation.",
+  "de": "fahren Sie mit dem Mauszeiger über das Diagramm, um Gewicht und Veränderung jedes Bereichs zu sehen.",
+  "tr": "her bölümün ağırlığını ve değişimini görmek için imleci grafiğin üzerine getirin."
+ },
+ "نامِ هر بخش:": {
+  "en": "Section names:",
+  "fr": "Noms des sections :",
+  "de": "Namen der Bereiche:",
+  "tr": "Bölüm adları:"
+ },
+ "با زدن روی نامِ هر بخش در فهرستِ زیرِ نمودار، آن بخش برداشته یا دوباره نشان داده می‌شود.": {
+  "en": "click a section's name in the list below the chart to hide it or show it again.",
+  "fr": "cliquez sur le nom d’une section dans la liste sous le graphique pour la masquer ou l’afficher de nouveau.",
+  "de": "klicken Sie in der Liste unter dem Diagramm auf den Namen eines Bereichs, um ihn aus- oder wieder einzublenden.",
+  "tr": "bir bölümü gizlemek veya yeniden göstermek için grafiğin altındaki listede adına tıklayın."
+ },
+ "«همه» و «هیچ»:": {
+  "en": "“All” and “None”:",
+  "fr": "« Tout » et « Aucun » :",
+  "de": "„Alle“ und „Keine“:",
+  "tr": "“Tümü” ve “Hiçbiri”:"
+ },
+ "همهٔ بخش‌ها را با هم روشن یا خاموش می‌کنند.": {
+  "en": "turn all sections on or off together.",
+  "fr": "affichent ou masquent toutes les sections à la fois.",
+  "de": "blenden alle Bereiche zusammen ein oder aus.",
+  "tr": "tüm bölümleri birlikte açar veya kapatır."
+ },
+ "عدد بزرگ: صندوق؛ عدد کوچک: بنچ‌مارک": {
+  "en": "Large figure: the fund; small figure: the benchmark",
+  "fr": "Grand chiffre : le fonds ; petit chiffre : l’indice de référence",
+  "de": "Große Zahl: der Fonds; kleine Zahl: die Benchmark",
+  "tr": "Büyük rakam: fon; küçük rakam: ölçüt"
+ },
+ "نوسان سالانه": {
+  "en": "Annual volatility",
+  "fr": "Volatilité annuelle",
+  "de": "Jährliche Volatilität",
+  "tr": "Yıllık oynaklık"
+ },
+ "نسبت سورتینو": {
+  "en": "Sortino ratio",
+  "fr": "Ratio de Sortino",
+  "de": "Sortino-Ratio",
+  "tr": "Sortino oranı"
+ },
+ "بدترین ماه": {
+  "en": "Worst month",
+  "fr": "Pire mois",
+  "de": "Schlechtester Monat",
+  "tr": "En kötü ay"
+ },
+ "میانگین افت": {
+  "en": "Average drawdown",
+  "fr": "Drawdown moyen",
+  "de": "Durchschnittlicher Drawdown",
+  "tr": "Ortalama düşüş"
+ },
+ "گردش سالانه": {
+  "en": "Annual turnover",
+  "fr": "Rotation annuelle",
+  "de": "Jährlicher Umschlag",
+  "tr": "Yıllık devir hızı"
+ },
+ "بازده به ازای افت": {
+  "en": "Return per drawdown (Calmar ratio)",
+  "fr": "Rendement rapporté au drawdown (ratio de Calmar)",
+  "de": "Rendite je Drawdown (Calmar-Ratio)",
+  "tr": "Düşüş başına getiri (Calmar oranı)"
+ },
+ "عدد بزرگ: صندوق؛ زیرش: بنچ‌مارک؛ برچسب رنگی: فاصله. سال‌های ۱۴۰۲ تا ۱۴۰۵ ملاکِ سنجش‌اند؛ ۱۴۰۱ فقط دی و اسفند است.": {
+  "en": "Large figure: the fund; below it: the benchmark; coloured tag: the difference. Only 2023/24 – 2026/27 count; 2022/23 covers only parts of December to March. Years follow the Iranian calendar and begin around 21 March.",
+  "fr": "Grand chiffre : le fonds ; en dessous : l’indice de référence ; étiquette colorée : l’écart. Seules les années 2023/24 – 2026/27 sont prises en compte ; 2022/23 ne couvre qu’une partie de décembre à mars. Les années suivent le calendrier iranien et commencent vers le 21 mars.",
+  "de": "Große Zahl: der Fonds; darunter: die Benchmark; farbiges Etikett: der Abstand. Gewertet werden nur 2023/24 – 2026/27; 2022/23 umfasst nur Teile von Dezember bis März. Die Jahre folgen dem iranischen Kalender und beginnen um den 21. März.",
+  "tr": "Büyük rakam: fon; altında: ölçüt; renkli etiket: fark. Yalnızca 2023/24 – 2026/27 değerlendirilir; 2022/23 sadece Aralık–Mart’ın bir kısmını kapsar. Yıllar İran takvimine göredir ve 21 Mart dolaylarında başlar."
+ },
+ "یک‌ماهه": {
+  "en": "1 month",
+  "fr": "1 mois",
+  "de": "1 Monat",
+  "tr": "1 ay"
+ },
+ "سه‌ماهه": {
+  "en": "3 months",
+  "fr": "3 mois",
+  "de": "3 Monate",
+  "tr": "3 ay"
+ },
+ "شش‌ماهه": {
+  "en": "6 months",
+  "fr": "6 mois",
+  "de": "6 Monate",
+  "tr": "6 ay"
+ },
+ "و": {
+  "en": "and",
+  "fr": "et",
+  "de": "und",
+  "tr": "ve"
+ },
+ "بخشِ دیگر:": {
+  "en": "other sections:",
+  "fr": "autres sections :",
+  "de": "weitere Bereiche:",
+  "tr": "diğer bölüm:"
+ },
+ "همه": {
+  "en": "All",
+  "fr": "Tout",
+  "de": "Alle",
+  "tr": "Tümü"
+ },
+ "هیچ": {
+  "en": "None",
+  "fr": "Aucun",
+  "de": "Keine",
+  "tr": "Hiçbiri"
+ },
+ "مدلِ سبدگردانی": {
+  "en": "Portfolio management model",
+  "fr": "Modèle de gestion de portefeuille",
+  "de": "Portfoliomanagement-Modell",
+  "tr": "Portföy yönetimi modeli"
+ },
+ "صندوقِ ۱ همتی": {
+  "en": "1 trillion toman fund",
+  "fr": "Fonds de 1 000 milliards de tomans",
+  "de": "1-Billion-Toman-Fonds",
+  "tr": "1 trilyon tomanlık fon"
+ },
+ "صندوق": {
+  "en": "Fund",
+  "fr": "Fonds",
+  "de": "Fonds",
+  "tr": "Fon"
+ },
+ "صندوق طلا و سکه": {
+  "en": "Gold and coin funds",
+  "fr": "Or et pièces d’or (fonds)",
+  "de": "Gold- und Münzfonds",
+  "tr": "Altın ve sikke fonları"
+ },
+ "سیمان": {
+  "en": "Cement",
+  "fr": "Ciment",
+  "de": "Zement",
+  "tr": "Çimento"
+ },
+ "شیمیایی و کود": {
+  "en": "Chemicals and fertilisers",
+  "fr": "Chimie et engrais",
+  "de": "Chemie und Düngemittel",
+  "tr": "Kimya ve gübre"
+ },
+ "صندوق اهرمی": {
+  "en": "Leveraged funds",
+  "fr": "Fonds à effet de levier",
+  "de": "Gehebelte Fonds",
+  "tr": "Kaldıraçlı fonlar"
+ },
+ "صندوق سهامی و بخشی": {
+  "en": "Equity and sector funds",
+  "fr": "Fonds d’actions et sectoriels",
+  "de": "Aktien- und Branchenfonds",
+  "tr": "Hisse ve sektör fonları"
+ },
+ "سرمایه‌گذاری و هلدینگ": {
+  "en": "Investment and holding companies",
+  "fr": "Sociétés d’investissement et holdings",
+  "de": "Beteiligungen und Holdings",
+  "tr": "Yatırım ve holding"
+ },
+ "حمل و نقل": {
+  "en": "Transport",
+  "fr": "Transport",
+  "de": "Transport",
+  "tr": "Ulaştırma"
+ },
+ "املاک و انبوه‌سازی": {
+  "en": "Real estate and construction",
+  "fr": "Immobilier et construction",
+  "de": "Immobilien und Bau",
+  "tr": "Gayrimenkul ve inşaat"
+ },
+ "غذایی و آشامیدنی": {
+  "en": "Food and beverages",
+  "fr": "Alimentation et boissons",
+  "de": "Lebensmittel und Getränke",
+  "tr": "Gıda ve içecek"
+ },
+ "پالایشی و نفتی": {
+  "en": "Refining and petroleum",
+  "fr": "Raffinage et pétrole",
+  "de": "Raffinerien und Erdöl",
+  "tr": "Rafineri ve petrol"
+ },
+ "فولاد و محصولات فلزی": {
+  "en": "Steel and metal products",
+  "fr": "Acier et produits métalliques",
+  "de": "Stahl und Metallprodukte",
+  "tr": "Çelik ve metal ürünler"
+ },
+ "لاستیک و پلاستیک": {
+  "en": "Rubber and plastics",
+  "fr": "Caoutchouc et plastique",
+  "de": "Gummi und Kunststoff",
+  "tr": "Kauçuk ve plastik"
+ },
+ "کانی غیرفلزی و کاشی": {
+  "en": "Non-metallic minerals and tiles",
+  "fr": "Minéraux non métalliques et carrelage",
+  "de": "Nichtmetallische Mineralien und Fliesen",
+  "tr": "Metal dışı mineraller ve seramik"
+ },
+ "دارویی": {
+  "en": "Pharmaceuticals",
+  "fr": "Pharmacie",
+  "de": "Pharma",
+  "tr": "İlaç"
+ },
+ "ماشین‌آلات و تجهیزات": {
+  "en": "Machinery and equipment",
+  "fr": "Machines et équipements",
+  "de": "Maschinen und Ausrüstung",
+  "tr": "Makine ve ekipman"
+ },
+ "بانک": {
+  "en": "Banks",
+  "fr": "Banques",
+  "de": "Banken",
+  "tr": "Bankalar"
+ },
+ "خودرو و قطعات": {
+  "en": "Automotive and parts",
+  "fr": "Automobile et pièces",
+  "de": "Automobil und Teile",
+  "tr": "Otomotiv ve yedek parça"
+ },
+ "فناوری و ارتباطات": {
+  "en": "Technology and communications",
+  "fr": "Technologie et communications",
+  "de": "Technologie und Kommunikation",
+  "tr": "Teknoloji ve iletişim"
+ },
+ "لیزینگ": {
+  "en": "Leasing",
+  "fr": "Crédit-bail",
+  "de": "Leasing",
+  "tr": "Finansal kiralama"
+ },
+ "فلزات غیرآهنی": {
+  "en": "Non-ferrous metals",
+  "fr": "Métaux non ferreux",
+  "de": "Nichteisenmetalle",
+  "tr": "Demir dışı metaller"
+ },
+ "بیمه": {
+  "en": "Insurance",
+  "fr": "Assurance",
+  "de": "Versicherung",
+  "tr": "Sigorta"
+ },
+ "کشاورزی و دامپروری": {
+  "en": "Agriculture and livestock",
+  "fr": "Agriculture et élevage",
+  "de": "Landwirtschaft und Viehzucht",
+  "tr": "Tarım ve hayvancılık"
+ },
+ "معدن و کانی فلزی": {
+  "en": "Mining and metal ores",
+  "fr": "Mines et minerais métalliques",
+  "de": "Bergbau und Metallerze",
+  "tr": "Madencilik ve metal cevheri"
+ },
+ "برق و خدمات رفاهی": {
+  "en": "Power and utilities",
+  "fr": "Électricité et services publics",
+  "de": "Strom und Versorger",
+  "tr": "Elektrik ve kamu hizmetleri"
+ },
+ "نساجی، چوب و کاغذ": {
+  "en": "Textiles, wood and paper",
+  "fr": "Textile, bois et papier",
+  "de": "Textil, Holz und Papier",
+  "tr": "Tekstil, ahşap ve kâğıt"
+ },
+ "خدمات مصرفی و خرده‌فروشی": {
+  "en": "Consumer services and retail",
+  "fr": "Services aux consommateurs et distribution",
+  "de": "Konsumdienste und Einzelhandel",
+  "tr": "Tüketici hizmetleri ve perakende"
+ },
+ "نامشخص": {
+  "en": "Unclassified",
+  "fr": "Non classé",
+  "de": "Nicht zugeordnet",
+  "tr": "Sınıflandırılmamış"
+ },
+ "از ابتدا": {
+  "en": "Since the start",
+  "fr": "Depuis le début",
+  "de": "Seit Beginn",
+  "tr": "Başından beri"
+ },
+ "از دی": {
+  "en": "from December",
+  "fr": "depuis décembre",
+  "de": "ab Dezember",
+  "tr": "Aralık’tan itibaren"
+ },
+ "تا ۲۱ آذر": {
+  "en": "to 12 Dec",
+  "fr": "au 12 déc.",
+  "de": "bis 12. Dez.",
+  "tr": "12 Aralık’a kadar"
+ },
+ "صندوقِ ۳ همتی": {
+  "en": "3 trillion toman fund",
+  "fr": "Fonds de 3 000 milliards de tomans",
+  "de": "3-Billionen-Toman-Fonds",
+  "tr": "3 trilyon tomanlık fon"
+ },
+ "صندوقِ ۵ همتی": {
+  "en": "5 trillion toman fund",
+  "fr": "Fonds de 5 000 milliards de tomans",
+  "de": "5-Billionen-Toman-Fonds",
+  "tr": "5 trilyon tomanlık fon"
+ },
+ "متوسطِ بازدهِ سالانه - بنچ‌مارک": {
+  "en": "Average annual return – benchmark",
+  "fr": "Rendement annuel moyen – indice",
+  "de": "Durchschnittliche Jahresrendite – Benchmark",
+  "tr": "Ortalama yıllık getiri – ölçüt"
+ },
+ "بیشترین افت - بنچ‌مارک": {
+  "en": "Maximum drawdown – benchmark",
+  "fr": "Drawdown maximal – indice",
+  "de": "Maximaler Drawdown – Benchmark",
+  "tr": "En büyük düşüş – ölçüt"
+ },
+ "نسبت شارپ - بنچ‌مارک": {
+  "en": "Sharpe ratio – benchmark",
+  "fr": "Ratio de Sharpe – indice",
+  "de": "Sharpe-Ratio – Benchmark",
+  "tr": "Sharpe oranı – ölçüt"
+ }
+}

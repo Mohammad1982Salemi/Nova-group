@@ -75,7 +75,7 @@
     <nav class="toc reveal" aria-label="@@L:در این صفحه||On this page@@">
       <span class="toc-title"><span class="t-fa">در این صفحه</span><span class="t-en">On this page</span></span>
       <a href="#intro"><span class="t-fa">معرفی</span><span class="t-en">Introduction</span></a>
-      <a href="#reports"><span class="t-fa">گزارش‌ها</span><span class="t-en">Reports</span></a>
+      <a href="#reports"><span class="t-fa">پروژه‌ها</span><span class="t-en">Projects</span></a>
       <a href="#platform"><span class="t-fa">پلتفرم</span><span class="t-en">Platform</span></a>
       <a href="#approach"><span class="t-fa">رویکرد</span><span class="t-en">Approach</span></a>
       <a href="#difference"><span class="t-fa">آنچه برجسته است</span><span class="t-en">What stands out</span></a>
@@ -106,12 +106,10 @@
       </section>
 
       <section class="cs-section" id="reports">
-        <h2><span><span class="t-fa">گزارش‌های شبیه‌ساز</span><span class="t-en">Simulator reports</span></span></h2>
-        <p>
-          <span class="t-fa">این پروژه برای هر بازار یک گزارش کامل از شبیه‌ساز اجرا دارد. هر گزارش الگوریتم را هم‌زمان در پنج سطح تأخیر رسیدن سفارش به بورس نشان می‌دهد، از صفر تا ۱۰۰ میلی‌ثانیه. می‌توانید هر دو را دانلود کنید و مستقل از ما بخوانید و بسنجید.</span>
-          <span class="t-en">This project has one full report from the execution simulator per market. Each report shows the algorithm at five levels of order latency to the exchange at once, from zero to 100 milliseconds. You can download both and read and weigh them independently of us.</span>
-        </p>
-        <ul class="reports">
+        <h2><span><span class="t-fa">پروژه‌های بورس شیکاگو</span><span class="t-en">Projects on the Chicago exchange</span></span></h2>
+        <p class="t-fa"><strong>آتی طلا (GC).</strong> الگوریتم معاملات کوتاه‌مدت روی قرارداد آتی طلا، که در پنج سطح تأخیر رسیدن سفارش به بورس، از صفر تا ۱۰۰ میلی‌ثانیه، آزموده شده است.</p>
+        <p class="t-en"><strong>Gold futures (GC).</strong> The short-term trading algorithm on gold futures, tested at five levels of order latency to the exchange, from zero to 100 milliseconds.</p>
+        <ul class="reports is-one">
           <li class="glow reveal">
             <div class="report-head">
               <b>GC</b>
@@ -134,6 +132,10 @@
             </div>
             <p class="report-size"><span class="t-fa">یک فایل HTML مستقل، ۲٫۵ مگابایت، به پنج زبان</span><span class="t-en">One self-contained HTML file, 2.5 MB, in five languages</span></p>
           </li>
+        </ul>
+        <p class="t-fa"><strong>آتی نزدک ۱۰۰ (NQ).</strong> الگوریتم معاملات کوتاه‌مدت روی قرارداد آتی شاخص نزدک ۱۰۰، با بازه‌ی آزمون بلندتر، از ۲۰۱۷. این‌جا هم الگوریتم در پنج سطح تأخیر رسیدن سفارش به بورس، از صفر تا ۱۰۰ میلی‌ثانیه، آزموده شده است.</p>
+        <p class="t-en"><strong>Nasdaq-100 futures (NQ).</strong> The short-term trading algorithm on Nasdaq-100 index futures, over a longer test period, from 2017. Here too the algorithm is tested at five levels of order latency to the exchange, from zero to 100 milliseconds.</p>
+        <ul class="reports is-one">
           <li class="glow reveal">
             <div class="report-head">
               <b>NQ</b>
@@ -157,10 +159,6 @@
             <p class="report-size"><span class="t-fa">یک فایل HTML مستقل، ۲٫۶ مگابایت، به پنج زبان</span><span class="t-en">One self-contained HTML file, 2.6 MB, in five languages</span></p>
           </li>
         </ul>
-        <p class="report-note">
-          <span class="t-fa">این‌ها نتیجه‌ی شبیه‌سازی روی داده‌ی ضبط‌شده‌ی بازار (بک‌تست) هستند، نه معامله‌ی واقعی، و تضمینی برای آینده نیستند.</span>
-          <span class="t-en">These are simulation results on recorded market data (a backtest), not real trading, and no guarantee of the future.</span>
-        </p>
       </section>
 
       <section class="cs-section" id="platform">

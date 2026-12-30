@@ -987,8 +987,12 @@ html.js .reveal.is-in { opacity: 1; transform: none; }
 .report-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .report-actions .arr-down { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .cs-section .report-size { margin-block-start: 16px; color: var(--dim); font-size: 13px; text-align: start; }
-.cs-section .report-note { color: var(--dim); font-size: 14.2px; }
 @media (max-width: 820px) { .reports { grid-template-columns: 1fr; } }
+
+/* reports of different kinds: one under the other, each under its own short description, its facts in one row */
+.reports.is-one { grid-template-columns: 1fr; margin-block: 22px 44px; }
+.cs-section p > strong:first-child { color: var(--text); }
+@media (min-width: 821px) { .is-one .report-facts { grid-template-columns: repeat(4, 1fr); } }
 
 /* a report that has not been published yet */
 .reports > .report-soon {

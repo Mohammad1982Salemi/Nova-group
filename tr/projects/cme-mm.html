@@ -42,10 +42,10 @@
 <link rel="preload" href="../../assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-latin-ext-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=62">
+<link rel="stylesheet" href="../../assets/css/style.css?v=66">
 
 <!-- Runs before first paint: Samsung Internet flag, the reader's language, the page-transition direction. -->
-<script src="../../assets/js/early.js?v=62"></script>
+<script src="../../assets/js/early.js?v=66"></script>
 </head>
 <body>
 
@@ -139,7 +139,7 @@
     <nav class="toc reveal" aria-label="Bu sayfada">
       <span class="toc-title"><span class="t-tr">Bu sayfada</span></span>
       <a href="#intro"><span class="t-tr">Giriş</span></a>
-      <a href="#reports"><span class="t-tr">Raporlar</span></a>
+      <a href="#reports"><span class="t-tr">Projeler</span></a>
       <a href="#platform"><span class="t-tr">Platform</span></a>
       <a href="#approach"><span class="t-tr">Yaklaşım</span></a>
       <a href="#difference"><span class="t-tr">Öne çıkanlar</span></a>
@@ -167,11 +167,9 @@
       </section>
 
       <section class="cs-section" id="reports">
-        <h2><span><span class="t-tr">Simülatör raporları</span></span></h2>
-        <p>
-          <span class="t-tr">Bu projenin, emir gerçekleştirme simülatöründen alınmış, her piyasa için bir tane olmak üzere iki tam raporu var. Her rapor algoritmayı aynı anda 25 senaryoda gösterir: emrin borsaya ulaşmasında sıfırdan bir milisaniyeye kadar beş gecikme seviyesi, beş komisyon seviyesinde. İkisini de indirebilir, bizden bağımsız olarak okuyup değerlendirebilirsiniz.</span>
-        </p>
-        <ul class="reports">
+        <h2><span><span class="t-tr">Chicago borsasındaki projeler</span></span></h2>
+        <p class="t-tr"><strong>Altın vadeli işlemleri (GC).</strong> Altın vadeli işlemlerinde aynı anda hem alış hem satış fiyatı veren piyasa yapıcılığı algoritması, 25 senaryoda test edildi: emrin borsaya ulaşmasında sıfırdan bir milisaniyeye kadar beş gecikme seviyesi, beş komisyon seviyesinde.</p>
+        <ul class="reports is-one">
           <li class="glow reveal">
             <div class="report-head">
               <b>GC</b>
@@ -194,6 +192,9 @@
             </div>
             <p class="report-size"><span class="t-tr">Kendi kendine yeten tek bir HTML dosyası, 7,6 MB, beş dilde</span></p>
           </li>
+        </ul>
+        <p class="t-tr"><strong>Nasdaq-100 vadeli işlemleri (NQ).</strong> Nasdaq-100 endeksi vadeli işlemlerinde piyasa yapıcılığı algoritması; test dönemi daha uzun, 2017’den itibaren. Burada da algoritma 25 senaryoda test edildi: emrin borsaya ulaşmasında sıfırdan bir milisaniyeye kadar beş gecikme seviyesi, beş komisyon seviyesinde.</p>
+        <ul class="reports is-one">
           <li class="glow reveal">
             <div class="report-head">
               <b>NQ</b>
@@ -217,9 +218,6 @@
             <p class="report-size"><span class="t-tr">Kendi kendine yeten tek bir HTML dosyası, 8,2 MB, beş dilde</span></p>
           </li>
         </ul>
-        <p class="report-note">
-          <span class="t-tr">Bunlar, kaydedilmiş piyasa verisi üzerindeki simülasyon sonuçlarıdır (geriye dönük test, backtest); gerçek alım satım değildir ve geleceğe dair bir garanti değildir. Her rapor zarar eden senaryoları da gösterir.</span>
-        </p>
       </section>
 
       <section class="cs-section" id="platform">
@@ -420,6 +418,6 @@
 
 <button class="to-top" id="toTop" type="button" aria-label="Başa dön"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11.5 12 5.5l6 6"/></svg></button>
 
-<script src="../../assets/js/main.js?v=62"></script>
+<script src="../../assets/js/main.js?v=66"></script>
 </body>
 </html>

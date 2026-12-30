@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TSETMC — flux d’ordres de la Bourse de Téhéran | Nova Group</title>
-<meta name="description" content="Le projet TSETMC : onze années du marché des capitaux iranien, transaction par transaction et ordre par ordre, pour 1 148 symboles.">
+<meta name="description" content="Le projet TSETMC : onze années du marché des capitaux iranien, transaction par transaction et ordre par ordre, pour 1 207 symboles.">
 <link rel="canonical" href="https://novacapital.fund/fr/projects/tsetmc.html">
 <link rel="alternate" hreflang="en" href="https://novacapital.fund/projects/tsetmc.html">
 <link rel="alternate" hreflang="fr" href="https://novacapital.fund/fr/projects/tsetmc.html">
@@ -41,10 +41,10 @@
 <!-- The fonts are served from this site; the one this language needs first is fetched early. -->
 <link rel="preload" href="../../assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=62">
+<link rel="stylesheet" href="../../assets/css/style.css?v=66">
 
 <!-- Runs before first paint: Samsung Internet flag, the reader's language, the page-transition direction. -->
-<script src="../../assets/js/early.js?v=62"></script>
+<script src="../../assets/js/early.js?v=66"></script>
 </head>
 <body>
 
@@ -112,7 +112,7 @@
       </li>
       <li class="glow reveal">
         <span class="fact-label"><span class="t-fr">Couverture</span></span>
-        <b><span class="t-fr">1 148 symboles</span></b>
+        <b><span class="t-fr">1 207 symboles</span></b>
         <p>
           <span class="t-fr">L’ensemble du marché, des actions et des fonds aux options, mesuré selon un cadre unique.</span>
         </p>
@@ -137,6 +137,7 @@
     <nav class="toc reveal" aria-label="Sur cette page">
       <span class="toc-title"><span class="t-fr">Sur cette page</span></span>
       <a href="#intro"><span class="t-fr">Introduction</span></a>
+      <a href="#reports"><span class="t-fr">Projets</span></a>
       <a href="#platform"><span class="t-fr">Plateforme</span></a>
       <a href="#approach"><span class="t-fr">Approche</span></a>
       <a href="#difference"><span class="t-fr">Points clés</span></a>
@@ -156,8 +157,62 @@
         <span class="t-fr">Le prix est la dernière nouvelle à parvenir au marché. Avant lui, quelqu’un a décidé, placé un ordre, retiré un ordre, déplacé de l’argent. À la Bourse de Téhéran, cela se produit des millions de fois par jour, et presque tout le monde ne lit que la dernière ligne.</span>
       </p>
       <p>
-        <span class="t-fr">Nous avons décidé de lire toute l’histoire. Le projet TSETMC a rassemblé et reconstitué onze années du marché des capitaux iranien — transaction par transaction, ordre par ordre — pour 1 148 symboles. Nous construisons et testons nos modèles sur cet historique. L’objectif est un fonds géré de manière algorithmique : un capital géré non pas sur des intuitions ou des ouï-dire, mais par la lecture du flux d’ordres en direct.</span>
+        <span class="t-fr">Nous avons décidé de lire toute l’histoire. Le projet TSETMC a rassemblé et reconstitué onze années du marché des capitaux iranien — transaction par transaction, ordre par ordre — pour 1 207 symboles. Nous construisons et testons nos modèles sur cet historique. L’objectif est un fonds géré de manière algorithmique : un capital géré non pas sur des intuitions ou des ouï-dire, mais par la lecture du flux d’ordres en direct.</span>
       </p>
+      </section>
+
+      <section class="cs-section" id="reports">
+        <h2><span><span class="t-fr">Projets à la Bourse de Téhéran</span></span></h2>
+        <p class="t-fr"><strong>Gestion de portefeuille de fonds.</strong> Une méthode algorithmique qui détermine, pour chaque symbole, le moment d’acheter et de vendre à partir de son propre flux d’ordres. La même méthode est testée avec trois tailles de fonds, 1 000, 3 000 et 5 000 milliards de tomans ; le fonds le plus important doit se répartir sur davantage de symboles, et acheter et vendre plus lentement.</p>
+        <ul class="reports is-one">
+          <li class="glow reveal">
+            <div class="report-head">
+              <b><span class="t-fr">Portefeuille</span></b>
+              <span><span class="t-fr">Fonds de 1 000, 3 000 et 5 000 milliards de tomans</span></span>
+            </div>
+            <ul class="report-facts">
+              <li><b><span class="t-fr">Décembre 2022 à décembre 2026</span></b><span><span class="t-fr">période de test</span></span></li>
+              <li><b><span class="t-fr">3 modèles</span></b><span><span class="t-fr">1 000, 3 000 et 5 000 milliards de tomans</span></span></li>
+              <li><b><span class="t-fr">Des actions à l’or</span></b><span><span class="t-fr">actions, fonds d’actions, fonds à effet de levier, or et argent</span></span></li>
+              <li><b><span class="t-fr">TEDPIX</span></b><span><span class="t-fr">indice général, référence des trois fonds</span></span></li>
+            </ul>
+            <div class="report-actions">
+              <a class="btn btn-primary" href="../../assets/reports/tsetmc-portfolio.html" download>
+                <svg class="arr-down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+                <span><span class="t-fr">Télécharger le rapport</span></span>
+              </a>
+              <a class="btn btn-ghost" href="../../assets/reports/tsetmc-portfolio.html?lang=fr" target="_blank" rel="noopener">
+                <span><span class="t-fr">Ouvrir dans le navigateur</span></span>
+              </a>
+            </div>
+            <p class="report-size"><span class="t-fr">Un fichier HTML autonome, 1,2 Mo, en cinq langues</span></p>
+          </li>
+        </ul>
+        <p class="t-fr"><strong>Tenue de marché sur options.</strong> Un algorithme qui place simultanément des ordres à l’achat et à la vente sur les contrats d’options. Son revenu provient de l’écart entre ces deux prix, et non d’un pari sur la direction du marché. Une seule méthode est testée sur sept chaînes : Ahrom, Shasta, Vebmellat, Khodro, Fameli, Khesapa et Vatejarat.</p>
+        <ul class="reports is-one">
+          <li class="glow reveal">
+            <div class="report-head">
+              <b><span class="t-fr">Tenue de marché</span></b>
+              <span><span class="t-fr">Options, sept chaînes</span></span>
+            </div>
+            <ul class="report-facts">
+              <li><b><span class="t-fr">Mars 2024 à décembre 2026</span></b><span><span class="t-fr">période de test</span></span></li>
+              <li><b><span class="t-fr">598</span></b><span><span class="t-fr">jours de bourse</span></span></li>
+              <li><b><span class="t-fr">7 chaînes</span></b><span><span class="t-fr">avec une seule méthode</span></span></li>
+              <li><b><span class="t-fr">1 seconde</span></b><span><span class="t-fr">précision de la reconstitution du marché</span></span></li>
+            </ul>
+            <div class="report-actions">
+              <a class="btn btn-primary" href="../../assets/reports/tsetmc-options.html" download>
+                <svg class="arr-down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+                <span><span class="t-fr">Télécharger le rapport</span></span>
+              </a>
+              <a class="btn btn-ghost" href="../../assets/reports/tsetmc-options.html?lang=fr" target="_blank" rel="noopener">
+                <span><span class="t-fr">Ouvrir dans le navigateur</span></span>
+              </a>
+            </div>
+            <p class="report-size"><span class="t-fr">Un fichier HTML autonome, 0,8 Mo, en cinq langues</span></p>
+          </li>
+        </ul>
       </section>
 
       <section class="cs-section" id="platform">
@@ -361,6 +416,6 @@
 
 <button class="to-top" id="toTop" type="button" aria-label="Haut de page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11.5 12 5.5l6 6"/></svg></button>
 
-<script src="../../assets/js/main.js?v=62"></script>
+<script src="../../assets/js/main.js?v=66"></script>
 </body>
 </html>

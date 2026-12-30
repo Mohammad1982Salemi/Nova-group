@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TSETMC — order flow of the Tehran Stock Exchange | Nova Group</title>
-<meta name="description" content="The TSETMC project: eleven years of Iran's capital market, trade by trade and order by order, for 1,148 symbols.">
+<meta name="description" content="The TSETMC project: eleven years of Iran's capital market, trade by trade and order by order, for 1,207 symbols.">
 <link rel="canonical" href="https://novacapital.fund/projects/tsetmc.html">
 <link rel="alternate" hreflang="en" href="https://novacapital.fund/projects/tsetmc.html">
 <link rel="alternate" hreflang="fr" href="https://novacapital.fund/fr/projects/tsetmc.html">
@@ -41,10 +41,10 @@
 <!-- The fonts are served from this site; the one this language needs first is fetched early. -->
 <link rel="preload" href="../assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css?v=62">
+<link rel="stylesheet" href="../assets/css/style.css?v=66">
 
 <!-- Runs before first paint: Samsung Internet flag, the reader's language, the page-transition direction. -->
-<script src="../assets/js/early.js?v=62"></script>
+<script src="../assets/js/early.js?v=66"></script>
 </head>
 <body>
 
@@ -112,7 +112,7 @@
       </li>
       <li class="glow reveal">
         <span class="fact-label"><span class="t-en">Coverage</span></span>
-        <b><span class="t-en">1,148 symbols</span></b>
+        <b><span class="t-en">1,207 symbols</span></b>
         <p>
           <span class="t-en">The whole market, from stocks and funds to options, measured against one framework.</span>
         </p>
@@ -137,6 +137,7 @@
     <nav class="toc reveal" aria-label="On this page">
       <span class="toc-title"><span class="t-en">On this page</span></span>
       <a href="#intro"><span class="t-en">Introduction</span></a>
+      <a href="#reports"><span class="t-en">Projects</span></a>
       <a href="#platform"><span class="t-en">Platform</span></a>
       <a href="#approach"><span class="t-en">Approach</span></a>
       <a href="#difference"><span class="t-en">What stands out</span></a>
@@ -156,8 +157,62 @@
         <span class="t-en">Price is the last piece of news to reach the market. Before it, someone decided, placed an order, pulled an order, moved money. On the Tehran Stock Exchange this happens millions of times a day, and almost everyone reads only the last line.</span>
       </p>
       <p>
-        <span class="t-en">We decided to read the whole story. The TSETMC project has gathered and rebuilt eleven years of Iran's capital market — trade by trade, order by order — for 1,148 symbols. We build and test our models on that history. The destination is an algorithmic money-management fund: capital run not on hunches or hearsay, but by reading the live flow of orders.</span>
+        <span class="t-en">We decided to read the whole story. The TSETMC project has gathered and rebuilt eleven years of Iran's capital market — trade by trade, order by order — for 1,207 symbols. We build and test our models on that history. The destination is an algorithmic money-management fund: capital run not on hunches or hearsay, but by reading the live flow of orders.</span>
       </p>
+      </section>
+
+      <section class="cs-section" id="reports">
+        <h2><span><span class="t-en">Projects on the Tehran Stock Exchange</span></span></h2>
+        <p class="t-en"><strong>Fund portfolio management.</strong> An algorithmic portfolio method that sets the time to buy and sell each symbol from that symbol's own order flow. The same method is tested at three fund sizes, 1, 3 and 5 trillion toman; the larger fund has to spread over more symbols and buy and sell more slowly.</p>
+        <ul class="reports is-one">
+          <li class="glow reveal">
+            <div class="report-head">
+              <b><span class="t-en">Portfolio</span></b>
+              <span><span class="t-en">Funds of 1, 3 and 5 trillion toman</span></span>
+            </div>
+            <ul class="report-facts">
+              <li><b><span class="t-en">December 2022 to December 2026</span></b><span><span class="t-en">test period</span></span></li>
+              <li><b><span class="t-en">3 models</span></b><span><span class="t-en">1, 3 and 5 trillion toman</span></span></li>
+              <li><b><span class="t-en">Stocks to gold</span></b><span><span class="t-en">stocks, equity funds, leveraged funds, gold and silver</span></span></li>
+              <li><b><span class="t-en">TEDPIX</span></b><span><span class="t-en">overall index, the benchmark of all three funds</span></span></li>
+            </ul>
+            <div class="report-actions">
+              <a class="btn btn-primary" href="../assets/reports/tsetmc-portfolio.html" download>
+                <svg class="arr-down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+                <span><span class="t-en">Download the report</span></span>
+              </a>
+              <a class="btn btn-ghost" href="../assets/reports/tsetmc-portfolio.html?lang=en" target="_blank" rel="noopener">
+                <span><span class="t-en">Open in the browser</span></span>
+              </a>
+            </div>
+            <p class="report-size"><span class="t-en">One self-contained HTML file, 1.2 MB, in five languages</span></p>
+          </li>
+        </ul>
+        <p class="t-en"><strong>Options market making.</strong> An algorithm that places orders on both the buy and the sell side of option contracts at once. Its income comes from the gap between the two prices, not from guessing the market's direction. One method is tested on seven chains: Ahrom, Shasta, Vebmellat, Khodro, Fameli, Khesapa and Vatejarat.</p>
+        <ul class="reports is-one">
+          <li class="glow reveal">
+            <div class="report-head">
+              <b><span class="t-en">Market making</span></b>
+              <span><span class="t-en">Options, seven chains</span></span>
+            </div>
+            <ul class="report-facts">
+              <li><b><span class="t-en">March 2024 to December 2026</span></b><span><span class="t-en">test period</span></span></li>
+              <li><b><span class="t-en">598</span></b><span><span class="t-en">trading days</span></span></li>
+              <li><b><span class="t-en">7 chains</span></b><span><span class="t-en">with one method</span></span></li>
+              <li><b><span class="t-en">1 second</span></b><span><span class="t-en">resolution of the market reconstruction</span></span></li>
+            </ul>
+            <div class="report-actions">
+              <a class="btn btn-primary" href="../assets/reports/tsetmc-options.html" download>
+                <svg class="arr-down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+                <span><span class="t-en">Download the report</span></span>
+              </a>
+              <a class="btn btn-ghost" href="../assets/reports/tsetmc-options.html?lang=en" target="_blank" rel="noopener">
+                <span><span class="t-en">Open in the browser</span></span>
+              </a>
+            </div>
+            <p class="report-size"><span class="t-en">One self-contained HTML file, 0.8 MB, in five languages</span></p>
+          </li>
+        </ul>
       </section>
 
       <section class="cs-section" id="platform">
@@ -361,6 +416,6 @@
 
 <button class="to-top" id="toTop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11.5 12 5.5l6 6"/></svg></button>
 
-<script src="../assets/js/main.js?v=62"></script>
+<script src="../assets/js/main.js?v=66"></script>
 </body>
 </html>
