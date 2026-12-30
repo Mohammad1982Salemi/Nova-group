@@ -141,9 +141,9 @@ report anew. The "Open in the browser" link on a page opens the report in that p
 
 ### پنهان کردن یک پروژه · Hiding a project
 
-`HIDDEN` در `build.py` پروژه‌هایی را نگه می‌دارد که فعلاً از سایت برداشته شده‌اند (الان: `gold-etf`). در هر پنج زبان کارت، صفحه، پیوندها، نقشه‌ی سایت و گزارش شبیه‌سازش منتشر نمی‌شود. برای برگرداندن: نامش را از `HIDDEN` بردارید و `python build.py` و `python tools/make_reports.py` را اجرا کنید. متنی که فقط وقتی پروژه دیده می‌شود درست است `class="if-<نام>"` دارد و جانشینش `class="unless-<نام>"`.
+`HIDDEN` در `build.py` پروژه‌هایی را نگه می‌دارد که فعلاً از سایت برداشته شده‌اند (الان: هیچ‌کدام). در هر پنج زبان کارت، صفحه، پیوندها، نقشه‌ی سایت و گزارش شبیه‌سازش منتشر نمی‌شود. برای برگرداندن: نامش را از `HIDDEN` بردارید و `python build.py` و `python tools/make_reports.py` را اجرا کنید. متنی که فقط وقتی پروژه دیده می‌شود درست است `class="if-<نام>"` دارد و جانشینش `class="unless-<نام>"`.
 
-`HIDDEN` in `build.py` lists projects taken off the site for now (at present `gold-etf`): in all five languages their
+`HIDDEN` in `build.py` lists projects taken off the site for now (at present none): in all five languages their
 card, page, links, sitemap entries and simulator report are not published. To bring one back, take it out of
 `HIDDEN` and run `python build.py` and `python tools/make_reports.py`. A text true only while the project is shown is
 marked `class="if-<slug>"`, its stand-in `class="unless-<slug>"`.

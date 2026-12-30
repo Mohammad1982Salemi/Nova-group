@@ -1,4 +1,5 @@
-let A = D.scen[0], P = A.present;                                       // the simulated account being shown: one per fee discount
+let A = D.scen[0], P = A.present;                                       // the simulated account being shown: one per fee discount and account size
+const sizeOf = sc => sc.size || 10;
 /*PICKER*/
 // ---------------------------------------------------------------- the report's own texts, in the five languages
 // Figures are printed the same way in every language (the way the program computes them); only the words change.
@@ -15,7 +16,7 @@ const MSG = {
       `It is by far the most traded of them: about ${bn} bn toman a day in this period, ${times} times the next fund (${next}) and about ${share}% of all trading in gold funds. ` +
       `That makes it the natural way to simply hold gold, so every result here is the portfolio divided by what the same money would be worth if it had stayed in ${hub}.`,
     unit: (hub) => `a year above holding ${hub}`,
-    foot: (hub, n) => [["Simulation,", " not real trades"], ["No competing traders", " are modelled"], ["Same rule at every fee:", " nothing is re-tuned for a lower fee"],
+    foot: (hub, n) => [["Same rule at every fee:", " nothing is re-tuned for a lower fee"],
                        ["Main risk:", ` ${hub} moving against all funds at once`], ["Today's market", ` = ${n} sessions so far`]],
     fee: (pct, full, disc) => `fee for one switch (a sale plus a purchase): ${pct}% of the value` + (disc ? `, down from ${full}%` : " (no discount)"),
     eyebrow: (from, to, bn, hub, disc) => `Simulation on recorded order books · ${from} → ${to} · ${bn} bn toman · benchmark: holding ${hub}` + (disc ? ` · fee discount ${disc}%` : ""),
@@ -36,6 +37,9 @@ const MSG = {
     tipA: (hub) => `portfolio ÷ ${hub}`, tipB: (hub) => `ahead of holding ${hub} since the start`, tipC: (hub) => `of the account out of ${hub} at the close`,
     all: (hub) => `All funds against ${hub}`, yaxis: "bps from usual level  (lower = cheaper)", usual: "usual level",
     median: "Median of all funds", other: "Each other fund", cheaper: "bps cheaper than usual", dearer: "bps dearer than usual", medianFund: "median fund",
+    account: "Account size", size: (s) => `${s} bn toman`, prem: (hub) => `Premium gap: ${hub} minus each fund`,
+    premNote: (hub) => `(${hub} price ÷ ${hub} NAV) − (fund price ÷ fund NAV), in % · one point per session`, premAxis: (hub) => `${hub} premium − fund premium, % of NAV`, same: (hub) => `same as ${hub}`,
+    premHigh: (hub) => `${hub}'s premium is higher than this by that much`, premLow: (hub) => `${hub}'s premium is lower than this by that much`,
   },
   fr: {
     title: "Rotation entre fonds or", h1: "Excédent sur l’or par rotation entre fonds or", discount: "Remise sur les frais de courtage",
@@ -46,7 +50,7 @@ const MSG = {
       `C’est de loin le plus négocié d’entre eux : environ ${bn} milliards de tomans par jour sur cette période, ${times} fois le fonds suivant (${next}) et environ ${share} % de l’ensemble des échanges sur les fonds or. ` +
       `C’est donc la manière naturelle de simplement détenir de l’or ; chaque résultat présenté ici est ainsi le portefeuille divisé par ce que vaudrait le même argent s’il était resté dans ${hub}.`,
     unit: (hub) => `par an au-dessus de la détention de ${hub}`,
-    foot: (hub, n) => [["Simulation,", " pas de transactions réelles"], ["Aucun trader concurrent", " n’est modélisé"], ["Même règle à chaque niveau de frais :", " rien n’est réajusté pour des frais plus bas"],
+    foot: (hub, n) => [["Même règle à chaque niveau de frais :", " rien n’est réajusté pour des frais plus bas"],
                        ["Risque principal :", ` ${hub} évoluant contre tous les fonds à la fois`], ["Marché d’aujourd’hui", ` = ${n} séances à ce jour`]],
     fee: (pct, full, disc) => `frais pour un déplacement (une vente plus un achat) : ${pct} % de la valeur` + (disc ? `, au lieu de ${full} %` : " (sans remise)"),
     eyebrow: (from, to, bn, hub, disc) => `Simulation sur carnets d’ordres enregistrés · ${from} → ${to} · ${bn} milliards de tomans · référence : détention de ${hub}` + (disc ? ` · remise sur les frais ${disc} %` : ""),
@@ -67,6 +71,9 @@ const MSG = {
     tipA: (hub) => `portefeuille ÷ ${hub}`, tipB: (hub) => `d’avance sur la détention de ${hub} depuis le début`, tipC: (hub) => `du compte hors de ${hub} à la clôture`,
     all: (hub) => `Tous les fonds par rapport à ${hub}`, yaxis: "pb par rapport au niveau habituel  (plus bas = moins cher)", usual: "niveau habituel",
     median: "Médiane de tous les fonds", other: "Chacun des autres fonds", cheaper: "pb moins cher que d’habitude", dearer: "pb plus cher que d’habitude", medianFund: "fonds médian",
+    account: "Taille du compte", size: (s) => `${s} milliards de tomans`, prem: (hub) => `Écart de prime : ${hub} moins chaque fonds`,
+    premNote: (hub) => `(prix de ${hub} ÷ sa valeur liquidative) − (prix du fonds ÷ sa valeur liquidative), en % · un point par séance`, premAxis: (hub) => `prime de ${hub} − prime du fonds, % de la VL`, same: (hub) => `égal à ${hub}`,
+    premHigh: (hub) => `la prime de ${hub} est supérieure d’autant à celle de ce fonds`, premLow: (hub) => `la prime de ${hub} est inférieure d’autant à celle de ce fonds`,
   },
   de: {
     title: "Goldfonds-Rotation", h1: "Mehrertrag gegenüber Gold durch Rotation zwischen Goldfonds", discount: "Rabatt auf die Brokergebühr",
@@ -77,7 +84,7 @@ const MSG = {
       `Er ist mit Abstand der meistgehandelte von ihnen: rund ${bn} Mrd. Toman pro Tag in diesem Zeitraum, das ${times}-Fache des nächsten Fonds (${next}) und rund ${share} % des gesamten Handels in Goldfonds. ` +
       `Damit ist er der natürliche Weg, einfach Gold zu halten; jedes Ergebnis hier ist deshalb das Portfolio geteilt durch das, was dasselbe Geld wert wäre, wenn es in ${hub} geblieben wäre.`,
     unit: (hub) => `pro Jahr über dem Halten von ${hub}`,
-    foot: (hub, n) => [["Simulation,", " keine echten Trades"], ["Konkurrierende Trader", " sind nicht modelliert"], ["Dieselbe Regel bei jeder Gebühr:", " für eine niedrigere Gebühr wird nichts neu abgestimmt"],
+    foot: (hub, n) => [["Dieselbe Regel bei jeder Gebühr:", " für eine niedrigere Gebühr wird nichts neu abgestimmt"],
                        ["Hauptrisiko:", ` ${hub} bewegt sich gegen alle Fonds zugleich`], ["Heutiger Markt", ` = bisher ${n} Sessions`]],
     fee: (pct, full, disc) => `Gebühr für einen Wechsel (ein Verkauf plus ein Kauf): ${pct} % des Werts` + (disc ? `, statt ${full} %` : " (kein Rabatt)"),
     eyebrow: (from, to, bn, hub, disc) => `Simulation auf aufgezeichneten Orderbüchern · ${from} → ${to} · ${bn} Mrd. Toman · Benchmark: Halten von ${hub}` + (disc ? ` · Gebührenrabatt ${disc} %` : ""),
@@ -98,6 +105,9 @@ const MSG = {
     tipA: (hub) => `Portfolio ÷ ${hub}`, tipB: (hub) => `vor dem Halten von ${hub} seit Beginn`, tipC: (hub) => `des Kontos außerhalb von ${hub} zum Handelsschluss`,
     all: (hub) => `Alle Fonds gegenüber ${hub}`, yaxis: "Bp vom üblichen Niveau  (niedriger = günstiger)", usual: "übliches Niveau",
     median: "Median aller Fonds", other: "Jeder andere Fonds", cheaper: "Bp günstiger als üblich", dearer: "Bp teurer als üblich", medianFund: "Median-Fonds",
+    account: "Kontogröße", size: (s) => `${s} Mrd. Toman`, prem: (hub) => `Prämienabstand: ${hub} minus jeder Fonds`,
+    premNote: (hub) => `(Kurs von ${hub} ÷ sein Nettoinventarwert) − (Fondskurs ÷ Nettoinventarwert des Fonds), in % · ein Punkt pro Session`, premAxis: (hub) => `Prämie ${hub} − Prämie Fonds, % des NAV`, same: (hub) => `gleich ${hub}`,
+    premHigh: (hub) => `die Prämie von ${hub} liegt um so viel höher als die dieses Fonds`, premLow: (hub) => `die Prämie von ${hub} liegt um so viel niedriger als die dieses Fonds`,
   },
   tr: {
     title: "Altın Fonu Rotasyonu", h1: "Altın fonları arasında geçiş yaparak altına göre fazla getiri", discount: "Aracı kurum komisyonu indirimi",
@@ -108,7 +118,7 @@ const MSG = {
       `Aralarında açık ara en çok işlem gören fondur: bu dönemde günde yaklaşık ${bn} milyar Toman; bu, bir sonraki fonun (${next}) ${times} katı ve altın fonlarındaki tüm işlemlerin yaklaşık %${share} kadarıdır. ` +
       `Bu da onu, yalnızca altın tutmanın doğal yolu yapar; bu nedenle buradaki her sonuç, portföyün, aynı para ${hub} fonunda kalsaydı sahip olacağı değere bölünmesidir.`,
     unit: (hub) => `yıllık, ${hub} tutmanın üzerinde`,
-    foot: (hub, n) => [["Simülasyon,", " gerçek işlem değil"], ["Rakip trader’lar", " modellenmemiştir"], ["Her komisyonda aynı kural:", " daha düşük komisyon için hiçbir şey yeniden ayarlanmaz"],
+    foot: (hub, n) => [["Her komisyonda aynı kural:", " daha düşük komisyon için hiçbir şey yeniden ayarlanmaz"],
                        ["Ana risk:", ` ${hub} fonunun tüm fonlara karşı aynı anda hareket etmesi`], ["Bugünkü piyasa", ` = şimdiye kadar ${n} seans`]],
     fee: (pct, full, disc) => `bir geçişin komisyonu (bir satış artı bir alış): değerin %${pct} kadarı` + (disc ? `; indirimsiz hâli %${full}` : " (indirim yok)"),
     eyebrow: (from, to, bn, hub, disc) => `Kaydedilmiş emir defterleri üzerinde simülasyon · ${from} → ${to} · ${bn} milyar Toman · karşılaştırma ölçütü: ${hub} tutmak` + (disc ? ` · komisyon indirimi %${disc}` : ""),
@@ -129,6 +139,9 @@ const MSG = {
     tipA: (hub) => `portföy ÷ ${hub}`, tipB: (hub) => `başlangıçtan beri ${hub} tutmanın önünde`, tipC: (hub) => `kapanışta hesabın ${hub} dışındaki payı`,
     all: (hub) => `Tüm fonlar, ${hub} fonuna göre`, yaxis: "olağan seviyeden baz puan  (düşük = daha ucuz)", usual: "olağan seviye",
     median: "Tüm fonların medyanı", other: "Diğer fonların her biri", cheaper: "baz puan, olağandan ucuz", dearer: "baz puan, olağandan pahalı", medianFund: "medyan fon",
+    account: "Hesap büyüklüğü", size: (s) => `${s} milyar Toman`, prem: (hub) => `Prim farkı: ${hub} eksi her bir fon`,
+    premNote: (hub) => `(${hub} fiyatı ÷ ${hub} net aktif değeri) − (fon fiyatı ÷ fon net aktif değeri), % olarak · seans başına bir nokta`, premAxis: (hub) => `${hub} primi − fon primi, net aktif değerin %’si`, same: (hub) => `${hub} ile aynı`,
+    premHigh: (hub) => `${hub} fonunun primi bu fonunkinden bu kadar yüksek`, premLow: (hub) => `${hub} fonunun primi bu fonunkinden bu kadar düşük`,
   },
   fa: {
     title: "جابه‌جایی میان صندوق‌های طلا", h1: "مازاد بر طلا با جابه‌جایی میان صندوق‌های طلا", discount: "تخفیف کارمزد کارگزاری",
@@ -139,7 +152,7 @@ const MSG = {
       `با فاصله‌ی زیاد پرمعامله‌ترینِ آن‌هاست: در این دوره روزانه حدود ${bn} میلیارد تومان، یعنی ${times} برابر صندوق بعدی (${next}) و حدود ${share}% از کل معاملات صندوق‌های طلا. ` +
       `همین، آن را راه طبیعیِ نگه‌داشتن ساده‌ی طلا می‌کند؛ برای همین هر نتیجه در این گزارش، سبد تقسیم بر ارزشی است که همان پول اگر در ${hub} مانده بود، می‌داشت.`,
     unit: (hub) => `در سال، بالاتر از نگه‌داشتن ${hub}`,
-    foot: (hub, n) => [["شبیه‌سازی،", " نه معامله‌ی واقعی"], ["معامله‌گران رقیب", " مدل نشده‌اند"], ["همان قاعده در هر سطح کارمزد:", " برای کارمزد کمتر هیچ چیز دوباره تنظیم نشده است"],
+    foot: (hub, n) => [["همان قاعده در هر سطح کارمزد:", " برای کارمزد کمتر هیچ چیز دوباره تنظیم نشده است"],
                        ["ریسک اصلی:", ` حرکت ${hub} بر خلاف همه‌ی صندوق‌ها در یک زمان`], ["بازار امروز", ` = تا این‌جا ${n} روز معاملاتی`]],
     fee: (pct, full, disc) => `کارمزد یک جابه‌جایی (یک فروش به‌علاوه‌ی یک خرید): ${pct}% از ارزش` + (disc ? `، به جای ${full}%` : " (بدون تخفیف)"),
     eyebrow: (from, to, bn, hub, disc) => `شبیه‌سازی روی دفترهای سفارش ضبط‌شده · ${from} → ${to} · ${bn} میلیارد تومان · معیار: نگه‌داشتن ${hub}` + (disc ? ` · تخفیف کارمزد ${disc}%` : ""),
@@ -160,6 +173,9 @@ const MSG = {
     tipA: (hub) => `سبد ÷ ${hub}`, tipB: (hub) => `جلوتر از نگه‌داشتن ${hub} از آغاز`, tipC: (hub) => `از حساب، بیرون از ${hub} در پایان روز`,
     all: (hub) => `همه‌ی صندوق‌ها در برابر ${hub}`, yaxis: "فاصله از سطح معمول، به bps  (پایین‌تر = ارزان‌تر)", usual: "سطح معمول",
     median: "میانه‌ی همه‌ی صندوق‌ها", other: "هر یک از صندوق‌های دیگر", cheaper: "bps ارزان‌تر از معمول", dearer: "bps گران‌تر از معمول", medianFund: "صندوق میانه",
+    account: "اندازه‌ی حساب", size: (s) => `${s} میلیارد تومان`, prem: (hub) => `اختلاف حباب: ${hub} منهای هر صندوق`,
+    premNote: (hub) => `(قیمت ${hub} ÷ ارزش خالص دارایی ${hub}) − (قیمت صندوق ÷ ارزش خالص دارایی صندوق)، به درصد · یک نقطه در هر روز معاملاتی`, premAxis: (hub) => `حباب ${hub} − حباب صندوق، % از NAV`, same: (hub) => `برابر با ${hub}`,
+    premHigh: (hub) => `حباب ${hub} به این اندازه از این صندوق بیشتر است`, premLow: (hub) => `حباب ${hub} به این اندازه از این صندوق کمتر است`,
   },
 };
 const T = () => MSG[LANG] || MSG.en, RTL = () => LANG === "fa";
@@ -185,7 +201,7 @@ const monthTicks = (most = 11) => { const tv = [], tt = []; D.days.forEach((d, k
 function shell() {
   const t = T(), h = D.hub_stats;
   document.title = t.title;
-  $("h1").textContent = t.h1; $("lab_disc").textContent = t.discount; $("h2_month").textContent = t.monthly; $("lab_high").textContent = t.highlight + " ";
+  $("h1").textContent = t.h1; $("lab_disc").textContent = t.discount; $("lab_size").textContent = t.account; $("h2_month").textContent = t.monthly; $("lab_high").textContent = t.highlight + " ";
   $("hero").setAttribute("aria-label", t.heroAria); $("fund").setAttribute("aria-label", t.fund);
   $("about").replaceChildren(el("b", t.benchmark(HUB)), document.createTextNode(iso(t.about(HUB, h.value_bn_toman.toLocaleString("en-US"), h.times_next, nm(h.next), h.share))));
   $("unit").textContent = iso(t.unit(HUB));
@@ -196,13 +212,20 @@ const cls = v => v > 0 ? "pos" : v < 0 ? "neg" : "";
 const heatCell = (v, amax) => v == null || v === 0 ? "" : `rgba(var(${v > 0 ? "--posrgb" : "--negrgb"}),${(0.14 + 0.62 * Math.min(1, Math.abs(v) / (amax || 1))).toFixed(2)})`;
 function tile(k, v, n, c) { const t = el("div", null, "tile"); t.append(el("div", k, "k"), el("div", v, "v " + (c || "")), el("div", n, "n")); $("tiles").appendChild(t); return t; }
 
-// ---- the fee discount: a row of chips
-for (const sc of D.scen) { const c = el("button", sc.discount + "%", "chip"); c.type = "button"; c.setAttribute("data-d", sc.discount); c.onclick = () => { A = sc; P = A.present; render(); hero(); }; $("chips").appendChild(c); }
+// ---- the fee discount and the account size: two rows of chips; the account shown is the one with both
+const pick = (d, z) => D.scen.find(x => x.discount === d && sizeOf(x) === z) || D.scen.find(x => sizeOf(x) === z) || D.scen[0];
+function chip(row, key, v, chosen) {
+  const c = el("button", null, "chip"); c.type = "button"; c.setAttribute("data-" + key, v); $(row).appendChild(c);
+  c.onclick = () => { A = chosen(); P = A.present; render(); hero(); };
+}
+for (const d of [...new Set(D.scen.map(x => x.discount))]) chip("chips", "d", d, () => pick(d, sizeOf(A)));
+for (const z of [...new Set(D.scen.map(sizeOf))]) chip("sizes", "s", z, () => pick(A.discount, z));
 
 function render() {
   const t = T(), MON = t.mon;
-  for (const c of $("chips").children) c.classList.toggle("on", +c.getAttribute("data-d") === A.discount);
-  const full = D.scen[0].present;
+  for (const c of $("chips").children) { const d = +c.getAttribute("data-d"); c.textContent = d + "%"; c.classList.toggle("on", d === A.discount); }
+  for (const c of $("sizes").children) { const z = +c.getAttribute("data-s"); c.textContent = iso(t.size(z)); c.classList.toggle("on", z === sizeOf(A)); }
+  const full = pick(0, sizeOf(A)).present;
   $("feenote").textContent = iso(t.fee(P.fee_switch_pct.toFixed(3), full.fee_switch_pct.toFixed(3), A.discount));
   $("eyebrow").textContent = iso(t.eyebrow(A.run.first.slice(0, 7), A.run.last.slice(0, 7), P.capital_bn_toman, HUB, A.discount));
   $("big").textContent = iso(sgn(P.whole, 1) + "%");
@@ -318,6 +341,32 @@ function allFunds() {
   });
 }
 
+// ---- premium gap: (hub price / hub NAV) - (fund price / fund NAV), in percent of NAV, one point per session
+function premium() {
+  const c = colors(), f = sel.value, n = N - 1, tr = [], vals = [], t = T();
+  $("t4").textContent = t.prem(HUB); $("premnote").textContent = iso(t.premNote(HUB));
+  for (const g of names) { if (g !== f) tr.push({ x: X, y: D.prem[g], mode: "lines", line: { color: c.ctx, width: 1 }, opacity: 0.7, hoverinfo: "skip" }); for (const v of D.prem[g]) if (v != null) vals.push(v); }
+  tr.push({ x: X, y: D.prem_median, mode: "lines", line: { color: c.s2, width: 2.5 }, hoverinfo: "none" });
+  tr.push({ x: X, y: D.prem[f], mode: "lines", line: { color: c.s1, width: 2.5 }, hoverinfo: "none" });
+  vals.sort((a, b) => a - b);
+  const lo = Math.min(0, vals[Math.floor(0.005 * (vals.length - 1))]), hi = Math.max(0, vals[Math.ceil(0.995 * (vals.length - 1))]), pad = (hi - lo) * 0.06;
+  const axis = { gridcolor: c.grid, zeroline: false, linecolor: c.border, tickfont: { color: c.t2, size: 13 }, fixedrange: true };
+  Plotly.react("prem", tr, { paper_bgcolor: c.surf, plot_bgcolor: c.surf, font: { color: c.t1, family: FONT, size: 14 }, margin: { l: 70, r: 104, t: 8, b: 36 }, showlegend: false,
+    hovermode: "x", hoverdistance: -1, dragmode: "zoom",
+    xaxis: { ...axis, fixedrange: false, tickmode: "array", ...monthTicks(), range: [-1, n + 1], minallowed: -1, maxallowed: n + 1, showspikes: true, spikemode: "across", spikesnap: "cursor", spikethickness: 1, spikecolor: c.t3, spikedash: "solid" },
+    yaxis: { ...axis, range: [lo - pad, hi + pad], ticksuffix: "%", title: { text: t.premAxis(HUB), font: { color: c.t2, size: 13.5 } } },
+    shapes: [{ type: "line", xref: "paper", x0: 0, x1: 1, y0: 0, y1: 0, line: { color: c.t2, width: 1 } }],
+    annotations: [{ xref: "paper", x: 1, xanchor: "left", xshift: 6, y: 0, yanchor: "middle", text: t.same(HUB), showarrow: false, font: { color: c.t2, size: 13 } }] }, CFG);
+  legendInto("legend3", [["key", "--series-1", nm(f)], ["key", "--series-2", t.median], ["key", "--context", t.other]]);
+  wire("prem", ev => {
+    const k = Math.max(0, Math.min(n, Math.round(ev.points[0].x))), T2 = $("tip"), g = sel.value, t = T(), v = D.prem[g][k];
+    T2.replaceChildren(el("div", D.days[k], "when"));
+    tipRow(T2, "var(--series-1)", false, sgn(v, 2) + "%", nm(g) + (v == null ? "" : ": " + (v >= 0 ? t.premHigh(HUB) : t.premLow(HUB))));
+    tipRow(T2, "var(--series-2)", false, sgn(D.prem_median[k], 2) + "%", t.medianFund);
+    place(ev, T2);
+  });
+}
+
 // ---- the language: every text is written again in the one chosen
 const rlShow = rlMenu(setLang);
 function setLang(l) {
@@ -327,11 +376,11 @@ function setLang(l) {
   rlShow(LANG);
   HUB = nm(D.hub);
   $("tip").style.display = "none";
-  shell(); fundList(); render(); hero(); allFunds();
+  shell(); fundList(); render(); hero(); allFunds(); premium();
 }
 
-sel.onchange = allFunds;
-matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { hero(); allFunds(); });
+sel.onchange = () => { allFunds(); premium(); };
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { hero(); allFunds(); premium(); });
 setLang(LANG);
-const settle = () => { for (const id of ["hero", "all"]) Plotly.Plots.resize($(id)); };      // sizes are final only after the first layout
+const settle = () => { for (const id of ["hero", "all", "prem"]) Plotly.Plots.resize($(id)); };      // sizes are final only after the first layout
 requestAnimationFrame(settle); addEventListener("load", settle); setTimeout(settle, 400);

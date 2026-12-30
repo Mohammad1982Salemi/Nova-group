@@ -49,18 +49,18 @@
       </li>
       <li class="glow reveal">
         <span class="fact-label"><span class="t-fa">شبیه‌سازی</span><span class="t-en">Simulation</span></span>
-        <b><span class="t-fa">۶۰٬۹۵۷ معامله</span><span class="t-en">60,957 trades</span></b>
+        <b><span class="t-fa">۵۵٬۱۲۳ معامله</span><span class="t-en">55,123 trades</span></b>
         <p>
-          <span class="t-fa">معامله‌ی شبیه‌سازی‌شده در سناریوی پایه، در ۳۹۵ روز معاملاتی و ۲۱ صندوق.</span>
-          <span class="t-en">Simulated trades in the base scenario, over 395 trading days and 21 funds.</span>
+          <span class="t-fa">معامله‌ی شبیه‌سازی‌شده در سناریوی پایه، در ۳۹۵ روز معاملاتی و ۲۸ صندوق.</span>
+          <span class="t-en">Simulated trades in the base scenario, over 395 trading days and 28 funds.</span>
         </p>
       </li>
       <li class="glow reveal">
         <span class="fact-label"><span class="t-fa">آزمون</span><span class="t-en">Testing</span></span>
-        <b><span class="t-fa">۸۲ شبیه‌سازی کامل</span><span class="t-en">82 full simulations</span></b>
+        <b><span class="t-fa">۱۵ سناریو</span><span class="t-en">15 scenarios</span></b>
         <p>
-          <span class="t-fa">برای سنجیدن قاعده روی دوره‌ها، سطح‌های کارمزد و فرض‌های گوناگون، پیش از گزارش آن.</span>
-          <span class="t-en">Run to check the rule on different periods, fee levels and assumptions before reporting it.</span>
+          <span class="t-fa">سه اندازه‌ی حساب، هر کدام در پنج سطح کارمزد کارگزاری.</span>
+          <span class="t-en">Three account sizes, each at five levels of broker fee.</span>
         </p>
       </li>
       <li class="glow reveal">
@@ -75,7 +75,7 @@
     <nav class="toc reveal" aria-label="@@L:در این صفحه||On this page@@">
       <span class="toc-title"><span class="t-fa">در این صفحه</span><span class="t-en">On this page</span></span>
       <a href="#intro"><span class="t-fa">معرفی</span><span class="t-en">Introduction</span></a>
-      <a href="#reports"><span class="t-fa">گزارش</span><span class="t-en">Report</span></a>
+      <a href="#reports"><span class="t-fa">پروژه‌ها</span><span class="t-en">Projects</span></a>
       <a href="#approach"><span class="t-fa">رویکرد</span><span class="t-en">Approach</span></a>
       <a href="#difference"><span class="t-fa">آنچه برجسته است</span><span class="t-en">What stands out</span></a>
       <a href="#roadmap"><span class="t-fa">مسیر پیش رو</span><span class="t-en">The road ahead</span></a>
@@ -99,28 +99,26 @@
         <span class="t-en">We decided to treat all the gold funds as one asset, and to hold that asset through whichever fund is cheapest to own at the time, moving only when the move pays for its own cost.</span>
       </p>
       <p>
-        <span class="t-fa">این پروژه دفتر سفارش و معاملات ۳۶ صندوق طلا را از ژوئیه ۲۰۲۲ تا سپتامبر ۲۰۲۶، یعنی ۹۹۵ روز معاملاتی، همراه با ارزش خالص دارایی اعلام‌شده‌ی هر صندوق در اختیار دارد. روی این داده شبیه‌سازی ساختیم که بورس را ثانیه به ثانیه بازپخش می‌کند، و یک قاعده‌ی جابه‌جایی را روی ۲۱ صندوق، از ژانویه ۲۰۲۵ تا سپتامبر ۲۰۲۶ و در چهار سطح کارمزد کارگزاری آزمودیم. در آن شبیه‌سازی، سبد در ۱۹ ماه از ۲۱ ماه جلوتر از نگه‌داشتن ساده‌ی پرمعامله‌ترین صندوق طلا تمام شد. مقصد ما یک سبد طلای خودکار است که در هر لحظه کاملاً در طلاست و می‌خواهد در پایان طلای بیشتری از آغاز داشته باشد.</span>
-        <span class="t-en">The project holds the order books and trades of 36 gold funds from July 2022 to September 2026, 995 trading days, together with each fund's published net asset value. On that record we built a simulator that replays the exchange second by second, and tested one switching rule across 21 funds from January 2025 to September 2026, at four levels of broker fee. In that simulation the portfolio finished ahead of simply holding the most traded gold fund in 19 of 21 months. The destination is an automated gold portfolio that is fully in gold at every moment and aims to end with more gold than it started with.</span>
+        <span class="t-fa">این پروژه دفتر سفارش و معاملات ۳۶ صندوق طلا را از ژوئیه ۲۰۲۲ تا سپتامبر ۲۰۲۶، یعنی ۹۹۵ روز معاملاتی، همراه با ارزش خالص دارایی اعلام‌شده‌ی هر صندوق در اختیار دارد. روی این داده شبیه‌سازی ساختیم که بورس را ثانیه به ثانیه بازپخش می‌کند، و یک قاعده‌ی جابه‌جایی را روی ۲۸ صندوق، از ژانویه ۲۰۲۵ تا سپتامبر ۲۰۲۶، با سه اندازه‌ی حساب و در پنج سطح کارمزد کارگزاری آزمودیم. در آن شبیه‌سازی و بدون تخفیف کارمزد، حساب ۱۰ میلیارد تومانی در ۲۰ ماه از ۲۱ ماه جلوتر از نگه‌داشتن ساده‌ی پرمعامله‌ترین صندوق طلا تمام شد و دو حساب بزرگ‌تر در ۱۸ ماه. مقصد ما یک سبد طلای خودکار است که در هر لحظه کاملاً در طلاست و می‌خواهد در پایان طلای بیشتری از آغاز داشته باشد.</span>
+        <span class="t-en">The project holds the order books and trades of 36 gold funds from July 2022 to September 2026, 995 trading days, together with each fund's published net asset value. On that record we built a simulator that replays the exchange second by second, and tested one switching rule across 28 funds from January 2025 to September 2026, with three account sizes and at five levels of broker fee. In that simulation, with no fee discount, the account of 10 billion toman finished ahead of simply holding the most traded gold fund in 20 of 21 months, and the two larger accounts in 18. The destination is an automated gold portfolio that is fully in gold at every moment and aims to end with more gold than it started with.</span>
       </p>
       </section>
 
       <section class="cs-section" id="reports">
-        <h2><span><span class="t-fa">گزارش شبیه‌ساز</span><span class="t-en">Simulator report</span></span></h2>
-        <p>
-          <span class="t-fa">گزارش زیر همان آزمون را در چهار سناریو نشان می‌دهد. تنها چیزی که میان آن‌ها فرق می‌کند کارمزد کارگزاری است: بدون تخفیف، و با ۲۵، ۳۵ و ۴۵ درصد تخفیف. قاعده در هر چهار سناریو یکی است. می‌توانید گزارش را دانلود کنید و مستقل از ما بخوانید و بسنجید.</span>
-          <span class="t-en">The report below shows that test in four scenarios. Only the broker fee varies between them: no discount, and 25%, 35% and 45% discount. The rule is the same in all four. You can download the report and read and weigh it independently of us.</span>
-        </p>
-        <ul class="reports">
+        <h2><span><span class="t-fa">پروژه‌های بورس تهران</span><span class="t-en">Projects on the Tehran Stock Exchange</span></span></h2>
+        <p class="t-fa"><strong>صندوق‌های طلا.</strong> قاعده‌ی جابه‌جایی میان صندوق‌های طلای بورس تهران، در برابر نگه‌داشتن ساده‌ی پرمعامله‌ترین آن‌ها. این قاعده در ۱۵ سناریو آزموده شده است: حساب‌های ۱۰، ۱۰۰ و ۵۰۰ میلیارد تومانی، هر کدام در پنج سطح کارمزد، از بدون تخفیف تا ۶۲٫۵ درصد تخفیف.</p>
+        <p class="t-en"><strong>Gold funds.</strong> The rule for moving between the gold funds of the Tehran Stock Exchange, measured against simply holding the most traded of them. It is tested in 15 scenarios: accounts of 10, 100 and 500 billion toman, each at five fee levels, from no discount to a 62.5% discount.</p>
+        <ul class="reports is-one">
           <li class="glow reveal">
             <div class="report-head">
               <b><span class="t-fa">طلا</span><span class="t-en">GOLD</span></b>
-              <span><span class="t-fa">۲۱ صندوق طلای بورس تهران</span><span class="t-en">21 gold funds of the Tehran Stock Exchange</span></span>
+              <span><span class="t-fa">۲۸ صندوق طلای بورس تهران</span><span class="t-en">28 gold funds of the Tehran Stock Exchange</span></span>
             </div>
             <ul class="report-facts">
               <li><b><span class="t-fa">ژانویه ۲۰۲۵ تا سپتامبر ۲۰۲۶</span><span class="t-en">Jan 2025 to Sep 2026</span></b><span><span class="t-fa">بازه‌ی آزمون</span><span class="t-en">test period</span></span></li>
               <li><b><span class="t-fa">۳۹۵</span><span class="t-en">395</span></b><span><span class="t-fa">روز معاملاتی</span><span class="t-en">trading days</span></span></li>
-              <li><b><span class="t-fa">۶۰٬۹۵۷</span><span class="t-en">60,957</span></b><span><span class="t-fa">معامله‌ی شبیه‌سازی‌شده در سناریوی پایه</span><span class="t-en">simulated trades in the base scenario</span></span></li>
-              <li><b><span class="t-fa">۴ سناریو</span><span class="t-en">4 scenarios</span></b><span><span class="t-fa">۴ سطح کارمزد</span><span class="t-en">4 fee levels</span></span></li>
+              <li><b><span class="t-fa">۵۵٬۱۲۳</span><span class="t-en">55,123</span></b><span><span class="t-fa">معامله‌ی شبیه‌سازی‌شده در سناریوی پایه</span><span class="t-en">simulated trades in the base scenario</span></span></li>
+              <li><b><span class="t-fa">۱۵ سناریو</span><span class="t-en">15 scenarios</span></b><span><span class="t-fa">۳ اندازه‌ی حساب، ۵ سطح کارمزد</span><span class="t-en">3 account sizes, 5 fee levels</span></span></li>
             </ul>
             <div class="report-actions">
               <a class="btn btn-primary" href="@@R@@assets/reports/gold-etf-report.html" download>
@@ -131,7 +129,7 @@
                 <span class="t-fa">باز کردن در مرورگر</span><span class="t-en">Open in the browser</span>
               </a>
             </div>
-            <p class="report-size"><span class="t-fa">یک فایل HTML مستقل، ۴٫۹ مگابایت، به پنج زبان</span><span class="t-en">One self-contained HTML file, 4.9 MB, in five languages</span></p>
+            <p class="report-size"><span class="t-fa">یک فایل HTML مستقل، ۵٫۱ مگابایت، به پنج زبان</span><span class="t-en">One self-contained HTML file, 5.1 MB, in five languages</span></p>
           </li>
         </ul>
       </section>
@@ -160,8 +158,8 @@
         </li>
       </ol>
       <p>
-        <span class="t-fa">شبیه‌ساز زیر هر سه مرحله نشسته است. دفتر سفارش ضبط‌شده‌ی همه‌ی صندوق‌ها را کنار هم و ثانیه به ثانیه بازپخش می‌کند. سفارش‌های ما پشت سفارش‌هایی که از پیش آن‌جا بودند در صف می‌نشینند، تکه‌تکه پر می‌شوند یا اصلاً پر نمی‌شوند، و نقدینگی‌ای را که مصرف می‌کنند با خود می‌برند. داده‌ی بازار چند ثانیه دیرتر به الگوریتم می‌رسد و رسیدن سفارش‌ها هم زمان می‌برد، همان‌طور که در عمل خواهد بود. شبیه‌ساز خودِ حساب را هم نگه می‌دارد و هر سفارشی را که از سقف اعتبار روزانه‌ی کارگزار فراتر برود، چیزی را بفروشد که در حساب نیست، یا بیرون از دامنه‌ی نوسان روز باشد رد می‌کند.</span>
-        <span class="t-en">The simulator sits under all three stages. It replays the recorded order books of all the funds side by side, one second at a time. Our orders join the queue behind the orders that were already there, fill in part or not at all, and take away the liquidity they consume. Market data reaches the algorithm a few seconds late and orders take time to arrive, as they would in practice. The simulator also keeps the account itself, and refuses any order that would borrow beyond the broker's intraday limit, sell what is not held, or trade outside the day's price limits.</span>
+        <span class="t-fa">شبیه‌ساز زیر هر سه مرحله نشسته است. دفتر سفارش ضبط‌شده‌ی همه‌ی صندوق‌ها را کنار هم و ثانیه به ثانیه بازپخش می‌کند. سفارش‌های ما پشت سفارش‌هایی که از پیش آن‌جا بودند در صف می‌نشینند، تکه‌تکه پر می‌شوند یا اصلاً پر نمی‌شوند، و نقدینگی‌ای را که مصرف می‌کنند با خود می‌برند. داده‌ی بازار با تأخیر به الگوریتم می‌رسد و رسیدن سفارش‌ها هم زمان می‌برد، همان‌طور که در عمل خواهد بود. شبیه‌ساز خودِ حساب را هم نگه می‌دارد و هر سفارشی را که به وام نیاز داشته باشد، چیزی را بفروشد که در حساب نیست، یا بیرون از دامنه‌ی نوسان روز باشد رد می‌کند.</span>
+        <span class="t-en">The simulator sits under all three stages. It replays the recorded order books of all the funds side by side, one second at a time. Our orders join the queue behind the orders that were already there, fill in part or not at all, and take away the liquidity they consume. Market data reaches the algorithm with a delay and orders take time to arrive, as they would in practice. The simulator also keeps the account itself, and refuses any order that would need borrowed money, sell what is not held, or trade outside the day's price limits.</span>
       </p>
       <p>
         <span class="t-fa">این پروژه درون <a href="@@R@@projects/tsetmc.html">TSETMC</a> آغاز شد و از همان ضبط‌های بازار استفاده می‌کند. پروژه‌ای جداست چون پرسش، شبیه‌ساز و مقصدش از آنِ خودش است.</span>
@@ -184,23 +182,23 @@
         </li>
         <li class="glow reveal">
           <strong class="t-fa">شبیه‌سازی که حساب را درست نگه می‌دارد.</strong><strong class="t-en">A simulator that keeps the account honest.</strong>
-          <p class="t-fa">بک‌تست معمولی فرض می‌کند هر سفارش با قیمت تابلو پر می‌شود. شبیه‌ساز ما دفتر سفارش ضبط‌شده را ثانیه به ثانیه بازپخش می‌کند، سفارش‌های ما را در صف می‌نشاند و آن‌ها را فقط با حجمی پر می‌کند که واقعاً آن‌جا بود. سناریوی پایه ۶۰٬۹۵۷ معامله‌ی شبیه‌سازی‌شده در ۳۹۵ روز معاملاتی دارد. الگوریتم بازار را با تأخیر می‌بیند و سفارش‌هایش با تأخیر می‌رسند.</p>
-          <p class="t-en">An ordinary backtest assumes every order fills at the quoted price. Ours replays the recorded order books second by second, puts our orders in the queue, and fills them only against volume that was really there. The base scenario contains 60,957 simulated trades over 395 trading days. The algorithm sees the market with a delay and its orders arrive with a delay.</p>
+          <p class="t-fa">بک‌تست معمولی فرض می‌کند هر سفارش با قیمت تابلو پر می‌شود. شبیه‌ساز ما دفتر سفارش ضبط‌شده را ثانیه به ثانیه بازپخش می‌کند، سفارش‌های ما را در صف می‌نشاند و آن‌ها را فقط با حجمی پر می‌کند که واقعاً آن‌جا بود. سناریوی پایه ۵۵٬۱۲۳ معامله‌ی شبیه‌سازی‌شده در ۳۹۵ روز معاملاتی دارد. الگوریتم بازار را با تأخیر می‌بیند و سفارش‌هایش با تأخیر می‌رسند.</p>
+          <p class="t-en">An ordinary backtest assumes every order fills at the quoted price. Ours replays the recorded order books second by second, puts our orders in the queue, and fills them only against volume that was really there. The base scenario contains 55,123 simulated trades over 395 trading days. The algorithm sees the market with a delay and its orders arrive with a delay.</p>
         </li>
         <li class="glow reveal">
           <strong class="t-fa">کارمزد از سطر اول در حساب است.</strong><strong class="t-en">Fees are in the account from the first line.</strong>
-          <p class="t-fa">برتری یک صندوق بر دیگری کوچک است، پس کارمزد کارگزار تعیین می‌کند جابه‌جایی ارزش انجام‌دادن دارد یا نه. کل شبیه‌سازی را در چهار سطح کارمزد، از بدون تخفیف تا ۴۵ درصد تخفیف، با همان قاعده دوباره اجرا کردیم. گزارش هر چهار را نشان می‌دهد تا خواننده ببیند چه مقدار از نتیجه به کارمزد بستگی دارد.</p>
-          <p class="t-en">The advantage of one fund over another is small, so the broker's fee decides whether a switch is worth making. We ran the whole simulation again at four fee levels, from no discount to a 45% discount, with the rule unchanged. The report shows all four, so the reader can see how much of the result depends on the fee.</p>
+          <p class="t-fa">برتری یک صندوق بر دیگری کوچک است، پس کارمزد کارگزار تعیین می‌کند جابه‌جایی ارزش انجام‌دادن دارد یا نه. کل شبیه‌سازی را در پنج سطح کارمزد، از بدون تخفیف تا ۶۲٫۵ درصد تخفیف، با همان قاعده دوباره اجرا کردیم. گزارش هر پنج را نشان می‌دهد تا خواننده ببیند چه مقدار از نتیجه به کارمزد بستگی دارد.</p>
+          <p class="t-en">The advantage of one fund over another is small, so the broker's fee decides whether a switch is worth making. We ran the whole simulation again at five fee levels, from no discount to a 62.5% discount, with the rule unchanged. The report shows all five, so the reader can see how much of the result depends on the fee.</p>
         </li>
         <li class="glow reveal">
           <strong class="t-fa">آزموده در جایی که می‌توانست شکست بخورد.</strong><strong class="t-en">Tested where it could fail.</strong>
-          <p class="t-fa">قاعده‌ای که روی یک دوره کار می‌کند شاید فقط خوش‌شانس بوده باشد. منطق قاعده را روی قیمت‌های ۲۰۲۲ تا ۲۰۲۴ بررسی کردیم، دوره‌ای که هیچ شبیه‌سازی‌ای از آن استفاده نکرده بود، و دو نیمه‌ی دوره‌ی آزمون را جدا خواندیم، چون بورس میان آن دو یک محدودیت معاملاتی را عوض کرد. روی نسخه‌ی پیشین قاعده، صندوق انتخاب‌شده را در همان لحظه‌ها با صندوقی تصادفی هم جایگزین کردیم و آن نسخه زیان داد. در مجموع ۸۲ شبیه‌سازیِ کل‌دوره پشت نتیجه‌ی گزارش‌شده است.</p>
-          <p class="t-en">A rule that works on one period may only have been lucky. We checked the rule's logic on the prices of 2022 to 2024, a period no simulation had used, and we read the two halves of the test period separately, because the exchange changed a trading limit between them. On an earlier version of the rule we also replaced the chosen fund with a randomly chosen one at the same moments, and that version lost money. In all, 82 full-period simulations stand behind the reported result.</p>
+          <p class="t-fa">قاعده‌ای که روی یک دوره کار می‌کند شاید فقط خوش‌شانس بوده باشد. برای همین نسخه‌ی پیشین قاعده را از چند راه سنجیدیم. منطقش را روی قیمت‌های ۲۰۲۲ تا ۲۰۲۴ بررسی کردیم، دوره‌ای که هیچ شبیه‌سازی‌ای از آن استفاده نکرده بود، و دو نیمه‌ی دوره‌ی آزمون را جدا خواندیم، چون بورس میان آن دو یک محدودیت معاملاتی را عوض کرد. صندوق انتخاب‌شده را در همان لحظه‌ها با صندوقی تصادفی هم جایگزین کردیم و آن حالت زیان داد. در مجموع ۸۲ شبیه‌سازیِ کل‌دوره روی آن نسخه انجام شد.</p>
+          <p class="t-en">A rule that works on one period may only have been lucky. That is why we checked the earlier version of the rule in several ways. We checked its logic on the prices of 2022 to 2024, a period no simulation had used, and we read the two halves of the test period separately, because the exchange changed a trading limit between them. We also replaced the chosen fund with a randomly chosen one at the same moments, and that variant lost money. In all, 82 full-period simulations were run on that version.</p>
         </li>
         <li class="glow reveal">
           <strong class="t-fa">نتیجه‌ای که بدون ما هم می‌شود خواند.</strong><strong class="t-en">A result you can read without us.</strong>
-          <p class="t-fa">گزارش شبیه‌ساز یک فایل است که در مرورگر باز می‌شود. سبد را در برابر نگه‌داشتن طلا ماه به ماه نشان می‌دهد، بدترین دوره‌ی عقب‌ماندن از طلا را در کنار بهترین ماه، و آنچه کارمزدها بردند. محدودیت‌های خودش را هم می‌گوید: شبیه‌سازی است، و معامله‌گران دیگری را که برای همان سفارش‌ها رقابت می‌کنند مدل نمی‌کند.</p>
-          <p class="t-en">The simulator report is one file that opens in a browser. It shows the portfolio against holding gold month by month, the worst stretch behind gold as well as the best month, and what the fees took. It also states its own limits: it is a simulation, and it does not model other traders competing for the same orders.</p>
+          <p class="t-fa">گزارش شبیه‌ساز یک فایل است که در مرورگر باز می‌شود. سبد را در برابر نگه‌داشتن طلا ماه به ماه نشان می‌دهد، بدترین دوره‌ی عقب‌ماندن از طلا را در کنار بهترین ماه، و آنچه کارمزدها بردند. اندازه‌ی حساب و سطح کارمزد را می‌شود در آن عوض کرد و نتیجه‌ی هر کدام را دید.</p>
+          <p class="t-en">The simulator report is one file that opens in a browser. It shows the portfolio against holding gold month by month, the worst stretch behind gold as well as the best month, and what the fees took. The account size and the fee level can be changed inside it, and each result read.</p>
         </li>
       </ul>
       </section>
@@ -210,8 +208,8 @@
       <ol class="phases">
         <li class="is-done glow reveal">
           <span class="phase-mark"><span class="t-fa">انجام‌شده</span><span class="t-en">Done</span></span>
-          <p class="t-fa">ضبط‌های بازار، شبیه‌ساز اجرا و قاعده‌ی جابه‌جایی ساخته شده‌اند، و قاعده در شبیه‌سازی روی ۲۱ صندوق و چهار سطح کارمزد آزموده شده است.</p>
-          <p class="t-en">The market recordings, the execution simulator and the switching rule are built, and the rule has been tested in simulation across 21 funds and four fee levels.</p>
+          <p class="t-fa">ضبط‌های بازار، شبیه‌ساز اجرا و قاعده‌ی جابه‌جایی ساخته شده‌اند، و قاعده در شبیه‌سازی روی ۲۸ صندوق، سه اندازه‌ی حساب و پنج سطح کارمزد آزموده شده است.</p>
+          <p class="t-en">The market recordings, the execution simulator and the switching rule are built, and the rule has been tested in simulation across 28 funds, three account sizes and five fee levels.</p>
         </li>
         <li class="is-now glow reveal">
           <span class="phase-mark"><span class="t-fa">امروز</span><span class="t-en">Now</span></span>
@@ -234,8 +232,8 @@
       <section class="cs-section" id="technology">
         <h2><span><span class="t-fa">فناوری</span><span class="t-en">Technology</span></span></h2>
       <p>
-        <span class="t-fa">کل پروژه با پایتون نوشته شده است: آماده‌سازی ضبط‌های بازار، شبیه‌ساز اجرا، الگوریتم و تحلیل. یک شبیه‌سازی کامل از ۲۱ صندوق در ۲۱ ماه، ثانیه به ثانیه، روی یک دستگاه حدود پانزده دقیقه طول می‌کشد و چند شبیه‌سازی کنار هم اجرا می‌شوند. هیچ تغییری بدون گذشتن از ۵۵ آزمون خودکار پذیرفته نمی‌شود؛ برخی از این آزمون‌ها برای بازسازی یک خطای گذشته نوشته شده‌اند تا آن خطا برنگردد.</span>
-        <span class="t-en">The whole project is written in Python: preparing the market recordings, the execution simulator, the algorithm and the analysis. A full simulation of 21 funds over 21 months, second by second, takes about fifteen minutes on one machine, and several run side by side. No change is accepted without passing 55 automated tests, some of which were written to reproduce a past mistake so that it cannot return.</span>
+        <span class="t-fa">کل پروژه با پایتون نوشته شده است: آماده‌سازی ضبط‌های بازار، شبیه‌ساز اجرا، الگوریتم و تحلیل. یک شبیه‌سازی کامل ۲۸ صندوق را در ۲۱ ماه، ثانیه به ثانیه، بازپخش می‌کند و چند شبیه‌سازی کنار هم اجرا می‌شوند. هیچ تغییری بدون گذشتن از ۵۵ آزمون خودکار پذیرفته نمی‌شود؛ برخی از این آزمون‌ها برای بازسازی یک خطای گذشته نوشته شده‌اند تا آن خطا برنگردد.</span>
+        <span class="t-en">The whole project is written in Python: preparing the market recordings, the execution simulator, the algorithm and the analysis. A full simulation replays 28 funds over 21 months, second by second, and several run side by side. No change is accepted without passing 55 automated tests, some of which were written to reproduce a past mistake so that it cannot return.</span>
       </p>
       </section>
     </article>

@@ -33,7 +33,7 @@ OUT = ROOT / "assets" / "reports"
 CME = {"GC Market Maker.html": "gc-market-maker.html", "NQ Market Maker.html": "nq-market-maker.html",
        "GC Fast Scalp.html": "gc-fast-scalp.html", "NQ Fast Scalp.html": "nq-fast-scalp.html"}
 TSE = {"TSETMC Portfolio.html": "tsetmc-portfolio.html", "TSETMC Options.html": "tsetmc-options.html"}
-GOLD = {"gap_presentation.html": "gold-etf-report.html"}
+GOLD = {"gold_presentation.html": "gold-etf-report.html"}
 NEW = ("fr", "de", "tr")       # the languages added to the CME report (it brings English and Persian itself)
 
 
@@ -108,6 +108,7 @@ GOLD_CSS = """
   [dir=rtl] table.heat th:first-child, [dir=rtl] table.heat td.h0 { text-align: right; }
   [dir=rtl] #tip .row b { text-align: left; direction: ltr; }
   [dir=rtl] .chip { direction: ltr; }
+  [dir=rtl] #sizes .chip { direction: rtl; }
 """
 
 
@@ -116,6 +117,7 @@ def gold(text, css, menu):
     text = once(text, '<main>\n  <p class="eyebrow" id="eyebrow"></p>', '<main>\n  <div id="langbar"></div>\n  <p class="eyebrow" id="eyebrow"></p>', "the top of the gold report")
     text = once(text, "<h1>Excess over gold by rotating between gold funds</h1>", '<h1 id="h1">Excess over gold by rotating between gold funds</h1>', "the gold report's heading")
     text = once(text, '<span class="lab">Broker fee discount</span>', '<span class="lab" id="lab_disc">Broker fee discount</span>', "the fee-discount label")
+    text = once(text, '<span class="lab">Account size</span>', '<span class="lab" id="lab_size">Account size</span>', "the account-size label")
     text = once(text, "<h2>Month by month</h2>", '<h2 id="h2_month">Month by month</h2>', "the month-by-month heading")
     text = once(text, '<label>Highlight <select id="fund" aria-label="Fund"></select></label>',
                 '<label><span id="lab_high">Highlight </span><select id="fund" aria-label="Fund"></select></label>', "the highlight label")
@@ -128,7 +130,7 @@ def gold(text, css, menu):
         raise SystemExit("the gold report's run labels were not found where expected; nothing was written.")
     text = figures + text[a:]
     a = text.index("let A = D.scen[0], P = A.present;")
-    if not text[:a].rstrip().endswith(";") or "const D = {" not in text[max(0, a - 200000):a]:
+    if not text[:a].rstrip().endswith(";") or "const D = {" not in text[max(0, a - 600000):a]:
         raise SystemExit("the gold report's figures were not found where expected; nothing was written.")
     b = text.index("</script>", a)
     return text[:a] + part("gold_code.js").replace("/*PICKER*/", menu) + text[b:]

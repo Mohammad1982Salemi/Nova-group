@@ -39,7 +39,7 @@ from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 
-VERSION = "66"  # bump whenever assets/css/style.css or assets/js/main.js changes
+VERSION = "67"  # bump whenever assets/css/style.css or assets/js/main.js changes
 SITE = "https://novacapital.fund/"
 LANGS = ("en", "fr", "de", "tr", "fa")    # in the order of the language menu: Persian closes the list
 MAIN = "en"     # the language served at the site's root; every other one lives under /<its code>/
@@ -68,7 +68,7 @@ PROJECTS = [
 # and their simulator report is not published (tools/make_reports.py reads this too).
 # To bring one back: take its slug out of this set, then run  python build.py  and  python tools/make_reports.py
 # A text that only holds while a project is shown is marked class="if-<slug>"; its replacement while hidden, class="unless-<slug>".
-HIDDEN = {"gold-etf"}
+HIDDEN = set()
 SHOWN = [p for p in PROJECTS if p[0] not in HIDDEN]
 ARROW = '<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
